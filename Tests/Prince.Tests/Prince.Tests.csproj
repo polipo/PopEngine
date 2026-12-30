@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Prince.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <!-- Lets "dotnet test" and Visual Studio run the tests in the standard way -->
+    <IsTestingPlatformApplication>false</IsTestingPlatformApplication>
+    <AppConfig>..\..\PrinceGame\App.config</AppConfig>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Engine\PopEngine.csproj" />
+    <ProjectReference Include="..\..\PrinceGame\Prince.csproj" />
+  </ItemGroup>
+
+</Project>

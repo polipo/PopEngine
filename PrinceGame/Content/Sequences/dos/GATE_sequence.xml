@@ -7,7 +7,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>DoorA_1</value>
+        <value>DoorA_OPEN_1</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -31,7 +31,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>DoorA_13</value>
+        <value>DoorA_OPEN_13</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -54,14 +54,14 @@
     <frames>
       <!--<Frame>
         <name>OPEN</name>
-        <value>DoorA_13</value>
+        <value>DoorA_OPEN_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>-->
       <Frame>
         <name></name>
-        <value>DoorA_12</value>
+        <value>DoorA_OPEN_12</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -69,7 +69,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_11</value>
+        <value>DoorA_OPEN_11</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -77,7 +77,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_10</value>
+        <value>DoorA_OPEN_10</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -85,7 +85,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_9</value>
+        <value>DoorA_OPEN_9</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -93,7 +93,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_8</value>
+        <value>DoorA_OPEN_8</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -101,7 +101,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_7</value>
+        <value>DoorA_OPEN_7</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -109,7 +109,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_6</value>
+        <value>DoorA_OPEN_6</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -117,7 +117,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_5</value>
+        <value>DoorA_OPEN_5</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -125,7 +125,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_4</value>
+        <value>DoorA_OPEN_4</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -133,7 +133,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_3</value>
+        <value>DoorA_OPEN_3</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -141,7 +141,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_2</value>
+        <value>DoorA_OPEN_2</value>
         <stoppable>false</stoppable>
         <sound>door gate opening 1</sound>
         <xOffSet>0</xOffSet>
@@ -149,7 +149,7 @@
       </Frame>
       <!--<Frame>
         <name>LOOP</name>
-        <value>DoorA_1</value>
+        <value>DoorA_OPEN_1</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -173,7 +173,7 @@
     <frames>
       <!--<Frame>
         <name>CLOSE</name>
-        <value>DoorA_1</value>
+        <value>DoorA_OPEN_1</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -181,7 +181,7 @@
       </Frame>-->
       <Frame>
         <name></name>
-        <value>DoorA_2</value>
+        <value>DoorA_OPEN_2</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -190,7 +190,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_3</value>
+        <value>DoorA_OPEN_3</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -199,7 +199,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_4</value>
+        <value>DoorA_OPEN_4</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -208,7 +208,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_5</value>
+        <value>DoorA_OPEN_5</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -217,7 +217,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_6</value>
+        <value>DoorA_OPEN_6</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -226,7 +226,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_7</value>
+        <value>DoorA_OPEN_7</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -235,7 +235,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_8</value>
+        <value>DoorA_OPEN_8</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -244,7 +244,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_9</value>
+        <value>DoorA_OPEN_9</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -253,7 +253,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_10</value>
+        <value>DoorA_OPEN_10</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -262,7 +262,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_11</value>
+        <value>DoorA_OPEN_11</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -271,7 +271,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_12</value>
+        <value>DoorA_OPEN_12</value>
         <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
         <xOffSet>0</xOffSet>
@@ -280,7 +280,7 @@
       </Frame>
       <!--<Frame>
         <name>LOOP</name>
-        <value>DoorA_13</value>
+        <value>DoorA_OPEN_13</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -303,28 +303,28 @@
     <frames>
       <Frame>
         <name></name>
-        <value>DoorA_2</value>
+        <value>DoorA_OPEN_2</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_5</value>
+        <value>DoorA_OPEN_5</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_9</value>
+        <value>DoorA_OPEN_9</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>DoorA_12</value>
+        <value>DoorA_OPEN_12</value>
         <stoppable>false</stoppable>
         <sound>door gate closing fast</sound>
         <xOffSet>0</xOffSet>

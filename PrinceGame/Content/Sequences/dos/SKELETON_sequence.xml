@@ -7,7 +7,7 @@
     <frames>
       <Frame>
         <name>STAND</name>
-        <value>Skeleton_166</value>
+        <value>Skeleton_STAND</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -79,14 +79,14 @@
     <frames>
       <Frame>
         <name>READY</name>
-        <value>Skeleton_170</value>
+        <value>Skeleton_READY_02</value>
         <stoppable>true</stoppable>
         <delay>0.5</delay>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_171</value>
+        <value>Skeleton_READY_03</value>
         <stoppable>true</stoppable>
         <delay>0.9</delay>
         <xOffSet>0</xOffSet>
@@ -94,7 +94,7 @@
       </Frame>
         <Frame>
           <name>LOOP</name>
-          <value>Skeleton_172</value>
+          <value>Skeleton_READY_04</value>
           <stoppable>true</stoppable>
           <delay>0.9</delay>
           <xOffSet>0</xOffSet>
@@ -117,21 +117,21 @@
     <frames>
       <Frame>
         <name>ADVANCE</name>
-        <value>Skeleton_158</value>
+        <value>Skeleton_READY_01</value>
         <stoppable>false</stoppable>
         <xOffSet>2</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name>ADVANCE</name>
-        <value>Skeleton_163</value> 
+        <value>Skeleton_ADVANCE_01</value> 
         <stoppable>false</stoppable>
         <xOffSet>4</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_164</value>
+        <value>Skeleton_ADVANCE_02</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -152,7 +152,7 @@
     <frames>
       <Frame>
         <name>DROPDEAD</name>
-        <value>Skeleton_179</value>
+        <value>Skeleton_DROPDEAD_01</value>
         <stoppable>false</stoppable>
         <delay>0.8</delay>
         <xOffSet>0</xOffSet>
@@ -160,7 +160,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_180</value>
+        <value>Skeleton_DROPDEAD_02</value>
         <stoppable>false</stoppable>
         <delay>0.4</delay>
         <xOffSet>0</xOffSet>
@@ -168,7 +168,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_181</value>
+        <value>Skeleton_DROPDEAD_03</value>
         <stoppable>false</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -176,14 +176,14 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_182</value>
+        <value>Skeleton_DROPDEAD_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Skeleton_183</value>
+        <value>Skeleton_DROPDEAD_05</value>
         <sound>guard death 1</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
@@ -204,7 +204,7 @@
     <config_type>CONFIG_sprite_skeleton</config_type>
     <frames>
       <Frame>
-        <value>Skeleton_168</value>
+        <value>Skeleton_RETREAT</value>
         <stoppable>false</stoppable>
         <name></name>
         <delay>0.4</delay>
@@ -212,7 +212,7 @@
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_152</value>
+        <value>Skeleton_STRIKE_02</value>
         <stoppable>false</stoppable>
         <name></name>
         <delay>0.3</delay>
@@ -220,7 +220,7 @@
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_151</value>
+        <value>Skeleton_STRIKE_01</value>
         <stoppable>false</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <delay>0.2</delay>
@@ -228,28 +228,28 @@
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_153</value>
+        <value>Skeleton_STRIKE_03</value>
         <stoppable>false</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_158</value>
+        <value>Skeleton_READY_01</value>
         <name>STRIKE</name><!-- THIS NAME IS USEFULL FOR TAKE THE HIT FRAME IF TOUCH ..LOOSES ENERGY -->
         <stoppable>false</stoppable>
         <xOffSet>10</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_155</value>
+        <value>Skeleton_STRIKE_04</value>
         <stoppable>false</stoppable>
         <name></name>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_157</value>
+        <value>Skeleton_STRIKE_05</value>
         <name></name>
         <stoppable>false</stoppable>
         <xOffSet>-10</xOffSet>
@@ -272,19 +272,19 @@
     <config_type>CONFIG_sprite_skeleton</config_type>
     <frames>
       <Frame>
-        <value>Skeleton_171</value>
+        <value>Skeleton_READY_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_172</value>
+        <value>Skeleton_READY_04</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_174</value>
+        <value>Skeleton_STRIKERET</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -305,13 +305,13 @@
     <frames>
       <Frame>
         <name>ADVANCE</name>
-        <value>Skeleton_168</value>
+        <value>Skeleton_RETREAT</value>
         <stoppable>false</stoppable>
         <xOffSet>-4</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Skeleton_170</value>
+        <value>Skeleton_READY_02</value>
         <stoppable>true</stoppable>
         <xOffSet>-10</xOffSet>
         <yOffSet>0</yOffSet>
@@ -333,7 +333,7 @@
     <frames>
       <Frame>
         <name></name>
-        <value>Skeleton_177</value>
+        <value>Skeleton_ARISE_01</value>
         <stoppable>false</stoppable>
         <xOffSet>46</xOffSet>
         <yOffSet>0</yOffSet>
@@ -342,7 +342,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_177</value>
+        <value>Skeleton_ARISE_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -351,7 +351,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_178</value>
+        <value>Skeleton_ARISE_02</value>
         <stoppable>false</stoppable>
         <xOffSet>-32</xOffSet>
         <yOffSet>-4</yOffSet>
@@ -360,7 +360,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Skeleton_166</value>
+        <value>Skeleton_STAND</value>
         <stoppable>false</stoppable>
         <xOffSet>23</xOffSet>
         <yOffSet>4</yOffSet>

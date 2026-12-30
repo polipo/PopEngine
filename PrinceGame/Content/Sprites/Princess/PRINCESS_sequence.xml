@@ -1,104 +1,104 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Images are Princess_N.png in this folder and look to the left.
+<!-- Images are Princess_NAME.png in this folder and look to the left.
      Frames: small corrections of the position of an image; x forward in half units, y down in DOS pixels.
      Sequences: Show = one image for each frame of time, Move = x forward (negative = back), Turn = turns around,
      Goto = goes on with another sequence. Without a Goto the last image stays. -->
 <Actor>
   <Frames>
-    <Frame number="2" x="-1" y="0" />
-    <Frame number="3" x="-1" y="0" />
-    <Frame number="4" x="-1" y="0" />
-    <Frame number="5" x="-2" y="0" />
-    <Frame number="6" x="3" y="0" />
-    <Frame number="7" x="4" y="0" />
-    <Frame number="8" x="-1" y="0" />
-    <Frame number="9" x="1" y="0" />
-    <Frame number="11" x="-1" y="0" />
-    <Frame number="12" x="-1" y="0" />
-    <Frame number="14" x="-1" y="0" />
-    <Frame number="15" x="-1" y="0" />
-    <Frame number="16" x="-1" y="0" />
-    <Frame number="22" x="-1" y="0" />
-    <Frame number="24" x="-1" y="0" />
-    <Frame number="25" x="-1" y="0" />
-    <Frame number="38" x="-1" y="0" />
-    <Frame number="39" x="-1" y="0" />
-    <Frame number="40" x="2" y="0" />
-    <Frame number="41" x="-2" y="0" />
-    <Frame number="42" x="4" y="0" />
-    <Frame number="43" x="1" y="0" />
-    <Frame number="44" x="-1" y="0" />
-    <Frame number="45" x="-1" y="0" />
-    <Frame number="46" x="-1" y="0" />
-    <Frame number="47" x="-2" y="0" />
+    <Frame name="ALERT_01" x="-1" y="0" />
+    <Frame name="ALERT_02" x="-1" y="0" />
+    <Frame name="ALERT_03" x="-1" y="0" />
+    <Frame name="ALERT_04" x="-2" y="0" />
+    <Frame name="ALERT_05" x="3" y="0" />
+    <Frame name="ALERT_06" x="4" y="0" />
+    <Frame name="ALERT_07" x="-1" y="0" />
+    <Frame name="ALERT_08" x="1" y="0" />
+    <Frame name="STAND" x="-1" y="0" />
+    <Frame name="STEPBACK_01" x="-1" y="0" />
+    <Frame name="STEPBACK_03" x="-1" y="0" />
+    <Frame name="STEPBACK_04" x="-1" y="0" />
+    <Frame name="STEPBACK_05" x="-1" y="0" />
+    <Frame name="EMBRACE_02" x="-1" y="0" />
+    <Frame name="EMBRACE_04" x="-1" y="0" />
+    <Frame name="EMBRACE_05" x="-1" y="0" />
+    <Frame name="RISE_01" x="-1" y="0" />
+    <Frame name="RISE_02" x="-1" y="0" />
+    <Frame name="RISE_03" x="2" y="0" />
+    <Frame name="RISE_04" x="-2" y="0" />
+    <Frame name="RISE_05" x="4" y="0" />
+    <Frame name="RISE_06" x="1" y="0" />
+    <Frame name="RISE_07" x="-1" y="0" />
+    <Frame name="RISE_08" x="-1" y="0" />
+    <Frame name="RISE_09" x="-1" y="0" />
+    <Frame name="RISE_10" x="-2" y="0" />
   </Frames>
   <Sequences>
     <Sequence name="stand">
-      <Show frames="11" />
+      <Show frames="STAND" />
     </Sequence>
     <Sequence name="alert">
-      <Show frames="2 3 4 5 6 7 8 9" />
+      <Show frames="ALERT_01 ALERT_02 ALERT_03 ALERT_04 ALERT_05 ALERT_06 ALERT_07 ALERT_08" />
       <Turn />
       <Move x="8" />
-      <Show frames="11" />
+      <Show frames="STAND" />
     </Sequence>
     <Sequence name="step back">
       <Turn />
       <Move x="11" />
-      <Show frames="12" />
+      <Show frames="STEPBACK_01" />
       <Move x="1" />
-      <Show frames="13" />
+      <Show frames="STEPBACK_02" />
       <Move x="1" />
-      <Show frames="14" />
+      <Show frames="STEPBACK_03" />
       <Move x="3" />
-      <Show frames="15" />
+      <Show frames="STEPBACK_04" />
       <Move x="1" />
-      <Show frames="16 17" />
+      <Show frames="STEPBACK_05 STEPBACK_06" />
     </Sequence>
     <Sequence name="look down">
-      <Show frames="1 18" />
+      <Show frames="LOOKDOWN_01 LOOKDOWN_02" />
     </Sequence>
     <Sequence name="lying">
-      <Show frames="19" />
+      <Show frames="LYING" />
     </Sequence>
     <Sequence name="waiting">
-      <Show frames="20" />
+      <Show frames="WAITING" />
     </Sequence>
     <Sequence name="embrace">
-      <Show frames="21" />
+      <Show frames="EMBRACE_01" />
       <Move x="1" />
-      <Show frames="22 23 24" />
+      <Show frames="EMBRACE_02 EMBRACE_03 EMBRACE_04" />
       <Move x="1" />
-      <Show frames="25" />
+      <Show frames="EMBRACE_05" />
       <Move x="-3" />
-      <Show frames="26" />
+      <Show frames="EMBRACE_06" />
       <Move x="-2" />
-      <Show frames="27" />
+      <Show frames="EMBRACE_07" />
       <Move x="-4" />
-      <Show frames="28" />
+      <Show frames="EMBRACE_08" />
       <Move x="-3" />
-      <Show frames="29" />
+      <Show frames="EMBRACE_09" />
       <Move x="-2" />
-      <Show frames="30" />
+      <Show frames="EMBRACE_10" />
       <Move x="-3" />
-      <Show frames="31" />
+      <Show frames="EMBRACE_11" />
       <Move x="-1" />
-      <Show frames="32 33" />
+      <Show frames="EMBRACE_12 EMBRACE_13" />
     </Sequence>
     <Sequence name="stroke mouse">
-      <Show frames="37" />
+      <Show frames="STROKE_04" />
     </Sequence>
     <Sequence name="rise">
-      <Show frames="37 38 39 40 41 42 43 44 45 46 47" />
+      <Show frames="STROKE_04 RISE_01 RISE_02 RISE_03 RISE_04 RISE_05 RISE_06 RISE_07 RISE_08 RISE_09 RISE_10" />
       <Turn />
       <Move x="12" />
-      <Show frames="11" />
+      <Show frames="STAND" />
     </Sequence>
     <Sequence name="crouch">
-      <Show frames="11 11" />
+      <Show frames="STAND STAND" />
       <Turn />
       <Move x="13" />
-      <Show frames="47 46 45 44 43 42 41 40 39 38 37 36 36 36 35 35 35 34 34 34 34 34 34 34 35 35 36 36 36 35 35 35 34 34 34 34 34 34 34 35 35 36 36 36 35 35 35 34 34 34 34 34 34 34 34 34 35 35 35 36" />
+      <Show frames="RISE_10 RISE_09 RISE_08 RISE_07 RISE_06 RISE_05 RISE_04 RISE_03 RISE_02 RISE_01 STROKE_04 STROKE_03 STROKE_03 STROKE_03 STROKE_02 STROKE_02 STROKE_02 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_02 STROKE_02 STROKE_03 STROKE_03 STROKE_03 STROKE_02 STROKE_02 STROKE_02 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_02 STROKE_02 STROKE_03 STROKE_03 STROKE_03 STROKE_02 STROKE_02 STROKE_02 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_01 STROKE_02 STROKE_02 STROKE_02 STROKE_03" />
     </Sequence>
   </Sequences>
 </Actor>

@@ -7,12 +7,12 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>bat_1</value>
+        <value>bat_fly_1</value>
         <stoppable>true</stoppable>
         <delay>0.03</delay>
       </Frame>
       <Frame>
-        <value>bat_2</value>
+        <value>bat_fly_2</value>
         <stoppable>true</stoppable>
         <delay>0.03</delay>
       </Frame>

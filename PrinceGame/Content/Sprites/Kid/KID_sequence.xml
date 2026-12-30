@@ -1,54 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Images are Kid_N.png in this folder and look to the left.
+<!-- Images are Kid_NAME.png in this folder and look to the left.
      Frames: small corrections of the position of an image; x forward in half units, y down in DOS pixels.
      Sequences: Show = one image for each frame of time, Move = x forward (negative = back), Turn = turns around,
      Goto = goes on with another sequence. Without a Goto the last image stays. -->
 <Actor>
   <Frames>
-    <Frame number="1" x="1" y="0" />
-    <Frame number="2" x="2" y="0" />
-    <Frame number="3" x="6" y="0" />
-    <Frame number="4" x="8" y="0" />
-    <Frame number="5" x="-1" y="0" />
-    <Frame number="8" x="-1" y="0" />
-    <Frame number="13" x="-1" y="0" />
-    <Frame number="53" x="-1" y="0" />
+    <Frame name="RUN_01" x="1" y="0" />
+    <Frame name="RUN_02" x="2" y="0" />
+    <Frame name="RUN_03" x="6" y="0" />
+    <Frame name="RUN_04" x="8" y="0" />
+    <Frame name="RUN_05" x="-1" y="0" />
+    <Frame name="RUN_08" x="-1" y="0" />
+    <Frame name="RUN_13" x="-1" y="0" />
+    <Frame name="RUNSTOP_01" x="-1" y="0" />
   </Frames>
   <Sequences>
     <Sequence name="start run">
-      <Show frames="1 2 3 4" />
+      <Show frames="RUN_01 RUN_02 RUN_03 RUN_04" />
       <Move x="8" />
-      <Show frames="5" />
+      <Show frames="RUN_05" />
       <Move x="3" />
-      <Show frames="6" />
+      <Show frames="RUN_06" />
       <Move x="3" />
       <Goto sequence="run" />
     </Sequence>
     <Sequence name="run">
-      <Show frames="7" />
+      <Show frames="RUN_07" />
       <Move x="5" />
-      <Show frames="8" />
+      <Show frames="RUN_08" />
       <Move x="1" />
-      <Show frames="9" />
+      <Show frames="RUN_09" />
       <Move x="2" />
-      <Show frames="10" />
+      <Show frames="RUN_10" />
       <Move x="4" />
-      <Show frames="11" />
+      <Show frames="RUN_11" />
       <Move x="5" />
-      <Show frames="12" />
+      <Show frames="RUN_12" />
       <Move x="2" />
-      <Show frames="13" />
+      <Show frames="RUN_13" />
       <Move x="3" />
-      <Show frames="14" />
+      <Show frames="RUN_14" />
       <Move x="4" />
       <Goto sequence="run" />
     </Sequence>
     <Sequence name="stop run">
-      <Show frames="53" />
+      <Show frames="RUNSTOP_01" />
       <Move x="2" />
-      <Show frames="54" />
+      <Show frames="RUNSTOP_02" />
       <Move x="7" />
-      <Show frames="55 56" />
+      <Show frames="RUNSTOP_03 RUNSTOP_04" />
     </Sequence>
   </Sequences>
 </Actor>

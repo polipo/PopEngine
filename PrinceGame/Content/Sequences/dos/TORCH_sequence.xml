@@ -7,63 +7,63 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>FloorB_1</value>
+        <value>FloorB_BURN_1</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_2</value>
+        <value>FloorB_BURN_2</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_3</value>
+        <value>FloorB_BURN_3</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_4</value>
+        <value>FloorB_BURN_4</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_5</value>
+        <value>FloorB_BURN_5</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_6</value>
+        <value>FloorB_BURN_6</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_7</value>
+        <value>FloorB_BURN_7</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_8</value>
+        <value>FloorB_BURN_8</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorB_9</value>
+        <value>FloorB_BURN_9</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>

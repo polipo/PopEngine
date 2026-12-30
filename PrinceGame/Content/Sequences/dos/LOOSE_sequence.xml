@@ -30,7 +30,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>FloorLooseA_1</value>
+        <value>FloorLooseA_SHAKE_1</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -38,7 +38,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorLooseA_2</value>
+        <value>FloorLooseA_SHAKE_2</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -84,7 +84,7 @@
     <frames>
       <Frame>
         <name></name>
-        <value>FloorLooseA_1</value>
+        <value>FloorLooseA_SHAKE_1</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -92,7 +92,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>FloorLooseA_2</value>
+        <value>FloorLooseA_SHAKE_2</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>

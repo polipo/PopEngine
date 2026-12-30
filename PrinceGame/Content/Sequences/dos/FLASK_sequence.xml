@@ -7,7 +7,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>Flask_small_1</value>
+        <value>Flask_small_BUBBLE_1</value>
         <stoppable>true</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -15,7 +15,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Flask_small_2</value>
+        <value>Flask_small_BUBBLE_2</value>
         <stoppable>true</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -23,7 +23,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Flask_small_3</value>
+        <value>Flask_small_BUBBLE_3</value>
         <stoppable>true</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -31,7 +31,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Flask_small_4</value>
+        <value>Flask_small_BUBBLE_4</value>
         <stoppable>true</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -39,7 +39,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Flask_small_5</value>
+        <value>Flask_small_BUBBLE_5</value>
         <stoppable>true</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -47,7 +47,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Flask_small_6</value>
+        <value>Flask_small_BUBBLE_6</value>
         <stoppable>true</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -55,7 +55,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Flask_small_7</value>
+        <value>Flask_small_BUBBLE_7</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>

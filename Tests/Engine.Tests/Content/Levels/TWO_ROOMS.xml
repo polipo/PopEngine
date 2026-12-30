@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Level>
+  <startroom>2</startroom>
+  <rows>
+    <RoomRow><columns><RoomColumn><RoomIndex>1</RoomIndex><FilePath>UPPER.xml</FilePath></RoomColumn></columns></RoomRow>
+    <RoomRow><columns><RoomColumn><RoomIndex>2</RoomIndex><FilePath>LOWER.xml</FilePath></RoomColumn></columns></RoomRow>
+  </rows>
+</Level>

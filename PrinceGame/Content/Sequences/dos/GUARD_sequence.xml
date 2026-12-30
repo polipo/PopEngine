@@ -7,7 +7,7 @@
     <frames>
       <Frame>
         <name>STAND</name>
-        <value>Guard_166</value>
+        <value>Guard_STAND</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -22,7 +22,7 @@
     <frames>
 		<Frame>
         <name>ENGARDE</name>
-        <value>Guard_121</value>
+        <value>Guard_ENGARDE</value>
         <stoppable>true</stoppable>
         <delay>0.5</delay>
         <xOffSet>0</xOffSet>
@@ -46,14 +46,14 @@
     <frames>
       <Frame>
         <name>READY</name>
-        <value>Guard_170</value>
+        <value>Guard_READY_02</value>
         <stoppable>true</stoppable>
         <delay>0.5</delay>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_171</value>
+        <value>Guard_READY_03</value>
         <stoppable>true</stoppable>
         <delay>0.9</delay>
         <xOffSet>0</xOffSet>
@@ -61,7 +61,7 @@
       </Frame>
         <Frame>
           <name>LOOP</name>
-          <value>Guard_172</value>
+          <value>Guard_READY_04</value>
           <stoppable>true</stoppable>
           <delay>0.9</delay>
           <xOffSet>0</xOffSet>
@@ -84,21 +84,21 @@
     <frames>
       <Frame>
         <name>ADVANCE</name>
-        <value>Guard_158</value>
+        <value>Guard_READY_01</value>
         <stoppable>false</stoppable>
         <xOffSet>2</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name>ADVANCE</name>
-        <value>Guard_163</value> 
+        <value>Guard_ADVANCE_01</value> 
         <stoppable>false</stoppable>
         <xOffSet>4</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>Guard_164</value>
+        <value>Guard_ADVANCE_02</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -119,7 +119,7 @@
     <frames>
       <Frame>
         <name>DROPDEAD</name>
-        <value>Guard_180</value>
+        <value>Guard_DROPDEAD_02</value>
         <stoppable>false</stoppable>
         <delay>0.8</delay>
         <xOffSet>0</xOffSet>
@@ -127,7 +127,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Guard_181</value>
+        <value>Guard_DROPDEAD_03</value>
         <stoppable>false</stoppable>
         <delay>0.4</delay>
         <xOffSet>0</xOffSet>
@@ -135,7 +135,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Guard_182</value>
+        <value>Guard_DROPDEAD_04</value>
         <stoppable>false</stoppable>
         <delay>0.2</delay>
         <xOffSet>0</xOffSet>
@@ -143,14 +143,14 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Guard_183</value>
+        <value>Guard_DROPDEAD_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Guard_185</value>
+        <value>Guard_DROPDEAD_06</value>
         <sound>guard death 1</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
@@ -171,7 +171,7 @@
     <config_type>CONFIG_sprite_guard</config_type>
     <frames>
       <Frame>
-        <value>Guard_168</value>
+        <value>Guard_RETREAT_02</value>
         <stoppable>false</stoppable>
         <name></name>
         <delay>0.4</delay>
@@ -179,7 +179,7 @@
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_152</value>
+        <value>Guard_STRIKE_02</value>
         <stoppable>false</stoppable>
         <name></name>
         <delay>0.3</delay>
@@ -187,7 +187,7 @@
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_151</value>
+        <value>Guard_STRIKE_01</value>
         <stoppable>false</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <delay>0.2</delay>
@@ -195,28 +195,28 @@
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_153</value>
+        <value>Guard_STRIKE_03</value>
         <stoppable>false</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_158</value>
+        <value>Guard_READY_01</value>
         <name>STRIKE</name><!-- THIS NAME IS USEFULL FOR TAKE THE HIT FRAME IF TOUCH ..LOOSES ENERGY -->
         <stoppable>false</stoppable>
         <xOffSet>10</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_155</value>
+        <value>Guard_STRIKE_05</value>
         <stoppable>false</stoppable>
         <name></name>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_157</value>
+        <value>Guard_STRIKE_07</value>
         <name></name>
         <stoppable>false</stoppable>
         <xOffSet>-10</xOffSet>
@@ -239,19 +239,19 @@
     <config_type>CONFIG_sprite_guard</config_type>
     <frames>
       <Frame>
-        <value>Guard_171</value>
+        <value>Guard_READY_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_172</value>
+        <value>Guard_READY_04</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_164</value>
+        <value>Guard_ADVANCE_02</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -272,13 +272,13 @@
     <frames>
       <Frame>
         <name>ADVANCE</name>
-        <value>Guard_168</value>
+        <value>Guard_RETREAT_02</value>
         <stoppable>false</stoppable>
         <xOffSet>-4</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
-        <value>Guard_170</value>
+        <value>Guard_READY_02</value>
         <stoppable>true</stoppable>
         <xOffSet>-10</xOffSet>
         <yOffSet>0</yOffSet>

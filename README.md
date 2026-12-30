@@ -48,6 +48,14 @@ cd PitfallII
 dotnet run
 ```
 
+## Tests
+
+The projects in `Tests` check the engine and each game. Prince opens its window for a few seconds.
+
+```
+dotnet test PopEngine.sln
+```
+
 ## Controls
 
 | Action | Prince | Pitfall II |

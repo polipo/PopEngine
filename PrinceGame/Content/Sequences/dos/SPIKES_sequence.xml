@@ -7,7 +7,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>SpikeA_1</value>
+        <value>SpikeA_RISE_1</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -30,28 +30,28 @@
     <frames>
       <Frame>
         <name></name>
-        <value>SpikeA_2</value>
+        <value>SpikeA_RISE_2</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>SpikeA_3</value>
+        <value>SpikeA_RISE_3</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>SpikeA_4</value>
+        <value>SpikeA_RISE_4</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>SpikeA_5</value>
+        <value>SpikeA_RISE_5</value>
         <stoppable>true</stoppable>
         <sound>spikes</sound>
         <xOffSet>0</xOffSet>
@@ -77,7 +77,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>SpikeA_4</value>
+        <value>SpikeA_RISE_4</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -101,35 +101,35 @@
     <frames>
       <Frame>
         <name></name>
-        <value>SpikeA_5</value>
+        <value>SpikeA_RISE_5</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>SpikeA_4</value>
+        <value>SpikeA_RISE_4</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>SpikeA_3</value>
+        <value>SpikeA_RISE_3</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>SpikeA_2</value>
+        <value>SpikeA_RISE_2</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>SpikeA_1</value>
+        <value>SpikeA_RISE_1</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>

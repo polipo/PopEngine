@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSequence>
+  <Sequence><name>STAND</name><frames><Frame><name>STAND</name></Frame></frames></Sequence>
+  <Sequence><name>RUN</name><frames><Frame><name>RUN</name></Frame></frames></Sequence>
+  <Sequence><name>JUMP</name><frames><Frame><name>JUMP</name></Frame></frames></Sequence>
+  <Sequence><name>FALL</name><frames><Frame><name>FALL</name></Frame></frames></Sequence>
+  <Sequence><name>CLIMB</name><frames><Frame><name>CLIMB</name></Frame></frames></Sequence>
+  <Sequence><name>DEAD</name><frames><Frame><name>DEAD</name></Frame></frames></Sequence>
+</ArrayOfSequence>

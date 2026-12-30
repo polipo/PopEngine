@@ -7,37 +7,37 @@
     <frames>
       <Frame>
         <name>STARTRUN</name>
-        <value>Kid_1</value>
+        <value>Kid_RUN_01</value>
         <stoppable>false</stoppable>
         <xDraw>5</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_2</value>
+        <value>Kid_RUN_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>3</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_3</value>
+        <value>Kid_RUN_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>4</xDraw>
         <yDraw>-4</yDraw>
       </Frame>
       <Frame>
-        <value>Kid_4</value>
+        <value>Kid_RUN_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_5</value>
+        <value>Kid_RUN_05</value>
         <stoppable>false</stoppable>
         <xOffSet>37</xOffSet>
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_6</value>
+        <value>Kid_RUN_06</value>
         <stoppable>false</stoppable>
         <xOffSet>13</xOffSet>
         <xDraw>-14</xDraw>
@@ -45,21 +45,21 @@
       <!--RUNCYC1-->
       <Frame>
         <name>RUNCYC1</name>
-        <value>Kid_7</value>
+        <value>Kid_RUN_07</value>
         <stoppable>true</stoppable>
         <xOffSet>14</xOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
         <name>RUNCYC2</name>
-        <value>Kid_8</value>
+        <value>Kid_RUN_08</value>
         <stoppable>true</stoppable>
         <xOffSet>23</xOffSet>
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
         <name>RUNCYC3</name>
-        <value>Kid_9</value>
+        <value>Kid_RUN_09</value>
         <sound>running 2</sound>
         <soundLoop>true</soundLoop>
         <stoppable>true</stoppable>
@@ -68,28 +68,28 @@
       </Frame>
       <Frame>
         <name>RUNCYC4</name>
-        <value>Kid_10</value>
+        <value>Kid_RUN_10</value>
         <stoppable>true</stoppable>
         <xOffSet>10</xOffSet>
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
         <name>RUNCYC5</name>
-        <value>Kid_11</value>
+        <value>Kid_RUN_11</value>
         <stoppable>true</stoppable>
         <xOffSet>18</xOffSet>
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
         <name>RUNCYC6</name>
-        <value>Kid_12</value>
+        <value>Kid_RUN_12</value>
         <stoppable>true</stoppable>
         <xOffSet>23</xOffSet>
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
         <name>RUNCYC7</name>
-        <value>Kid_13</value>
+        <value>Kid_RUN_13</value>
         <sound>running 2</sound>
         <soundLoop>true</soundLoop>
         <stoppable>true</stoppable>
@@ -98,7 +98,7 @@
       </Frame>
       <Frame>
         <name>RUNCYC8</name>
-        <value>Kid_14</value>
+        <value>Kid_RUN_14</value>
         <stoppable>true</stoppable>
         <xOffSet>14</xOffSet>
         <xDraw>-10</xDraw>
@@ -120,7 +120,7 @@
     <frames>
       <Frame>
         <name>STAND</name>
-        <value>Kid_15</value>
+        <value>Kid_STAND</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -135,7 +135,7 @@
     <frames>
       <Frame>
         <name>ALERTSTAND</name>
-        <value>Kid_165</value>
+        <value>Kid_ADVANCE_03</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -158,7 +158,7 @@
     <frames>
       <Frame>
         <name>ARISE</name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -167,7 +167,7 @@
       </Frame>
       <Frame>
         <name>ARISE</name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -176,7 +176,7 @@
       </Frame>
       <Frame>
         <name>ARISE</name>
-        <value>Kid_178</value>
+        <value>Kid_DEADFALL</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -185,7 +185,7 @@
       </Frame>
       <Frame>
         <name>ARISE</name>
-        <value>Kid_165</value>
+        <value>Kid_ADVANCE_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -222,7 +222,7 @@
     <frames>
       <Frame>
         <name>ENGARDE</name>
-        <value>Kid_207</value>
+        <value>Kid_ENGARDE_01</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -231,7 +231,7 @@
       </Frame>
       <Frame>
         <name>ENGARDE</name>
-        <value>Kid_208</value>
+        <value>Kid_ENGARDE_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -240,7 +240,7 @@
       </Frame>
       <Frame>
         <name>ENGARDE</name>
-        <value>Kid_209</value>
+        <value>Kid_ENGARDE_03</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -249,7 +249,7 @@
       </Frame>
       <Frame>
         <name>ENGARDE</name>
-        <value>Kid_210</value>
+        <value>Kid_ENGARDE_04</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -274,7 +274,7 @@
     <frames>
       <Frame>
         <name>READY</name>
-        <value>Kid_158</value>
+        <value>Kid_READY_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -283,7 +283,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_170</value>
+        <value>Kid_READY_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -292,7 +292,7 @@
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_171</value>
+        <value>Kid_READY_03</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -315,7 +315,7 @@
     <frames>
       <Frame>
         <name>CROUCH</name>
-        <value>Kid_109</value>
+        <value>Kid_CROUCH_03</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -337,7 +337,7 @@
     <frames>
       <Frame>
         <name>CRAWL</name>
-        <value>Kid_110</value>
+        <value>Kid_STANDUP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -345,7 +345,7 @@
       </Frame>
       <Frame>
         <name>CRAWL</name>
-        <value>Kid_111</value>
+        <value>Kid_STANDUP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -353,7 +353,7 @@
       </Frame>
       <Frame>
         <name>CRAWL</name>
-        <value>Kid_112</value>
+        <value>Kid_STANDUP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -361,7 +361,7 @@
       </Frame>
       <Frame>
         <name>CRAWL</name>
-        <value>Kid_108</value>
+        <value>Kid_CROUCH_02</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -385,7 +385,7 @@
     <frames>
       <Frame>
         <name>STANDUP</name>
-        <value>Kid_110</value>
+        <value>Kid_STANDUP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -393,7 +393,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_111</value>
+        <value>Kid_STANDUP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -401,7 +401,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_112</value>
+        <value>Kid_STANDUP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -409,7 +409,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_113</value>
+        <value>Kid_STANDUP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -417,7 +417,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_114</value>
+        <value>Kid_STANDUP_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -425,7 +425,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_115</value>
+        <value>Kid_STANDUP_06</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -433,7 +433,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_116</value>
+        <value>Kid_STANDUP_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -441,7 +441,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_117</value>
+        <value>Kid_STANDUP_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -449,7 +449,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_118</value>
+        <value>Kid_STANDUP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -457,7 +457,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_119</value>
+        <value>Kid_STANDUP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -479,14 +479,14 @@
     <frames>
       <Frame>
         <name>GODOWN</name>
-        <value>Kid_119</value>
+        <value>Kid_STANDUP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_118</value>
+        <value>Kid_STANDUP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -494,7 +494,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_117</value>
+        <value>Kid_STANDUP_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -502,7 +502,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_116</value>
+        <value>Kid_STANDUP_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -510,7 +510,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_115</value>
+        <value>Kid_STANDUP_06</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -518,7 +518,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_114</value>
+        <value>Kid_STANDUP_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -526,7 +526,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_113</value>
+        <value>Kid_STANDUP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -534,7 +534,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_112</value>
+        <value>Kid_STANDUP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -542,7 +542,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_111</value>
+        <value>Kid_STANDUP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -550,7 +550,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_110</value>
+        <value>Kid_STANDUP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -573,7 +573,7 @@
     <frames>
       <Frame>
         <name>STOOP</name>
-        <value>Kid_107</value>
+        <value>Kid_CROUCH_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -581,7 +581,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_108</value>
+        <value>Kid_CROUCH_02</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -589,7 +589,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_109</value>
+        <value>Kid_CROUCH_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -612,47 +612,47 @@
     <frames>
       <Frame>
         <name></name>
-        <value>Kid_45</value>
+        <value>Kid_TURN_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
       </Frame>
       <Frame>
-        <value>Kid_46</value>
+        <value>Kid_TURN_02</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <xDraw>-2</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_47</value>
+        <value>Kid_TURN_03</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_48</value>
+        <value>Kid_TURN_04</value>
         <stoppable>false</stoppable>
         <xOffSet>-4</xOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_49</value>
+        <value>Kid_TURN_05</value>
         <stoppable>false</stoppable>
         <xOffSet>4</xOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_50</value>
+        <value>Kid_TURN_06</value>
         <stoppable>false</stoppable>
         <xOffSet>-9</xOffSet>
         <xDraw>10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_51</value>
+        <value>Kid_TURN_07</value>
         <stoppable>false</stoppable>
         <xDraw>8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_52</value>
+        <value>Kid_TURN_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>3</xDraw>
@@ -673,52 +673,52 @@
     <frames>
       <Frame>
         <name>RUNSTOP</name>
-        <value>Kid_53</value>
+        <value>Kid_RUNSTOP_01</value>
         <sound>running 2</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>-18</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_54</value>
+        <value>Kid_RUNSTOP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_55</value>
+        <value>Kid_RUNSTOP_03</value>
         <sound>running 2</sound>
         <stoppable>false</stoppable>
         <xOffSet>32</xOffSet>
         <xDraw>-28</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_56</value>
+        <value>Kid_RUNSTOP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_49</value>
+        <value>Kid_TURN_05</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_50</value>
+        <value>Kid_TURN_06</value>
         <stoppable>false</stoppable>
         <xOffSet>-9</xOffSet>
         <xDraw>10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_51</value>
+        <value>Kid_TURN_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_52</value>
+        <value>Kid_TURN_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -740,7 +740,7 @@
     <frames>
       <Frame>
         <name>FULLSTEP</name>
-        <value>Kid_121</value>
+        <value>Kid_STEP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -748,7 +748,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_122</value>
+        <value>Kid_STEP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -756,14 +756,14 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_123</value>
+        <value>Kid_STEP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>4</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_124</value>
+        <value>Kid_STEP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>14</xOffSet>
         <yOffSet>0</yOffSet>
@@ -771,7 +771,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_125</value>
+        <value>Kid_STEP_05</value>
         <stoppable>false</stoppable>
         <xOffSet>18</xOffSet>
         <yOffSet>0</yOffSet>
@@ -779,7 +779,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_126</value>
+        <value>Kid_STEP_06</value>
         <stoppable>false</stoppable>
         <xOffSet>14</xOffSet>
         <yOffSet>0</yOffSet>
@@ -787,7 +787,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_127</value>
+        <value>Kid_STEP_07</value>
         <stoppable>false</stoppable>
         <xOffSet>-5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -795,7 +795,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_128</value>
+        <value>Kid_STEP_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -803,7 +803,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_129</value>
+        <value>Kid_STEP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -811,7 +811,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_130</value>
+        <value>Kid_STEP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -819,7 +819,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_131</value>
+        <value>Kid_STEP_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -827,7 +827,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_132</value>
+        <value>Kid_STEP_12</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -849,75 +849,75 @@
     <frames>
       <Frame>
         <name>HIGHJUMP</name>
-        <value>Kid_67</value>
+        <value>Kid_HIGHJUMP_01</value>
         <stoppable>false</stoppable>
         <xDraw>-9</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_68</value>
+        <value>Kid_HIGHJUMP_02</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_69</value>
+        <value>Kid_HIGHJUMP_03</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_70</value>
+        <value>Kid_HIGHJUMP_04</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_71</value>
+        <value>Kid_HIGHJUMP_05</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_72</value>
+        <value>Kid_HIGHJUMP_06</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_73</value>
+        <value>Kid_HIGHJUMP_07</value>
         <stoppable>false</stoppable>
         <xDraw>-9</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_74</value>
+        <value>Kid_HIGHJUMP_08</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_75</value>
+        <value>Kid_HIGHJUMP_09</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
       </Frame>
       <Frame>
         <name>SJLAND</name>
-        <value>Kid_76</value>
+        <value>Kid_HIGHJUMP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>-1</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_77</value>
+        <value>Kid_HIGHJUMP_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>1</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_78</value>
+        <value>Kid_HIGHJUMP_12</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -926,7 +926,7 @@
       </Frame>
       <Frame>
         <name>1</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -935,7 +935,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>-8</yOffSet>
@@ -944,7 +944,7 @@
       </Frame>
       <Frame>
         <name>3</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>-4</yOffSet>
@@ -953,7 +953,7 @@
       </Frame>
       <Frame>
         <name>4</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <yOffSet>0</yOffSet>
         <yDraw>-20</yDraw>
@@ -961,7 +961,7 @@
       </Frame>
       <Frame>
         <name>5</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <yOffSet>4</yOffSet>
         <yDraw>-20</yDraw>
@@ -985,7 +985,7 @@
     <frames>
       <Frame>
         <name>HANGDROP</name>
-        <value>Kid_80</value>
+        <value>Kid_HANGDROP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -994,7 +994,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_81</value>
+        <value>Kid_HANGDROP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1003,7 +1003,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_82</value>
+        <value>Kid_HANGDROP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1012,7 +1012,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_83</value>
+        <value>Kid_HANGDROP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1021,7 +1021,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_84</value>
+        <value>Kid_HANGDROP_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1046,7 +1046,7 @@
     <frames>
       <Frame>
         <name>CLIMBUP</name>
-        <value>Kid_135</value>
+        <value>Kid_CLIMB_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1055,7 +1055,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_136</value>
+        <value>Kid_CLIMB_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1063,7 +1063,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_137</value>
+        <value>Kid_CLIMB_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1072,7 +1072,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_138</value>
+        <value>Kid_CLIMB_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1081,7 +1081,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_139</value>
+        <value>Kid_CLIMB_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1090,7 +1090,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_140</value>
+        <value>Kid_CLIMB_06</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1099,7 +1099,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_141</value>
+        <value>Kid_CLIMB_07</value>
         <stoppable>false</stoppable>
         <xOffSet>23</xOffSet>
         <yOffSet>-126</yOffSet>
@@ -1108,7 +1108,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_142</value>
+        <value>Kid_CLIMB_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1117,7 +1117,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_143</value>
+        <value>Kid_CLIMB_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1126,7 +1126,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_144</value>
+        <value>Kid_CLIMB_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1134,7 +1134,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_145</value>
+        <value>Kid_CLIMB_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1142,7 +1142,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_146</value>
+        <value>Kid_CLIMB_12</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1150,7 +1150,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_147</value>
+        <value>Kid_CLIMB_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1158,7 +1158,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_148</value>
+        <value>Kid_CLIMB_14</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1166,7 +1166,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_149</value>
+        <value>Kid_CLIMB_15</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1174,7 +1174,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_118</value>
+        <value>Kid_STANDUP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1182,7 +1182,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_119</value>
+        <value>Kid_STANDUP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1205,75 +1205,75 @@
     <frames>
       <Frame>
         <name>JUMPHANGLONG</name>
-        <value>Kid_67</value>
+        <value>Kid_HIGHJUMP_01</value>
         <stoppable>false</stoppable>
         <xDraw>-9</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_68</value>
+        <value>Kid_HIGHJUMP_02</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_69</value>
+        <value>Kid_HIGHJUMP_03</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>3</name>
-        <value>Kid_70</value>
+        <value>Kid_HIGHJUMP_04</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>4</name>
-        <value>Kid_71</value>
+        <value>Kid_HIGHJUMP_05</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>5</name>
-        <value>Kid_72</value>
+        <value>Kid_HIGHJUMP_06</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>6</name>
-        <value>Kid_73</value>
+        <value>Kid_HIGHJUMP_07</value>
         <stoppable>false</stoppable>
         <xDraw>-9</xDraw>
       </Frame>
       <Frame>
         <name>7</name>
-        <value>Kid_74</value>
+        <value>Kid_HIGHJUMP_08</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
       </Frame>
       <Frame>
         <name>8</name>
-        <value>Kid_75</value>
+        <value>Kid_HIGHJUMP_09</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
       </Frame>
       <Frame>
         <name>SJLAND</name>
-        <value>Kid_76</value>
+        <value>Kid_HIGHJUMP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>-1</xDraw>
       </Frame>
       <Frame>
         <name>10</name>
-        <value>Kid_77</value>
+        <value>Kid_HIGHJUMP_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>1</xDraw>
       </Frame>
       <Frame>
         <name>11</name>
-        <value>Kid_78</value>
+        <value>Kid_HIGHJUMP_12</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1282,7 +1282,7 @@
       </Frame>
       <Frame>
         <name>12</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1291,7 +1291,7 @@
       </Frame>
       <Frame>
         <name>13</name>
-        <value>Kid_80</value>
+        <value>Kid_HANGDROP_01</value>
         <stoppable>true</stoppable>
         <xOffSet>4</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1315,75 +1315,75 @@
     <frames>
       <Frame>
         <name>JUMPHANGMED</name>
-        <value>Kid_67</value>
+        <value>Kid_HIGHJUMP_01</value>
         <stoppable>false</stoppable>
         <xDraw>-9</xDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_68</value>
+        <value>Kid_HIGHJUMP_02</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_69</value>
+        <value>Kid_HIGHJUMP_03</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>3</name>
-        <value>Kid_70</value>
+        <value>Kid_HIGHJUMP_04</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>4</name>
-        <value>Kid_71</value>
+        <value>Kid_HIGHJUMP_05</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>5</name>
-        <value>Kid_72</value>
+        <value>Kid_HIGHJUMP_06</value>
         <stoppable>false</stoppable>
         <xDraw>-7</xDraw>
       </Frame>
       <Frame>
         <name>6</name>
-        <value>Kid_73</value>
+        <value>Kid_HIGHJUMP_07</value>
         <stoppable>false</stoppable>
         <xDraw>-9</xDraw>
       </Frame>
       <Frame>
         <name>7</name>
-        <value>Kid_74</value>
+        <value>Kid_HIGHJUMP_08</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
       </Frame>
       <Frame>
         <name>8</name>
-        <value>Kid_75</value>
+        <value>Kid_HIGHJUMP_09</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
       </Frame>
       <Frame>
         <name>SJLAND</name>
-        <value>Kid_76</value>
+        <value>Kid_HIGHJUMP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>-1</xDraw>
       </Frame>
       <Frame>
         <name>10</name>
-        <value>Kid_77</value>
+        <value>Kid_HIGHJUMP_11</value>
         <stoppable>false</stoppable>
         <xOffSet>-5</xOffSet>
         <xDraw>1</xDraw>
       </Frame>
       <Frame>
         <name>11</name>
-        <value>Kid_78</value>
+        <value>Kid_HIGHJUMP_12</value>
         <stoppable>false</stoppable>
         <xOffSet>-9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1392,7 +1392,7 @@
       </Frame>
       <Frame>
         <name>12</name>
-        <value>Kid_79</value>
+        <value>Kid_HIGHJUMP_13</value>
         <stoppable>false</stoppable>
         <xOffSet>-4</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1401,7 +1401,7 @@
       </Frame>
       <Frame>
         <name>13</name>
-        <value>Kid_80</value>
+        <value>Kid_HANGDROP_01</value>
         <stoppable>true</stoppable>
         <xOffSet>-5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1425,84 +1425,84 @@
     <frames>
       <Frame>
         <name>HANG</name>
-        <value>Kid_91</value>
+        <value>Kid_HANG_05</value>
         <stoppable>true</stoppable>
         <xDraw>5</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name>HANG1</name>
-        <value>Kid_90</value>
+        <value>Kid_HANG_04</value>
         <stoppable>true</stoppable>
         <xDraw>4</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_89</value>
+        <value>Kid_HANG_03</value>
         <stoppable>true</stoppable>
         <xDraw>2</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_88</value>
+        <value>Kid_HANG_02</value>
         <stoppable>true</stoppable>
         <xDraw>8</xDraw>
         <yDraw>-18</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_87</value>
+        <value>Kid_HANG_01</value>
         <stoppable>true</stoppable>
         <xDraw>8</xDraw>
         <yDraw>-22</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_88</value>
+        <value>Kid_HANG_02</value>
         <stoppable>true</stoppable>
         <xDraw>8</xDraw>
         <yDraw>-18</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_89</value>
+        <value>Kid_HANG_03</value>
         <stoppable>true</stoppable>
         <xDraw>2</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_90</value>
+        <value>Kid_HANG_04</value>
         <stoppable>true</stoppable>
         <xDraw>4</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_91</value>
+        <value>Kid_HANG_05</value>
         <stoppable>true</stoppable>
         <xDraw>5</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_92</value>
+        <value>Kid_HANG_06</value>
         <stoppable>true</stoppable>
         <xDraw>3</xDraw>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name>SJLAND</name>
-        <value>Kid_93</value>
+        <value>Kid_HANG_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yDraw>-20</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_94</value>
+        <value>Kid_HANG_08</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <xDraw>-1</xDraw>
@@ -1510,7 +1510,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_95</value>
+        <value>Kid_HANG_09</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1518,7 +1518,7 @@
         <xDraw>-1</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_96</value>
+        <value>Kid_HANG_10</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1526,7 +1526,7 @@
         <xDraw>-1</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_97</value>
+        <value>Kid_HANG_11</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1535,7 +1535,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_98</value>
+        <value>Kid_HANG_12</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1544,7 +1544,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_99</value>
+        <value>Kid_HANG_13</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1552,7 +1552,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_97</value>
+        <value>Kid_HANG_11</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1561,7 +1561,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_96</value>
+        <value>Kid_HANG_10</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1570,7 +1570,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_95</value>
+        <value>Kid_HANG_09</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1579,7 +1579,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_94</value>
+        <value>Kid_HANG_08</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1588,7 +1588,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_93</value>
+        <value>Kid_HANG_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1596,7 +1596,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_92</value>
+        <value>Kid_HANG_06</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1605,7 +1605,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_93</value>
+        <value>Kid_HANG_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1613,7 +1613,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_94</value>
+        <value>Kid_HANG_08</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1622,7 +1622,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_95</value>
+        <value>Kid_HANG_09</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1631,7 +1631,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_96</value>
+        <value>Kid_HANG_10</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1640,7 +1640,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_95</value>
+        <value>Kid_HANG_09</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1649,7 +1649,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_94</value>
+        <value>Kid_HANG_08</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1658,7 +1658,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_93</value>
+        <value>Kid_HANG_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1666,7 +1666,7 @@
       </Frame>
       <Frame>
         <name>2</name>
-        <value>Kid_92</value>
+        <value>Kid_HANG_06</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1690,7 +1690,7 @@
     <frames>
       <Frame>
         <name>CLIMBFAIL</name>
-        <value>Kid_135</value>
+        <value>Kid_CLIMB_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1699,7 +1699,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_136</value>
+        <value>Kid_CLIMB_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1707,7 +1707,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_137</value>
+        <value>Kid_CLIMB_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1716,7 +1716,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_137</value>
+        <value>Kid_CLIMB_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1725,7 +1725,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_138</value>
+        <value>Kid_CLIMB_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1734,7 +1734,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_138</value>
+        <value>Kid_CLIMB_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1743,7 +1743,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_138</value>
+        <value>Kid_CLIMB_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1752,7 +1752,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_138</value>
+        <value>Kid_CLIMB_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1761,7 +1761,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_137</value>
+        <value>Kid_CLIMB_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1770,7 +1770,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_136</value>
+        <value>Kid_CLIMB_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1778,7 +1778,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_135</value>
+        <value>Kid_CLIMB_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1802,7 +1802,7 @@
     <frames>
       <Frame>
         <name>CLIMBDOWN</name>
-        <value>Kid_148</value>
+        <value>Kid_CLIMB_14</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1810,7 +1810,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_145</value>
+        <value>Kid_CLIMB_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1818,7 +1818,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_144</value>
+        <value>Kid_CLIMB_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1826,7 +1826,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_143</value>
+        <value>Kid_CLIMB_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1835,7 +1835,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_142</value>
+        <value>Kid_CLIMB_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1844,7 +1844,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_141</value>
+        <value>Kid_CLIMB_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1853,7 +1853,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_140</value>
+        <value>Kid_CLIMB_06</value>
         <stoppable>false</stoppable>
         <xOffSet>-23</xOffSet>
         <yOffSet>126</yOffSet>
@@ -1863,7 +1863,7 @@
       
       <Frame>
         <name></name>
-        <value>Kid_138</value>
+        <value>Kid_CLIMB_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1872,7 +1872,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_136</value>
+        <value>Kid_CLIMB_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1880,7 +1880,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_91</value>
+        <value>Kid_HANG_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -1909,7 +1909,7 @@
     <frames>
       <Frame>
         <name>FREEFALL</name>
-        <value>Kid_106</value>
+        <value>Kid_FALL_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>36</yOffSet>
@@ -1917,7 +1917,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_106</value>
+        <value>Kid_FALL_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>42</yOffSet>
@@ -1925,7 +1925,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_106</value>
+        <value>Kid_FALL_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>48</yOffSet>
@@ -1933,7 +1933,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_106</value>
+        <value>Kid_FALL_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>54</yOffSet>
@@ -1941,7 +1941,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_106</value>
+        <value>Kid_FALL_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>60</yOffSet>
@@ -1949,7 +1949,7 @@
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_106</value>
+        <value>Kid_FALL_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>66</yOffSet>
@@ -1972,28 +1972,28 @@
     <frames>
       <Frame>
         <name>STEPFALL</name>
-        <value>Kid_102</value>
+        <value>Kid_FALL_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>6</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_103</value>
+        <value>Kid_FALL_02</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>12</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_104</value>
+        <value>Kid_FALL_03</value>
         <stoppable>false</stoppable>
         <xOffSet>-5</xOffSet>
         <yOffSet>18</yOffSet>
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_105</value>
+        <value>Kid_FALL_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>24</yOffSet>
@@ -2017,7 +2017,7 @@
     <frames>
       <Frame>
         <name>SOFTLAND</name>
-        <value>Kid_107</value>
+        <value>Kid_CROUCH_01</value>
         <stoppable>false</stoppable>
         <sound>normal falling</sound>
         <xOffSet>5</xOffSet>
@@ -2047,91 +2047,91 @@
     <frames>
       <Frame>
         <name>RUNTURN</name>
-        <value>Kid_53</value>
+        <value>Kid_RUNSTOP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-18</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_54</value>
+        <value>Kid_RUNSTOP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>4</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_55</value>
+        <value>Kid_RUNSTOP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>37</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-28</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_56</value>
+        <value>Kid_RUNSTOP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_57</value>
+        <value>Kid_RUNTURN_01</value>
         <stoppable>false</stoppable>
         <xOffSet>32</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_58</value>
+        <value>Kid_RUNTURN_02</value>
         <stoppable>false</stoppable>
         <xOffSet>13</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-18</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_59</value>
+        <value>Kid_RUNTURN_03</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_60</value>
+        <value>Kid_RUNTURN_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_61</value>
+        <value>Kid_RUNTURN_05</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-24</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_62</value>
+        <value>Kid_RUNTURN_06</value>
         <stoppable>false</stoppable>
         <xOffSet>-4</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_63</value>
+        <value>Kid_RUNTURN_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-20</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_64</value>
+        <value>Kid_RUNTURN_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_65</value>
+        <value>Kid_RUNTURN_09</value>
         <stoppable>false</stoppable>
         <xOffSet>-5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2155,7 +2155,7 @@
     <frames>
       <Frame>
         <name>STEPBACK</name>
-        <value>Kid_107</value>
+        <value>Kid_CROUCH_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2178,7 +2178,7 @@
     <frames>
       <Frame>
         <name>TESTFOOT</name>
-        <value>Kid_121</value>
+        <value>Kid_STEP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2186,7 +2186,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_122</value>
+        <value>Kid_STEP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2194,7 +2194,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_122</value>
+        <value>Kid_STEP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2202,14 +2202,14 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_123</value>
+        <value>Kid_STEP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_124</value>
+        <value>Kid_STEP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2217,7 +2217,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_125</value>
+        <value>Kid_STEP_05</value>
         <stoppable>false</stoppable>
         <xOffSet>18</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2225,7 +2225,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_126</value>
+        <value>Kid_STEP_06</value>
         <stoppable>false</stoppable>
         <xOffSet>14</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2234,7 +2234,7 @@
 
       <Frame>
         <name></name>
-        <value>Kid_87</value>
+        <value>Kid_HANG_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2243,7 +2243,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_116</value>
+        <value>Kid_STANDUP_07</value>
         <stoppable>false</stoppable>
         <xOffSet>-37</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2251,7 +2251,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_117</value>
+        <value>Kid_STANDUP_08</value>
         <stoppable>false</stoppable>
         <xOffSet>-9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2259,7 +2259,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_118</value>
+        <value>Kid_STANDUP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2267,7 +2267,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_119</value>
+        <value>Kid_STANDUP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2288,7 +2288,7 @@
     <frames>
       <Frame>
         <name>BUMP</name>
-        <value>Kid_50</value>
+        <value>Kid_TURN_06</value>
         <stoppable>false</stoppable>
         <xOffSet>-18</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2296,7 +2296,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_51</value>
+        <value>Kid_TURN_07</value>
         <sound>touching a wall</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
@@ -2305,7 +2305,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_52</value>
+        <value>Kid_TURN_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2327,7 +2327,7 @@
     <frames>
       <Frame>
         <name>HANGSTRAIGHT</name>
-        <value>Kid_92</value>
+        <value>Kid_HANG_06</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2336,7 +2336,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_93</value>
+        <value>Kid_HANG_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2344,7 +2344,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_93</value>
+        <value>Kid_HANG_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2352,7 +2352,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_92</value>
+        <value>Kid_HANG_06</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2361,7 +2361,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_92</value>
+        <value>Kid_HANG_06</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2370,7 +2370,7 @@
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_91</value>
+        <value>Kid_HANG_05</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2393,56 +2393,56 @@
     <config_type>CONFIG_sprite_kid</config_type>
     <frames>
       <Frame>
-        <name>STANDJUMP</name>
-        <value>Kid_16</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-2</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_17</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-2</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_18</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_19</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
-        <name>STANDJUMP</name>
-        <value>Kid_20</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_05</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_21</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_06</value>
         <stoppable>false</stoppable>
         <xOffSet>10</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-16</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_22</value>
+        <name>TAKEOFF</name>
+        <value>Kid_JUMP_07</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2450,7 +2450,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_23</value>
+        <value>Kid_JUMP_08</value>
         <stoppable>false</stoppable>
         <xOffSet>32</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2458,7 +2458,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_24</value>
+        <value>Kid_JUMP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>41</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2466,21 +2466,23 @@
       </Frame>
       <Frame>
         <name>SJLAND</name>
-        <value>Kid_25</value>
+        <value>Kid_JUMP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>23</xOffSet>
         <yOffSet>-12</yOffSet>
         <xDraw>-44</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_26</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_11</value>
         <stoppable>false</stoppable>
         <xOffSet>4</xOffSet>
         <yOffSet>12</yOffSet>
         <xDraw>-30</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_27</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_12</value>
         <stoppable>false</stoppable>
         <sound>Running 2</sound>
         <xOffSet>19</xOffSet>
@@ -2488,14 +2490,16 @@
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_28</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_13</value>
         <stoppable>false</stoppable>
         <xOffSet>-14</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_29</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_14</value>
         <stoppable>false</stoppable>
         <sound>Running 2</sound>
         <xOffSet>23</xOffSet>
@@ -2503,28 +2507,32 @@
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_30</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_15</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_31</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_16</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_32</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_17</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-6</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_33</value>
+        <name>LAND</name>
+        <value>Kid_JUMP_18</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2547,8 +2555,8 @@
     <config_type>CONFIG_sprite_kid</config_type>
     <frames>
       <Frame>
-        <name>RUNJUMP</name>
-        <value>Kid_34</value>
+        <name>TAKEOFF</name>
+        <value>Kid_RUNJUMP_01</value>
         <sound>running 2</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
@@ -2556,32 +2564,32 @@
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_35</value>
+        <name>TAKEOFF</name>
+        <value>Kid_RUNJUMP_02</value>
         <stoppable>false</stoppable>
         <xOffSet>23</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_36</value>
+        <name>TAKEOFF</name>
+        <value>Kid_RUNJUMP_03</value>
         <stoppable>false</stoppable>
         <xOffSet>27</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-22</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_37</value>
+        <name>TAKEOFF</name>
+        <value>Kid_RUNJUMP_04</value>
         <stoppable>false</stoppable>
         <xOffSet>14</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-26</xDraw>
       </Frame>
       <Frame>
-        <name>STANDJUMP</name>
-        <value>Kid_38</value>
+        <name>TAKEOFF</name>
+        <value>Kid_RUNJUMP_05</value>
         <sound>running 2</sound>
         <stoppable>false</stoppable>
         <xOffSet>23</xOffSet>
@@ -2589,8 +2597,8 @@
         <xDraw>-8</xDraw>
       </Frame>
       <Frame>
-        <name></name>
-        <value>Kid_39</value>
+        <name>TAKEOFF</name>
+        <value>Kid_RUNJUMP_06</value>
         <stoppable>false</stoppable>
         <xOffSet>32</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2598,7 +2606,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_40</value>
+        <value>Kid_RUNJUMP_07</value>
         <stoppable>false</stoppable>
         <xOffSet>55</xOffSet>
         <yOffSet>-6</yOffSet>
@@ -2606,7 +2614,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_41</value>
+        <value>Kid_RUNJUMP_08</value>
         <stoppable>false</stoppable>
         <xOffSet>36</xOffSet>
         <yOffSet>-18</yOffSet>
@@ -2614,22 +2622,22 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_42</value>
+        <value>Kid_RUNJUMP_09</value>
         <stoppable>false</stoppable>
         <xOffSet>37</xOffSet>
         <yOffSet>-4</yOffSet>
         <xDraw>-30</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_43</value>
+        <value>Kid_RUNJUMP_10</value>
         <stoppable>false</stoppable>
         <xOffSet>18</xOffSet>
         <yOffSet>22</yOffSet>
         <xDraw>-28</xDraw>
       </Frame>
       <Frame>
-        <name>RJLANDRUN</name>
-        <value>Kid_44</value>
+        <name>LAND</name>
+        <value>Kid_RUNJUMP_11</value>
         <sound>running 2</sound>
         <stoppable>false</stoppable>
         <xOffSet>18</xOffSet>
@@ -2654,7 +2662,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_178</value>
+        <value>Kid_DEADFALL</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2677,7 +2685,7 @@
     <frames>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_185</value>
+        <value>Kid_BURNED</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2699,7 +2707,7 @@
     <frames>
       <Frame>
         <name></name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>1</yOffSet>
@@ -2709,7 +2717,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>1</yOffSet>
@@ -2718,7 +2726,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>1</yOffSet>
@@ -2727,7 +2735,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>1</yOffSet>
@@ -2736,7 +2744,7 @@
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_177</value>
+        <value>Kid_IMPALE</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2759,7 +2767,7 @@
     <frames>
       <Frame>
         <name></name>
-        <value>Kid_102</value>
+        <value>Kid_FALL_01</value>
         <stoppable>false</stoppable>
         <xOffSet>5</xOffSet>
         <yOffSet>6</yOffSet>
@@ -2767,7 +2775,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_103</value>
+        <value>Kid_FALL_02</value>
         <stoppable>false</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>12</yOffSet>
@@ -2775,7 +2783,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_104</value>
+        <value>Kid_FALL_03</value>
         <stoppable>false</stoppable>
         <xOffSet>-5</xOffSet>
         <yOffSet>18</yOffSet>
@@ -2783,7 +2791,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_105</value>
+        <value>Kid_FALL_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>24</yOffSet>
@@ -2807,7 +2815,7 @@
     <frames>
       <Frame>
         <name>STOOP</name>
-        <value>Kid_107</value>
+        <value>Kid_CROUCH_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2815,7 +2823,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_108</value>
+        <value>Kid_CROUCH_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2823,7 +2831,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_109</value>
+        <value>Kid_CROUCH_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -2832,70 +2840,70 @@
       <!--
         <Frame>
           <name>STOOP</name>
-          <value>Kid_119</value>
+          <value>Kid_STANDUP_10</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_118</value>
+          <value>Kid_STANDUP_09</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_117</value>
+          <value>Kid_STANDUP_08</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_116</value>
+          <value>Kid_STANDUP_07</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_115</value>
+          <value>Kid_STANDUP_06</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_114</value>
+          <value>Kid_STANDUP_05</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_113</value>
+          <value>Kid_STANDUP_04</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_112</value>
+          <value>Kid_STANDUP_03</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_111</value>
+          <value>Kid_STANDUP_02</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
         </Frame>
         <Frame>
           <name></name>
-          <value>Kid_110</value>
+          <value>Kid_STANDUP_01</value>
           <stoppable>false</stoppable>
           <xOffSet>0</xOffSet>
           <yOffSet>0</yOffSet>
@@ -2903,7 +2911,7 @@
       -->
       <Frame>
         <name></name>
-        <value>Kid_229</value>
+        <value>Kid_SHEATHE_01</value>
         <stoppable>false</stoppable>
         <delay>2.0</delay>
         <xDraw>-13</xDraw>
@@ -2911,91 +2919,91 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_230</value>
+        <value>Kid_SHEATHE_02</value>
         <stoppable>false</stoppable>
         <xDraw>-18</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_231</value>
+        <value>Kid_SHEATHE_03</value>
         <stoppable>false</stoppable>
         <xDraw>-16</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_232</value>
+        <value>Kid_SHEATHE_04</value>
         <stoppable>false</stoppable>
         <xDraw>-18</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_233</value>
+        <value>Kid_SHEATHE_05</value>
         <stoppable>false</stoppable>
         <xDraw>4</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_234</value>
+        <value>Kid_SHEATHE_06</value>
         <stoppable>false</stoppable>
         <xDraw>-3</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_235</value>
+        <value>Kid_SHEATHE_07</value>
         <stoppable>false</stoppable>
         <xDraw>1</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_236</value>
+        <value>Kid_SHEATHE_08</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_237</value>
+        <value>Kid_SHEATHE_09</value>
         <stoppable>false</stoppable>
         <xDraw>-10</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_238</value>
+        <value>Kid_SHEATHE_10</value>
         <stoppable>false</stoppable>
         <xDraw>-10</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_239</value>
+        <value>Kid_SHEATHE_11</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_240</value>
+        <value>Kid_SHEATHE_12</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_241</value>
+        <value>Kid_SHEATHE_13</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_242</value>
+        <value>Kid_SHEATHE_14</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
@@ -3020,7 +3028,7 @@
     <frames>
       <Frame>
         <name></name>
-        <value>Kid_229</value>
+        <value>Kid_SHEATHE_01</value>
         <stoppable>false</stoppable>
         <delay>2.0</delay>
         <xDraw>-13</xDraw>
@@ -3028,28 +3036,28 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_230</value>
+        <value>Kid_SHEATHE_02</value>
         <stoppable>false</stoppable>
         <xDraw>-18</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_231</value>
+        <value>Kid_SHEATHE_03</value>
         <stoppable>false</stoppable>
         <xDraw>-16</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_232</value>
+        <value>Kid_SHEATHE_04</value>
         <stoppable>false</stoppable>
         <xDraw>-18</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_233</value>
+        <value>Kid_SHEATHE_05</value>
         <stoppable>false</stoppable>
         <xDraw>4</xDraw>
         <yDraw>2</yDraw>
@@ -3057,63 +3065,63 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_234</value>
+        <value>Kid_SHEATHE_06</value>
         <stoppable>false</stoppable>
         <xDraw>-3</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_235</value>
+        <value>Kid_SHEATHE_07</value>
         <stoppable>false</stoppable>
         <xDraw>1</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_236</value>
+        <value>Kid_SHEATHE_08</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_237</value>
+        <value>Kid_SHEATHE_09</value>
         <stoppable>false</stoppable>
         <xDraw>-10</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_238</value>
+        <value>Kid_SHEATHE_10</value>
         <stoppable>false</stoppable>
         <xDraw>-10</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_239</value>
+        <value>Kid_SHEATHE_11</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_240</value>
+        <value>Kid_SHEATHE_12</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_241</value>
+        <value>Kid_SHEATHE_13</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_242</value>
+        <value>Kid_SHEATHE_14</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
@@ -3139,7 +3147,7 @@
     <frames>
       <Frame>
         <name>fastsheathe</name>
-        <value>Kid_234</value>
+        <value>Kid_SHEATHE_06</value>
         <stoppable>false</stoppable>
         <xDraw>-3</xDraw>
         <yDraw>2</yDraw>
@@ -3147,56 +3155,56 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_235</value>
+        <value>Kid_SHEATHE_07</value>
         <stoppable>false</stoppable>
         <xDraw>1</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_236</value>
+        <value>Kid_SHEATHE_08</value>
         <stoppable>false</stoppable>
         <xDraw>-11</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_237</value>
+        <value>Kid_SHEATHE_09</value>
         <stoppable>false</stoppable>
         <xDraw>-10</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_238</value>
+        <value>Kid_SHEATHE_10</value>
         <stoppable>false</stoppable>
         <xDraw>-10</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_239</value>
+        <value>Kid_SHEATHE_11</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_240</value>
+        <value>Kid_SHEATHE_12</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_241</value>
+        <value>Kid_SHEATHE_13</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_242</value>
+        <value>Kid_SHEATHE_14</value>
         <stoppable>false</stoppable>
         <xDraw>-13</xDraw>
         <yDraw>2</yDraw>
@@ -3222,7 +3230,7 @@
     <frames>
       <Frame>
         <name>DRINKPOTION</name>
-        <value>Kid_191</value>
+        <value>Kid_DRINK_01</value>
         <stoppable>false</stoppable>
         <xOffSet>18</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3230,7 +3238,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_192</value>
+        <value>Kid_DRINK_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3239,7 +3247,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_193</value>
+        <value>Kid_DRINK_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3247,7 +3255,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_194</value>
+        <value>Kid_DRINK_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3255,7 +3263,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_195</value>
+        <value>Kid_DRINK_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3263,7 +3271,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_196</value>
+        <value>Kid_DRINK_06</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3271,7 +3279,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_197</value>
+        <value>Kid_DRINK_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3279,7 +3287,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_198</value>
+        <value>Kid_DRINK_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3287,7 +3295,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_199</value>
+        <value>Kid_DRINK_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3295,7 +3303,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_200</value>
+        <value>Kid_DRINK_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3303,7 +3311,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_201</value>
+        <value>Kid_DRINK_11</value>
         <sound>drinking</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
@@ -3312,7 +3320,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_202</value>
+        <value>Kid_DRINK_12</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3320,7 +3328,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_203</value>
+        <value>Kid_DRINK_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3328,7 +3336,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_204</value>
+        <value>Kid_DRINK_14</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3336,7 +3344,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_205</value>
+        <value>Kid_DRINK_15</value>
         <stoppable>false</stoppable>
         <delay>2</delay>
         <xOffSet>0</xOffSet>
@@ -3345,7 +3353,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_201</value>
+        <value>Kid_DRINK_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3353,7 +3361,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_198</value>
+        <value>Kid_DRINK_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3377,7 +3385,7 @@
     <frames>
       <Frame>
         <name>DRINKPOTION</name>
-        <value>Kid_191</value>
+        <value>Kid_DRINK_01</value>
         <stoppable>false</stoppable>
         <xOffSet>18</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3385,7 +3393,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_192</value>
+        <value>Kid_DRINK_02</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3394,7 +3402,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_193</value>
+        <value>Kid_DRINK_03</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3402,7 +3410,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_194</value>
+        <value>Kid_DRINK_04</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3410,7 +3418,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_195</value>
+        <value>Kid_DRINK_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3418,7 +3426,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_196</value>
+        <value>Kid_DRINK_06</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3426,7 +3434,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_197</value>
+        <value>Kid_DRINK_07</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3434,7 +3442,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_198</value>
+        <value>Kid_DRINK_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3442,7 +3450,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_199</value>
+        <value>Kid_DRINK_09</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3450,7 +3458,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_200</value>
+        <value>Kid_DRINK_10</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3458,7 +3466,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_201</value>
+        <value>Kid_DRINK_11</value>
         <sound>drinking</sound>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
@@ -3467,7 +3475,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_202</value>
+        <value>Kid_DRINK_12</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3475,7 +3483,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_203</value>
+        <value>Kid_DRINK_13</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3483,7 +3491,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_204</value>
+        <value>Kid_DRINK_14</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3491,7 +3499,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_205</value>
+        <value>Kid_DRINK_15</value>
         <stoppable>false</stoppable>
         <delay>2</delay>
         <xOffSet>0</xOffSet>
@@ -3500,7 +3508,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_201</value>
+        <value>Kid_DRINK_11</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3508,7 +3516,7 @@
       </Frame>
       <Frame>
         <name></name>
-        <value>Kid_198</value>
+        <value>Kid_DRINK_08</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3533,7 +3541,7 @@
     <frames>
       <Frame>
         <name>ENGARDE</name>
-        <value>Kid_207</value>
+        <value>Kid_ENGARDE_01</value>
         <stoppable>true</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3541,7 +3549,7 @@
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_208</value>
+        <value>Kid_ENGARDE_02</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3549,7 +3557,7 @@
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_209</value>
+        <value>Kid_ENGARDE_03</value>
         <stoppable>true</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3557,7 +3565,7 @@
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_210</value>
+        <value>Kid_ENGARDE_04</value>
         <stoppable>true</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3583,7 +3591,7 @@
     <frames>
       <Frame>
         <name>READY</name>
-        <value>Kid_158</value><!-- copy of 171 i havent found-->
+        <value>Kid_READY_01</value><!-- copy of 171 i havent found-->
         <stoppable>true</stoppable>
         <delay>0.5</delay>
         <xOffSet>0</xOffSet>
@@ -3592,7 +3600,7 @@
         <xDraw>2</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_170</value><!-- copy of 171 i havent found-->
+        <value>Kid_READY_02</value><!-- copy of 171 i havent found-->
         <stoppable>true</stoppable>
         <delay>0.9</delay>
         <xOffSet>0</xOffSet>
@@ -3602,7 +3610,7 @@
       </Frame>
       <Frame>
         <name>LOOP</name>
-        <value>Kid_171</value>
+        <value>Kid_READY_03</value>
         <stoppable>true</stoppable>
         <delay>0.9</delay>
         <xOffSet>0</xOffSet>
@@ -3627,7 +3635,7 @@
     <frames>
       <Frame>
         <name>ADVANCE</name>
-        <value>Kid_158</value>
+        <value>Kid_READY_01</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3635,14 +3643,14 @@
         <xDraw>2</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_163</value>
+        <value>Kid_ADVANCE_01</value>
         <stoppable>true</stoppable>
         <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_164</value>
+        <value>Kid_ADVANCE_02</value>
         <stoppable>true</stoppable>
         <xOffSet>18</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3650,7 +3658,7 @@
         <xDraw>-14</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_165</value>
+        <value>Kid_ADVANCE_03</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3675,7 +3683,7 @@
     <config_type>CONFIG_sprite_kid</config_type>
     <frames>
       <Frame>
-        <value>Kid_155</value>
+        <value>Kid_STRIKE_05</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3683,7 +3691,7 @@
         <xDraw>16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_156</value>
+        <value>Kid_STRIKE_06</value>
         <stoppable>false</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3691,7 +3699,7 @@
         <xDraw>16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_157</value>
+        <value>Kid_STRIKE_07</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3699,7 +3707,7 @@
         <xDraw>-10</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_158</value>
+        <value>Kid_READY_01</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3722,7 +3730,7 @@
     <frames>
       <Frame>
         <name>ADVANCE</name>
-        <value>Kid_160</value>
+        <value>Kid_RETREAT</value>
         <stoppable>false</stoppable>
         <xOffSet>-14</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3730,7 +3738,7 @@
         <xDraw>-12</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_157</value>
+        <value>Kid_STRIKE_07</value>
         <stoppable>true</stoppable>
         <xOffSet>-9</xOffSet>
         <yOffSet>0</yOffSet>
@@ -3752,7 +3760,7 @@
     <config_type>CONFIG_sprite_kid</config_type>
     <frames>
       <Frame>
-        <value>Kid_151</value>
+        <value>Kid_STRIKE_01</value>
         <stoppable>false</stoppable>
         <name>READYBLOCK</name>
         <xOffSet>0</xOffSet>
@@ -3761,7 +3769,7 @@
         <xDraw>14</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_152</value>
+        <value>Kid_STRIKE_02</value>
         <stoppable>true</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <xOffSet>0</xOffSet>
@@ -3770,7 +3778,7 @@
         <xDraw>12</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_153</value>
+        <value>Kid_STRIKE_03</value>
         <stoppable>true</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <xOffSet>0</xOffSet>
@@ -3779,7 +3787,7 @@
         <xDraw>16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_154</value>
+        <value>Kid_STRIKE_04</value>
         <name>STRIKE</name><!-- THIS NAME IS USEFULL FOR TAKE THE HIT FRAME IF TOUCH KID..LOOSES ENERGY -->
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
@@ -3788,7 +3796,7 @@
         <xDraw>16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_155</value>
+        <value>Kid_STRIKE_05</value>
         <stoppable>true</stoppable>
         <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
         <xOffSet>0</xOffSet>
@@ -3797,7 +3805,7 @@
         <xDraw>16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_156</value>
+        <value>Kid_STRIKE_06</value>
         <stoppable>true</stoppable>
         <name>READYBLOCK</name>
         <xOffSet>0</xOffSet>
@@ -3806,7 +3814,7 @@
         <xDraw>16</xDraw>
       </Frame>
       <Frame>
-        <value>Kid_157</value>
+        <value>Kid_STRIKE_07</value>
         <stoppable>true</stoppable>
         <name>READYBLOCK</name>
         <xOffSet>0</xOffSet>

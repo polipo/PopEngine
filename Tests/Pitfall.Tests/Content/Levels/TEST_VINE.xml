@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Level>
+  <startroom>1</startroom>
+  <rows>
+    <RoomRow>
+      <columns>
+        <RoomColumn><RoomIndex>2</RoomIndex><FilePath>TEST_LEFT.xml</FilePath></RoomColumn>
+        <RoomColumn><RoomIndex>1</RoomIndex><FilePath>TEST_VINE.xml</FilePath></RoomColumn>
+      </columns>
+    </RoomRow>
+  </rows>
+</Level>

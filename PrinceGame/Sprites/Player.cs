@@ -28,6 +28,11 @@ public class Player : Sprite
     private const int BASE_LEFT = 46;
     private const int BASE_RIGHT = 68;
     private const string SEQUENCES = "KID";
+
+    // Names of the frames of a jump with the feet on the floor, before and after the flight
+    private const string TAKEOFF_FRAME = "TAKEOFF";
+    private const string LAND_FRAME = "LAND";
+
     private const int WEIGHT_DISTANCE = 14;
     private const int TILE_SHIFT = 6;
     private const int LAST_TILE_PIXEL = 54;
@@ -825,7 +830,7 @@ public class Player : Sprite
         Rectangle playerBounds = _position.Bounding;
         //Find how many tiles are near on the left
         Vector4 v4 = SpriteRoom.getBoundTiles(playerBounds);
-        bool isJumping = spriteState.Value().state == Enumeration.State.runjump || spriteState.Value().state == Enumeration.State.standjump;
+        bool isInAir = IsInAir();
 
         // For each potentially colliding Tile, warning the for check only the player row ground..W
         for (int y = Convert.ToInt32(Math.Truncate(v4.Z)); y <= Convert.ToInt32(Math.Truncate(v4.W)); y++)
@@ -838,7 +843,7 @@ public class Player : Sprite
                 Enumeration.TileType tileType = SpriteRoom.GetType(x, y);
 
                 // Who jumps over a plate or a loose floor does not press it
-                if (isJumping && (tileType == Enumeration.TileType.pressplate || tileType == Enumeration.TileType.closeplate || tileType == Enumeration.TileType.loose))
+                if (isInAir && (tileType == Enumeration.TileType.pressplate || tileType == Enumeration.TileType.closeplate || tileType == Enumeration.TileType.loose))
                 {
                     continue;
                 }
@@ -1398,6 +1403,15 @@ public class Player : Sprite
     private int GetRow()
     {
         return (int)SpriteRoom.getCenterTile(_position.Bounding).Y;
+    }
+
+    /// <summary>Tells if the prince is in the part of a jump without the feet on the floor.</summary>
+    /// <returns>True from the end of the run-up to the landing.</returns>
+    private bool IsInAir()
+    {
+        Enumeration.State state = spriteState.Value().state;
+        bool isJumping = state == Enumeration.State.runjump || state == Enumeration.State.standjump;
+        return isJumping && sprite.CurrentFrame.name != TAKEOFF_FRAME && sprite.CurrentFrame.name != LAND_FRAME;
     }
 
     /// <summary>Tells if there is a floor under the prince, so that he can jump.</summary>

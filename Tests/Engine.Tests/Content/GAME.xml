@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Data used only by the tests of the engine; the images are never loaded. -->
+<Game tileSize="32">
+  <Physics walkSpeed="120" jumpSpeed="300" gravity="900" maxFallSpeed="480" climbSpeed="90" />
+  <Tile type="floor" image="none" solid="true" />
+  <Tile type="ladder" image="none" ladder="true" />
+</Game>

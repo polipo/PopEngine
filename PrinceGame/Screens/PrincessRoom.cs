@@ -195,14 +195,14 @@ namespace PrinceGame
 
             if (hourglass > 0)
             {
-                DrawObject(spriteBatch, GetImage("hourglass_" + hourglass), 152, 168);
+                DrawObject(spriteBatch, GetImage("hourglass_LEVEL_" + hourglass), 152, 168);
             }
 
             DrawObject(spriteBatch, GetImage("pillar"), 240, 167);
 
             if (sand >= 0)
             {
-                DrawObject(spriteBatch, GetImage("sand_" + sand), 160, 164);
+                DrawObject(spriteBatch, GetImage("sand_FALL_" + sand), 160, 164);
             }
 
             Rectangle screen = new Rectangle(0, 0, DOS_WIDTH * SCALE, SCREEN_HEIGHT * SCALE);

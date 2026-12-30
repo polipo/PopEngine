@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The vine is so near the side that it swings out of the room. -->
+<Map>
+  <Vine image="none" x="10" y="0" length="60" angle="60" seconds="2" />
+  <Row>space  space  space  space</Row>
+  <Row>space  space  space  space</Row>
+  <Row>space  space  space  space</Row>
+  <Row>space  space  space  space</Row>
+  <Row>ground ground ground ground</Row>
+  <Cell row="3" column="0" spriteType="hero" />
+</Map>

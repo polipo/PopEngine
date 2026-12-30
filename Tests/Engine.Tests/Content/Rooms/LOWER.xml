@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space ladder space</Row>
+  <Row>space space ladder space</Row>
+  <Row>space space ladder space</Row>
+  <Row>floor floor floor  floor</Row>
+  <Cell row="2" column="2" spriteType="hero" />
+</Map>

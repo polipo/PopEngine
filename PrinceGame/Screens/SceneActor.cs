@@ -19,11 +19,11 @@ namespace PrinceGame
         private const int SCALE = 2;
 
         private readonly Dictionary<string, XElement> sequences;
-        private readonly Dictionary<int, Point> frameOffsets;
+        private readonly Dictionary<string, Point> frameOffsets;
         private readonly Queue<XElement> steps = new Queue<XElement>();
-        private readonly Queue<int> frames = new Queue<int>();
+        private readonly Queue<string> frames = new Queue<string>();
         private readonly int y;
-        private int frame;
+        private string frame;
         private bool facingRight;
 
         public string Name { get; private set; }
@@ -44,7 +44,7 @@ namespace PrinceGame
 
             XElement file = ContentXml.Load(SPRITES + name + "/" + name.ToUpperInvariant() + SEQUENCE_FILE);
             sequences = file.Descendants("Sequence").ToDictionary(item => ContentXml.Get(item, "name").Value);
-            frameOffsets = file.Descendants("Frame").ToDictionary(item => (int)ContentXml.Get(item, "number"), item => new Point((int)ContentXml.Get(item, "x"), (int)ContentXml.Get(item, "y")));
+            frameOffsets = file.Descendants("Frame").ToDictionary(item => ContentXml.Get(item, "name").Value, item => new Point((int)ContentXml.Get(item, "x"), (int)ContentXml.Get(item, "y")));
 
             Play(sequence);
             Advance();
@@ -110,9 +110,9 @@ namespace PrinceGame
             switch (step.Name.LocalName)
             {
                 case "Show":
-                    foreach (string number in ContentXml.Get(step, "frames").Value.Split(' ', System.StringSplitOptions.RemoveEmptyEntries))
+                    foreach (string name in ContentXml.Get(step, "frames").Value.Split(' ', System.StringSplitOptions.RemoveEmptyEntries))
                     {
-                        frames.Enqueue(int.Parse(number));
+                        frames.Enqueue(name);
                     }
 
                     break;
