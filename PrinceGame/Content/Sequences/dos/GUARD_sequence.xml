@@ -432,11 +432,19 @@
         <yDraw>4</yDraw>
       </Frame>
       <Frame>
-        <name>LOOP</name>
         <value>Guard_DROPDEAD_06</value>
         <sound>guard death 1</sound>
         <stoppable>false</stoppable>
         <xOffSet>-18</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-17</xDraw>
+        <yDraw>8</yDraw>
+      </Frame>
+      <Frame>
+        <name>LOOP</name>
+        <value>Guard_DROPDEAD_06</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>-17</xDraw>
         <yDraw>8</yDraw>

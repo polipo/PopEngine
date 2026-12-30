@@ -3830,10 +3830,18 @@
         <yDraw>14</yDraw>
       </Frame>
       <Frame>
-        <name>LOOP</name>
         <value>Kid_BURNED</value>
         <stoppable>false</stoppable>
         <xOffSet>-18</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>2</xDraw>
+        <yDraw>14</yDraw>
+      </Frame>
+      <Frame>
+        <name>LOOP</name>
+        <value>Kid_BURNED</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
         <xDraw>2</xDraw>
         <yDraw>14</yDraw>
