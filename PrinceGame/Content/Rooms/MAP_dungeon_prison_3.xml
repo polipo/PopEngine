@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Map>
-  <Row>block block block block block block block block block block</Row>
-  <Row>posts floor floor floor torch floor torch floor floor posts</Row>
-  <Row>block block block block block block block block block block</Row>
-  <Cell row="1" column="7" spriteType="guard" />
-</Map>

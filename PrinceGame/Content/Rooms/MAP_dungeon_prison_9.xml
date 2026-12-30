@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Map>
-  <Row>pressplate space       space exit:exit_close_left_up exit:exit_close_right_up space:brick space space       space block</Row>
-  <Row>posts      floor:brick torch exit:exit_close_left    exit:exit_close_right    torch       floor floor:brick floor block</Row>
-  <Row>block      block       block block                   block                    block       block block       block block</Row>
-</Map>

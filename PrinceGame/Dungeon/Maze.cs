@@ -20,6 +20,10 @@ namespace PrinceGame
         private const int CHECKPOINT_LOOSE_ROOM = 7;
         private const int CHECKPOINT_LOOSE_COLUMN = 4;
         private const int FALLING_START_LEVEL = 1;
+
+        // The seventh level starts above this room: the prince is seen falling into the one below
+        private const int FALLING_ENTRY_LEVEL = 7;
+        private const int FALLING_ENTRY_ROOM = 17;
         private const int RUNNING_START_LEVEL = 13;
         private const int ROOM_ROWS = 3;
         private const int ROOM_COLUMNS = 10;
@@ -263,6 +267,11 @@ namespace PrinceGame
             if (hasCheckpoint)
             {
                 StartFromCheckpoint();
+            }
+
+            if (levelindex == FALLING_ENTRY_LEVEL && player.SpriteRoom.roomIndex == FALLING_ENTRY_ROOM)
+            {
+                player.EnterRoomBelow(DownRoom(player.SpriteRoom));
             }
 
             Events = new LevelEvents(this);

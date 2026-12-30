@@ -1281,12 +1281,8 @@ public class Player : Swordsman
 
                 return;
             }
-            SpriteRoom = room;
-            _position.Y -= ROOM_HEIGHT;
-            // Y=77
-            //For calculate height fall from damage points calculations..
 
-            PositionFall = new Vector2(Position.X, PositionFall.Y - ROOM_HEIGHT);
+            EnterRoomBelow(room);
         }
         else if (_position.X >= RoomNew.RIGHT_LIMIT && Maze.rooms.Contains(Maze.RightRoom(SpriteRoom)))
         {
@@ -1296,13 +1292,24 @@ public class Player : Swordsman
         {
             ChangeRoom(Maze.LeftRoom(SpriteRoom), ROOM_WIDTH);
         }
-        else if (_position.Y < RoomNew.TOP_LIMIT - 10)
+        else if (_position.Y < RoomNew.TOP_LIMIT - 10 && IsFalling == false)
         {
             RoomNew room = Maze.UpRoom(SpriteRoom);
             SpriteRoom = room;
             //Y=270
             _position.Y += ROOM_HEIGHT;
         }
+    }
+
+    /// <summary>Moves the prince to the room below, at the same height of the level.</summary>
+    /// <param name="room">Room below.</param>
+    public void EnterRoomBelow(RoomNew room)
+    {
+        SpriteRoom = room;
+        _position.Y -= ROOM_HEIGHT;
+
+        // The height of the fall is measured from here
+        PositionFall = new Vector2(Position.X, PositionFall.Y - ROOM_HEIGHT);
     }
 
     //    //FIX SNAP TO THE GRID

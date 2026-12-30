@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Map>
-  <Row>floor floor lava  floor space space space  space space space</Row>
-  <Row>floor floor space space space space spikes space space space</Row>
-  <Row>block block space space space floor block  floor floor floor</Row>
-  <Cell row="0" column="0" spriteType="kid" />
-  <Cell row="2" column="5" item="flaskbig" />
-</Map>
