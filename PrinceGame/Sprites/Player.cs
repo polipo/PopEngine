@@ -825,6 +825,7 @@ public class Player : Sprite
         Rectangle playerBounds = _position.Bounding;
         //Find how many tiles are near on the left
         Vector4 v4 = SpriteRoom.getBoundTiles(playerBounds);
+        bool isJumping = spriteState.Value().state == Enumeration.State.runjump || spriteState.Value().state == Enumeration.State.standjump;
 
         // For each potentially colliding Tile, warning the for check only the player row ground..W
         for (int y = Convert.ToInt32(Math.Truncate(v4.Z)); y <= Convert.ToInt32(Math.Truncate(v4.W)); y++)
@@ -835,6 +836,12 @@ public class Player : Sprite
                 Rectangle tileBounds = SpriteRoom.GetBounds(x, y);
                 Vector2 depth = RectangleExtensions.GetIntersectionDepth(playerBounds, tileBounds);
                 Enumeration.TileType tileType = SpriteRoom.GetType(x, y);
+
+                // Who jumps over a plate or a loose floor does not press it
+                if (isJumping && (tileType == Enumeration.TileType.pressplate || tileType == Enumeration.TileType.closeplate || tileType == Enumeration.TileType.loose))
+                {
+                    continue;
+                }
 
                 switch (tileType)
                 {
@@ -1393,6 +1400,14 @@ public class Player : Sprite
         return (int)SpriteRoom.getCenterTile(_position.Bounding).Y;
     }
 
+    /// <summary>Tells if there is a floor under the prince, so that he can jump.</summary>
+    /// <returns>True if he does not stand over the void.</returns>
+    private bool HasFloor()
+    {
+        Vector2 tile = SpriteRoom.getCenterTile(_position.Bounding);
+        return SpriteRoom.GetCollision((int)tile.X, (int)tile.Y) != Enumeration.TileCollision.Passable;
+    }
+
     /// <summary>Tells if the prince can climb down behind him, and moves him to the edge.</summary>
     /// <returns>True if there is no floor behind and the edge is near.</returns>
     private bool isClimbableDown()
@@ -1678,6 +1693,11 @@ public class Player : Sprite
     }
     public void StandJump(Enumeration.PriorityState priority)
     {
+        if (HasFloor() == false)
+        {
+            return;
+        }
+
         spriteState.Add(Enumeration.State.standjump, priority);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
     }
@@ -1787,6 +1807,11 @@ public class Player : Sprite
 
     public void RunJump()
     {
+        if (HasFloor() == false)
+        {
+            return;
+        }
+
         spriteState.Add(Enumeration.State.runjump);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
     }

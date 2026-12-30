@@ -12,6 +12,10 @@ namespace PrinceGame
         private const string SEQUENCE_SUFFIX = "_sequence.xml";
         private const float DEPTH = 0.5f;
 
+        // Rows of a fall: up to the first it does no harm, from the third it kills
+        private const int SAFE_FALL_ROWS = 1;
+        private const int DEADLY_FALL_ROWS = 3;
+
         private bool m_sword = false;
         public const int SPRITE_SIZE_X = 114;
         public const int SPRITE_SIZE_Y = 114;
@@ -155,24 +159,25 @@ namespace PrinceGame
                 _position.Y = tileBounds.Bottom - _position._spriteRealSize.Y;
                 
                 //CHECK IF LOOSE ENERGY...
-                int Rem = 0;
-                Rem = Convert.ToInt32(Math.Truncate(Math.Abs(Position.Y - PositionFall.Y))) / Tile.REALHEIGHT;
+                int rows = (int)Math.Round(Math.Abs(Position.Y - PositionFall.Y) / Tile.HEIGHT);
 
-                if (Rem == 0)
+                if (rows <= SAFE_FALL_ROWS)
                 {
                     (Maze.Resources.Load<SoundEffect>("Sounds/dos/falling echo".ToUpper())).Play();
                 }
-                else if (Rem >= 1 & Rem < 3)
+                else if (rows < DEADLY_FALL_ROWS)
                 {
                     (Maze.Resources.Load<SoundEffect>("Sounds/dos/loosing a life falling".ToUpper())).Play();
+                    Energy = Energy - 1;
                 }
                 else
                 {
                     (Maze.Resources.Load<SoundEffect>("Sounds/dos/falling".ToUpper())).Play();
                     //you should dead!!!
                     DeadFall();
+                    Energy = 0;
                 }
-                Energy = Energy - Rem;
+
                 spriteState.Add(Enumeration.State.crouch, Enumeration.PriorityState.Force, true);
             sprite.PlayAnimation(spriteSequence, spriteState.Value());
                 SpriteRoom.LooseShake();
