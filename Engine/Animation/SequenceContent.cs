@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Content;
 
 namespace GameEngine
@@ -27,6 +28,16 @@ namespace GameEngine
 
         /// <summary>Folder of the sounds.</summary>
         public static string Sounds { get; set; } = "Sounds/";
+
+        /// <summary>Plays a sound of the running game; without graphics nothing is played.</summary>
+        /// <param name="name">Name of the sound, without its folder.</param>
+        public static void PlaySound(string name)
+        {
+            if (Resources != null)
+            {
+                Resources.Load<SoundEffect>(Sounds + name.ToUpper()).Play();
+            }
+        }
 
         /// <summary>Sets the folder of the images of a config_type.</summary>
         /// <param name="type">Name of the config_type written in the sequence files.</param>

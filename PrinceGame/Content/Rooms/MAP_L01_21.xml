@@ -3,5 +3,5 @@
   <Row>posts floor:brick floor torch floor:brick torch floor:brick floor floor:brick posts</Row>
   <Row>block block       block block block       block block       block block       block</Row>
   <Row>block block       block block block       block block       block block       block</Row>
-  <Cell row="0" column="6" spriteType="guard" />
+  <Cell row="0" column="6" spriteType="guard" skill="0" color="2" />
 </Map>

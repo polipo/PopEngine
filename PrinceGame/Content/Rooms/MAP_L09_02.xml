@@ -3,6 +3,6 @@
   <Row>torch floor:brick floor posts rubble      rubble posts torch floor:brick gate:closed</Row>
   <Row>block block       block block block       block  block block block       block</Row>
   <Row>block block       block posts space:brick space  posts torch floor       posts</Row>
-  <Cell row="0" column="7" spriteType="guard" />
+  <Cell row="0" column="7" spriteType="guard" skill="3" color="6" />
   <Cell row="0" column="9" switchButton="209" timeOpen="8" />
 </Map>

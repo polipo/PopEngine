@@ -4,5 +4,5 @@
   <Row>floor:brick pressplate posts floor:brick torch floor:brick torch floor floor posts</Row>
   <Row>block       block      block block       block block       block block block block</Row>
   <Cell row="1" column="1" switchButton="1111" />
-  <Cell row="1" column="3" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="1" column="3" spriteType="guard" spriteEffect="FlipHorizontally" skill="1" color="1" />
 </Map>

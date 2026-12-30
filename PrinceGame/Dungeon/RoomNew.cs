@@ -102,7 +102,7 @@ namespace PrinceGame
                         nextTileType = new Column(cells[ix + 1, y]).tileType;
                     }
 
-                    tiles[x, y] = LoadTile(cell.tileType, cell.state, cell.switchButton, cell.item, nextTileType, cell.timeOpen);
+                    tiles[x, y] = LoadTile(cell.tileType, cell.state, cell.switchButton, cell.item, nextTileType);
 
                     Rectangle rect = new Rectangle(x * Convert.ToInt32(Math.Truncate(Tile.Size.X)), y * Convert.ToInt32(Math.Truncate(Tile.Size.Y)) - BOTTOM_BORDER, Convert.ToInt32(tiles[x, y].Texture.Width), Convert.ToInt32(tiles[x, y].Texture.Height));
                     Vector2 v = new Vector2(rect.X, rect.Y);
@@ -121,7 +121,7 @@ namespace PrinceGame
                             break; 
 
                         case Enumeration.SpriteType.guard:
-                            Guard g = new Guard(this, GetSpritePosition(x, y), maze.graphicsDevice, cell.spriteEffect);
+                            Guard g = new Guard(this, GetSpritePosition(x, y), maze.graphicsDevice, cell.spriteEffect, cell.skill, cell.color);
                             maze.sprites.Add(g);
                             break;
 
@@ -148,7 +148,7 @@ namespace PrinceGame
             }
         }
 
-        private Tile LoadTile(Enumeration.TileType tiletype, Enumeration.StateTile state, int switchButton, Enumeration.Items item, Enumeration.TileType nextTileType, float timeOpen)
+        private Tile LoadTile(Enumeration.TileType tiletype, Enumeration.StateTile state, int switchButton, Enumeration.Items item, Enumeration.TileType nextTileType)
         {
             switch (tiletype)
             {
@@ -165,7 +165,7 @@ namespace PrinceGame
                     return new ClosePlate(this, tiletype, state, switchButton, nextTileType);
 
                 case Enumeration.TileType.gate:
-                    return new Gate(this, tiletype, state, switchButton, nextTileType, timeOpen);
+                    return new Gate(this, tiletype, state, switchButton, nextTileType);
 
                 case Enumeration.TileType.mirror:
                     return new Mirror(this, tiletype, state, nextTileType);
@@ -586,7 +586,15 @@ namespace PrinceGame
             // (int)Math.Floor((float)position.X / Tile.WIDTH);
             int y = Convert.ToInt32(Math.Truncate(coordinate.Y));
             //(int)Math.Ceiling(((float)(position.Y - RoomNew.BOTTOM_BORDER) / Tile.HEIGHT));
-            Tile t = new Tile(this, tileType, Enumeration.StateTile.normal, Enumeration.TileType.space);
+            PutTile(x, y, new Tile(this, tileType, Enumeration.StateTile.normal, Enumeration.TileType.space));
+        }
+
+        /// <summary>Puts a tile in the place of another one.</summary>
+        /// <param name="x">Column of the tile.</param>
+        /// <param name="y">Row of the tile.</param>
+        /// <param name="t">New tile.</param>
+        public void PutTile(int x, int y, Tile t)
+        {
             Position p = new Position(tiles[x, y].Position._screenRealSize, tiles[x, y].Position._spriteRealSize);
             p.X = tiles[x, y].Position.X;
             p.Y = tiles[x, y].Position.Y;

@@ -3,5 +3,5 @@
   <Row>block space posts floor:brick floor  posts floor floor:brick floor block</Row>
   <Row>block floor posts space:brick space  posts floor floor       floor block</Row>
   <Row>block block block rubble      rubble block block block       block block</Row>
-  <Cell row="1" column="7" item="flask" />
+  <Cell row="1" column="7" item="inverter" />
 </Map>

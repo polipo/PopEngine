@@ -3,7 +3,7 @@
   <Row>floor posts space:brick space space      panelwof    block block block block</Row>
   <Row>block block floor:brick floor closeplate gate:opened posts torch floor posts</Row>
   <Row>block block block       block block      block       block block block block</Row>
-  <Cell row="1" column="3" item="flask" />
+  <Cell row="1" column="3" item="poison" />
   <Cell row="1" column="4" switchButton="1314" />
   <Cell row="1" column="5" switchButton="1315" timeOpen="100000" />
   <Cell row="1" column="8" item="flask" />

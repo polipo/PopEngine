@@ -24,7 +24,7 @@ namespace PrinceGame
         //used for build view of romm
         public static int REALWIDTH = 128;
         //used for build view of romm
-        public static int PERSPECTIVE = 26;
+        public const int PERSPECTIVE = 26;
         //26 isometric shift x right
         public static readonly int HEIGHT_VISIBLE = REALHEIGHT - HEIGHT - 6;
 

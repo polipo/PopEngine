@@ -4,5 +4,5 @@
   <Row>space  space  space:brick posts      floor floor floor floor floor posts</Row>
   <Row>spikes spikes spikes      block      block block block block block block</Row>
   <Cell row="0" column="3" switchButton="503" />
-  <Cell row="0" column="5" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="0" column="5" spriteType="guard" spriteEffect="FlipHorizontally" skill="7" color="5" />
 </Map>

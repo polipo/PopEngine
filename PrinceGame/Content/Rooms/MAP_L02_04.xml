@@ -3,5 +3,5 @@
   <Row>block space       space space space:brick space space       space space space</Row>
   <Row>posts floor       floor torch floor:brick torch floor:brick loose loose floor:brick</Row>
   <Row>block space:brick floor posts floor:brick floor posts       floor floor block</Row>
-  <Cell row="1" column="0" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="1" column="0" spriteType="guard" spriteEffect="FlipHorizontally" skill="1" color="1" />
 </Map>

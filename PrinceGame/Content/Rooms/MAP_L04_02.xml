@@ -4,5 +4,5 @@
   <Row>floor archbot  pressplate archbot  torch    floor    archbot  floor    archbot  floor</Row>
   <Row>block block    block      block    block    block    block    block    block    block</Row>
   <Cell row="1" column="2" switchButton="212" />
-  <Cell row="1" column="4" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="1" column="4" spriteType="guard" spriteEffect="FlipHorizontally" skill="4" color="7" />
 </Map>

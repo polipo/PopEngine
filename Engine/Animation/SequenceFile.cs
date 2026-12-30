@@ -32,6 +32,26 @@ namespace GameEngine
             return loaded[path];
         }
 
+        /// <summary>Gets a private copy of the sequences of a file with images and sounds, that can be changed.</summary>
+        /// <param name="path">Path of the file, from the folder of the game.</param>
+        /// <param name="type">Name of the config_type with the images to use, null for those written in the file.</param>
+        /// <returns>The sequences, not shared with others.</returns>
+        /// <exception cref="InvalidDataException">If the file has an unknown element or a command with a wrong name.</exception>
+        public static List<Sequence> LoadCopy(string path, string type = null)
+        {
+            List<Sequence> sequences = Read(path);
+            foreach (Sequence sequence in sequences)
+            {
+                sequence.config_type = type != null ? type : sequence.config_type;
+                if (SequenceContent.Resources != null)
+                {
+                    sequence.Initialize(SequenceContent.Resources);
+                }
+            }
+
+            return sequences;
+        }
+
         /// <summary>Forgets the files already read, because the images have changed.</summary>
         public static void Clear()
         {

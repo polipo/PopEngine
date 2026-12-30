@@ -6,5 +6,5 @@
   <Cell row="0" column="0" switchButton="200" />
   <Cell row="0" column="6" item="flask" />
   <Cell row="0" column="7" switchButton="207" />
-  <Cell row="2" column="4" spriteType="guard" />
+  <Cell row="2" column="4" spriteType="guard" skill="3" color="6" />
 </Map>

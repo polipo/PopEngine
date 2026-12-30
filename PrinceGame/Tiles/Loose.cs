@@ -4,14 +4,13 @@
 
 using System;
 using Microsoft.Xna.Framework;
-using Microsoft.Xna.Framework.Audio;
 
 namespace PrinceGame
 {
     /// <summary>Floor that shakes and falls when someone walks on it.</summary>
     public class Loose : Tile
     {
-        private const float FALL_SECONDS = 0.5f;
+        private const float FALL_SECONDS = 11 / 12f;
 
         public float elapsedTimeOpen = 0;
 
@@ -114,7 +113,7 @@ namespace PrinceGame
                     }
                     else
                     {
-                        (Maze.Resources.Load<SoundEffect>(PrinceScreen.CONFIG_SOUNDS + "tile crashing into the floor".ToUpper())).Play();
+                        SequenceContent.PlaySound("TILE CRASHING INTO THE FLOOR");
                         room.SubsTile(Coordinates, Enumeration.TileType.rubble);
                     }
                 }

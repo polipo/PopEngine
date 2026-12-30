@@ -5,7 +5,7 @@
   <Row>floor pillarbottom torch exit:exit_close_left exit:exit_close_right torch floor pillarbottom pressplate gate:closed</Row>
   <Cell row="0" column="1" switchButton="801" />
   <Cell row="0" column="9" switchButton="809" timeOpen="8" />
-  <Cell row="2" column="2" spriteType="guard" />
+  <Cell row="2" column="2" spriteType="guard" skill="4" color="3" />
   <Cell row="2" column="3" switchButton="823" />
   <Cell row="2" column="4" switchButton="824" />
   <Cell row="2" column="8" switchButton="828" />

@@ -2,13 +2,12 @@
 using System.Collections.Generic;
 using System.Linq;
 using Microsoft.Xna.Framework;
-using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Graphics;
 using System.IO;
 
 namespace PrinceGame
 {
-public class Player : Sprite
+public class Player : Swordsman
 {
     // Seconds of a frame of the animations, changed by the debug keys + and -
     private const float DEBUG_SPEED_STEP = 0.01f;
@@ -25,9 +24,36 @@ public class Player : Sprite
     // Distances of the DOS version, where a tile is 14 units wide, in pixels
     private const int ROOM_WIDTH = 640;
     private const int ROOM_HEIGHT = 378;
-    private const int BASE_LEFT = 46;
-    private const int BASE_RIGHT = 68;
     private const string SEQUENCES = "KID";
+    private const int MAX_LIVE_POINTS = 10;
+    private const int SHADOW_LEVEL = 4;
+
+    // Distances of a fight, in units of the DOS version
+    private const int DRAW_BEHIND = -10;
+    private const int DRAW_DISTANCE = 90;
+    private const int BUMP_DISTANCE = 15;
+
+    // Times in frames of the animation
+    private const int SHEATHE_REST = 9;
+    private const int STRIKE_FRAMES = 15;
+    private const int FEATHER_FRAMES = 225;
+
+    // Most pixels of a frame of a fall, after the potion that makes the prince light
+    private const int FEATHER_SPEED = 8;
+    private const string DRUNK_FRAME = "DRUNK";
+    private const string END_FRAME = "END";
+    private const string STAND_FRAME = "STAND";
+
+    // Place in front of the stairs, from the left of the left door
+    private const int STAIRS_SHIFT = -26;
+
+    // Height of a gate, as that of a character, needed to climb under it
+    private const int CLIMB_HEIGHT = 12;
+
+    // Middle of the blades from the left of their tile, half of their width, and right side of the mirror
+    private const int BLADES_MIDDLE = 32;
+    private const int BLADES_HALF = 10;
+    private const int MIRROR_WIDTH = 40;
 
     // Names of the frames of a jump with the feet on the floor, before and after the flight
     private const string TAKEOFF_FRAME = "TAKEOFF";
@@ -53,6 +79,53 @@ public class Player : Sprite
     private const int JUMP_BACK_RIGHT = -35;
 
     private bool canTestEdge;
+    private readonly HashSet<string> usedKeys = new HashSet<string>();
+    private bool isOffGuard;
+    private Enumeration.Items drunkItem;
+    private float strikeFrames;
+    private float featherFrames;
+
+    /// <summary>True after the potion that turns the screen upside down.</summary>
+    public bool IsUpsideDown { get; private set; }
+
+    /// <summary>True while the guards can hear the prince.</summary>
+    public bool IsNoisy
+    {
+        get
+        {
+            Enumeration.State state = spriteState.Value().state;
+            return IsRunning || IsRunJumping || state == Enumeration.State.standjump || state == Enumeration.State.runturn || state == Enumeration.State.runstop || state == Enumeration.State.softland || state == Enumeration.State.medland;
+        }
+    }
+
+    /// <summary>True while the prince runs.</summary>
+    public bool IsRunning
+    {
+        get { return spriteState.Value().state == Enumeration.State.startrun; }
+    }
+
+    /// <summary>True during a running jump.</summary>
+    public bool IsRunJumping
+    {
+        get { return spriteState.Value().state == Enumeration.State.runjump; }
+    }
+
+    /// <summary>True during a fall.</summary>
+    public bool IsFalling
+    {
+        get
+        {
+            Enumeration.State state = spriteState.Value().state;
+            return state == Enumeration.State.freefall || state == Enumeration.State.stepfall || state == Enumeration.State.rjumpfall;
+        }
+    }
+
+    /// <summary>True for a moment after a strike of the prince.</summary>
+    public bool HasJustStruck
+    {
+        get { return strikeFrames > 0; }
+    }
+
     public RoomNew StartRoom = null;
     /// <summary>
     /// Constructors a new player.
@@ -88,17 +161,319 @@ public class Player : Sprite
     public override void Update(GameTime gameTime, GameKeys actions)
     {
         Enumeration.Input input = GetInput(actions);
-        ParseInput(input);
+        float frames = (float)gameTime.ElapsedGameTime.TotalSeconds / AnimationSequence.frameRate;
+        strikeFrames -= frames;
+        featherFrames -= frames;
+        usedKeys.RemoveWhere(key => actions.IsDown(key) == false);
 
-        if (IsAlive == false & IsOnGround == true)
+        if (spriteState.Value().state == Enumeration.State.climbstairs)
         {
-            DeadFall();
+            Animate(gameTime, spriteState);
+            if (FrameName == END_FRAME)
+            {
+                Maze.NextLevel();
+            }
+
             return;
+        }
+
+        if (IsAlive == false && IsOnGround)
+        {
+            ShowDeath();
+            Animate(gameTime, spriteState);
+            return;
+        }
+
+        Enemy enemy = SpriteRoom.SpritesInRoom().OfType<Enemy>().FirstOrDefault(item => item.IsAlive);
+        if (IsArmed)
+        {
+            Fight(actions, enemy);
+        }
+        else if (enemy == null || MeetEnemy(actions, enemy) == false)
+        {
+            ParseInput(input);
         }
 
         HandleCollisionsNew();
 
+        Vector2 previous = Position.Value;
         Animate(gameTime, spriteState);
+        KeepOutOfWalls(previous.X);
+
+        if (IsFalling && featherFrames > 0)
+        {
+            Position.Y = Math.Min(Position.Y, previous.Y + FEATHER_SPEED);
+        }
+
+        if (enemy != null && enemy.SpriteRoom == SpriteRoom)
+        {
+            CheckStrike(enemy);
+        }
+
+        if (spriteState.Value().Name == DRUNK_FRAME)
+        {
+            FeelPotion();
+        }
+    }
+
+    /// <summary>Fights with the sword in the hand, or puts it away if there is no enemy.</summary>
+    /// <param name="actions">Actions of the player.</param>
+    /// <param name="enemy">Enemy in the room, null if there is none.</param>
+    private void Fight(GameKeys actions, Enemy enemy)
+    {
+        int distance = enemy != null ? GetDistance(enemy) : DRAW_DISTANCE;
+        if (enemy == null || enemy.GetSight(this) != Sight.clear || distance >= DRAW_DISTANCE)
+        {
+            if (FrameName == READY_FRAME)
+            {
+                Play(Enumeration.State.resheathe);
+            }
+
+            return;
+        }
+
+        if (distance < BEHIND_DISTANCE)
+        {
+            if (FrameName == READY_FRAME)
+            {
+                TurnWithSword();
+            }
+
+            return;
+        }
+
+        // A key acts once each time it is pressed
+        bool isFacingRight = flip == SpriteEffects.FlipHorizontally;
+        if (IsAsked(actions, SHIFT) && StrikeSword())
+        {
+            usedKeys.Add(SHIFT);
+            strikeFrames = STRIKE_FRAMES;
+        }
+        else if (IsAsked(actions, DOWN))
+        {
+            if (FrameName == READY_FRAME)
+            {
+                usedKeys.Add(DOWN);
+                isOffGuard = true;
+                enemy.Rest(SHEATHE_REST);
+                Play(Enumeration.State.fastsheathe);
+            }
+        }
+        else if (IsAsked(actions, UP))
+        {
+            if (Parry(enemy))
+            {
+                usedKeys.Add(UP);
+            }
+        }
+        else if (IsAsked(actions, isFacingRight ? RIGHT : LEFT))
+        {
+            if (AdvanceSword())
+            {
+                usedKeys.Add(isFacingRight ? RIGHT : LEFT);
+            }
+        }
+        else if (IsAsked(actions, isFacingRight ? LEFT : RIGHT) && RetreatSword())
+        {
+            usedKeys.Add(isFacingRight ? LEFT : RIGHT);
+        }
+    }
+
+    /// <summary>Tells if a key is held and has not been used yet.</summary>
+    /// <param name="actions">Actions of the player.</param>
+    /// <param name="key">Name of the action.</param>
+    /// <returns>True if the key asks for something.</returns>
+    private bool IsAsked(GameKeys actions, string key)
+    {
+        return actions.IsDown(key) && usedKeys.Contains(key) == false;
+    }
+
+    /// <summary>Raises the sword to stop a strike.</summary>
+    /// <param name="enemy">Enemy who strikes.</param>
+    /// <returns>True if the prince parries.</returns>
+    private bool Parry(Enemy enemy)
+    {
+        switch (FrameName)
+        {
+            case READY_FRAME:
+            case WALK_FRAME:
+                if (enemy.FrameName == WINDUP_FRAME)
+                {
+                    return false;
+                }
+
+                Play(Enumeration.State.readyblock);
+                if (enemy.FrameName == THRUST_FRAME)
+                {
+                    // The sword is already coming
+                    sprite.GoToFrame(PARRY_FRAME);
+                }
+
+                return true;
+
+            case BLOCKED_FRAME:
+                Play(Enumeration.State.strikeblock);
+                return true;
+
+            default:
+                return false;
+        }
+    }
+
+    /// <summary>Takes out the sword in front of an enemy, or bumps into him without it.</summary>
+    /// <param name="actions">Actions of the player.</param>
+    /// <param name="enemy">Enemy in the room.</param>
+    /// <returns>True if the prince does something.</returns>
+    private bool MeetEnemy(GameKeys actions, Enemy enemy)
+    {
+        if (actions.IsDown(SHIFT))
+        {
+            isOffGuard = false;
+        }
+
+        if (enemy.GetSight(this) != Sight.clear)
+        {
+            return false;
+        }
+
+        int distance = GetDistance(enemy);
+        if (FrameName == STAND_FRAME && Sword && isOffGuard == false && distance >= DRAW_BEHIND && distance < DRAW_DISTANCE)
+        {
+            Play(Enumeration.State.engarde);
+            return true;
+        }
+
+        if (IsRunning && enemy.IsArmed && enemy.flip != flip && Math.Abs(distance) <= BUMP_DISTANCE)
+        {
+            Bump(Enumeration.PriorityState.Force);
+            return true;
+        }
+
+        return false;
+    }
+
+    /// <summary>Shows the prince dead, if his death is not shown yet.</summary>
+    private void ShowDeath()
+    {
+        switch (spriteState.Value().state)
+        {
+            case Enumeration.State.impale:
+            case Enumeration.State.halve:
+            case Enumeration.State.deadfall:
+            case Enumeration.State.burned:
+                break;
+            default:
+                DropDead();
+                break;
+        }
+    }
+
+    /// <summary>Gives the effect of the potion just drunk.</summary>
+    private void FeelPotion()
+    {
+        switch (drunkItem)
+        {
+            case Enumeration.Items.flask:
+                Energy = Energy + 1;
+                SequenceContent.PlaySound("POTION 1");
+                break;
+
+            case Enumeration.Items.flaskbig:
+                AddLife();
+                SequenceContent.PlaySound("POTION 2");
+                break;
+
+            case Enumeration.Items.poison:
+                Splash(true, null);
+                Energy = Energy - 1;
+                break;
+
+            case Enumeration.Items.feather:
+                featherFrames = FEATHER_FRAMES;
+                SequenceContent.PlaySound("LOW WEIGHT");
+                break;
+
+            case Enumeration.Items.inverter:
+                IsUpsideDown = IsUpsideDown == false;
+                break;
+        }
+
+        drunkItem = Enumeration.Items.nothing;
+    }
+
+    /// <summary>Gives one more life to the prince, and all his energy.</summary>
+    public void AddLife()
+    {
+        LivePoints = Math.Min(LivePoints + 1, MAX_LIVE_POINTS);
+        Energy = LivePoints;
+    }
+
+    /// <summary>Goes up the stairs of the exit, if the prince is in front of the open door.</summary>
+    /// <returns>True if he goes up.</returns>
+    private bool ClimbStairs()
+    {
+        int row = GetRow();
+        for (int column = GetWeightColumn() - 1; column <= GetWeightColumn() + 1; column++)
+        {
+            if (SpriteRoom.GetTile(column, row) is Exit exit && exit.IsOpen)
+            {
+                int left = exit.State == Enumeration.StateTile.exit_open_left ? column : column - 1;
+                _position.X = left * Tile.WIDTH + STAIRS_SHIFT;
+                flip = SpriteEffects.None;
+                spriteState.Add(Enumeration.State.climbstairs, Enumeration.PriorityState.Force);
+                sprite.PlayAnimation(spriteSequence, spriteState.Value());
+                if (Maze.levelindex == SHADOW_LEVEL)
+                {
+                    SequenceContent.PlaySound("END LEVEL WITH SHADOW");
+                }
+
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    /// <summary>Ends a fall: the spikes kill, a light prince is not hurt.</summary>
+    /// <param name="rows">Rows of the fall.</param>
+    /// <param name="tile">Tile where the prince lands.</param>
+    protected override void Land(int rows, Tile tile)
+    {
+        if (tile is Spikes spikes)
+        {
+            spikes.Open();
+            Impale(Enumeration.PriorityState.Force);
+            return;
+        }
+
+        base.Land(featherFrames > 0 ? 0 : rows, tile);
+    }
+
+    /// <summary>Goes to the room on the side, with the guard who is fighting near it.</summary>
+    /// <param name="room">Room on the side.</param>
+    /// <param name="shift">Pixels between the two rooms.</param>
+    private void ChangeRoom(RoomNew room, int shift)
+    {
+        Maze.FollowPrince(SpriteRoom, room, shift);
+        SpriteRoom = room;
+        _position.X += shift;
+        isOffGuard = false;
+    }
+
+    /// <summary>Gets the height of the prince under a gate.</summary>
+    /// <returns>The height, in lines of the DOS version.</returns>
+    private int GetHeight()
+    {
+        switch (spriteState.Value().state)
+        {
+            case Enumeration.State.crouch:
+            case Enumeration.State.crawl:
+            case Enumeration.State.softland:
+            case Enumeration.State.medland:
+                return CROUCHED_HEIGHT;
+            default:
+                return STANDING_HEIGHT;
+        }
     }
 
     public void ParseInput(Enumeration.Input input)
@@ -205,17 +580,6 @@ public class Player : Sprite
                         Bump(spriteState.Value().Priority);
                         break;
 
-                    case Enumeration.State.ready:
-                        if (flip == SpriteEffects.FlipHorizontally)
-                        {
-                            Retreat();
-                        }
-                        else
-                        {
-                            Advance();
-                        }
-                        break;
-
                     default:
 
                         break;
@@ -244,10 +608,6 @@ public class Player : Sprite
 
                     case Enumeration.State.bump:
                         Bump(spriteState.Value().Priority);
-                        break;
-
-                    case Enumeration.State.ready:
-                        Strike(spriteState.Value().Priority);
                         break;
 
                     default:
@@ -335,17 +695,6 @@ public class Player : Sprite
                         }
                         break;
 
-                    case Enumeration.State.ready:
-                        if (flip == SpriteEffects.FlipHorizontally)
-                        {
-                            Advance();
-                        }
-                        else
-                        {
-                            Retreat();
-                        }
-                        break;
-
                     default:
 
                         break;
@@ -369,10 +718,6 @@ public class Player : Sprite
 
                     case Enumeration.State.hang:
                         Hang();
-                        break;
-
-                    case Enumeration.State.ready:
-                        Strike(spriteState.Value().Priority);
                         break;
 
                     default:
@@ -459,7 +804,11 @@ public class Player : Sprite
                         break;
 
                     case Enumeration.State.stand:
-                        HighJump();
+                        if (ClimbStairs() == false)
+                        {
+                            HighJump();
+                        }
+
                         break;
 
                     case Enumeration.State.jumphangLong:
@@ -488,9 +837,6 @@ public class Player : Sprite
                         Hang();
                         break; 
 
-                    case Enumeration.State.ready:
-                        Strike(spriteState.Value().Priority);
-                        break;
                     case Enumeration.State.stepfall:
                     case Enumeration.State.freefall:
                         if (isHangable() == true)
@@ -521,16 +867,17 @@ public class Player : Sprite
             return Enumeration.Input.none;
         }
 
-        bool isUp = actions.IsDown(UP);
-        bool isDown = actions.IsDown(DOWN);
-        bool isShift = actions.IsDown(SHIFT);
+        // The keys used in the fight do nothing until they are released
+        bool isUp = IsAsked(actions, UP);
+        bool isDown = IsAsked(actions, DOWN);
+        bool isShift = IsAsked(actions, SHIFT);
 
-        if (actions.IsDown(LEFT))
+        if (IsAsked(actions, LEFT))
         {
             return isUp ? Enumeration.Input.leftup : isDown ? Enumeration.Input.leftdown : isShift ? Enumeration.Input.leftshift : Enumeration.Input.left;
         }
 
-        if (actions.IsDown(RIGHT))
+        if (IsAsked(actions, RIGHT))
         {
             return isUp ? Enumeration.Input.rightup : isDown ? Enumeration.Input.righdown : isShift ? Enumeration.Input.rightshift : Enumeration.Input.right;
         }
@@ -595,11 +942,11 @@ public class Player : Sprite
         }
         else if (actions.IsPressed("debugFaster"))
         {
-            AnimationSequence.frameRate = Math.Max(AnimationSequence.frameRate - DEBUG_SPEED_STEP, DEBUG_MIN_FRAME_SECONDS);
+            PrinceScreen.CONFIG_FRAMERATE = Math.Max(PrinceScreen.CONFIG_FRAMERATE - DEBUG_SPEED_STEP, DEBUG_MIN_FRAME_SECONDS);
         }
         else if (actions.IsPressed("debugSlower"))
         {
-            AnimationSequence.frameRate = Math.Min(AnimationSequence.frameRate + DEBUG_SPEED_STEP, DEBUG_MAX_FRAME_SECONDS);
+            PrinceScreen.CONFIG_FRAMERATE = Math.Min(PrinceScreen.CONFIG_FRAMERATE + DEBUG_SPEED_STEP, DEBUG_MAX_FRAME_SECONDS);
         }
         else if (actions.IsPressed("debugStrong"))
         {
@@ -705,9 +1052,13 @@ public class Player : Sprite
 
         if (t.item != null)
         {
+            drunkItem = t.item.Kind;
             switch (t.item.Kind)
             {
                 case Enumeration.Items.flask:
+                case Enumeration.Items.poison:
+                case Enumeration.Items.feather:
+                case Enumeration.Items.inverter:
                     DrinkPotion();
                     break;
 
@@ -728,104 +1079,6 @@ public class Player : Sprite
     {
         isGround();
         PressGrabbedTile();
-
-        //Check opposite sprite like guards..
-        bool thereAreEnemy = false;
-        foreach (Sprite s in SpriteRoom.SpritesInRoom())
-        {
-            switch (s.GetType().Name)
-            {
-                case "Guard":
-                case "Skeleton":
-                case "Serpent":
-                    if (true)
-                    {
-                        if (s.IsAlive == false)
-                        {
-                            break;
-                        }
-
-                        thereAreEnemy = true;
-
-                        if (s.Position.CheckOnRow(Position))
-                        {
-                            //ENGARDE
-                            if (s.Position.CheckOnRowDistance(Position) >= 0 & s.Position.CheckOnRowDistance(Position) <= 3 & Alert == false)
-                            {
-                                if (Sword == true)
-                                {
-                                    Engarde(Enumeration.PriorityState.Force, true);
-                                    Alert = true;
-                                }
-                                else
-                                {
-                                    if (s.Position.CheckOnRowDistancePixel(Position) >= 0 & s.Position.CheckOnRowDistancePixel(Position) <= 70 & Alert == false)
-                                    {
-                                        Energy = 0;
-                                        return;
-                                    }
-                                }
-                            }
-
-                            //STRIKE/HIT
-
-                            if (s.Position.CheckOnRowDistancePixel(Position) >= 0 & s.Position.CheckOnRowDistancePixel(Position) <= 70 & Alert == true)
-                            {
-                                //Change Flip player..
-                                if (Position.X > s.Position.X)
-                                {
-                                    flip = SpriteEffects.None;
-                                }
-                                else
-                                {
-                                    flip = SpriteEffects.FlipHorizontally;
-                                }
-
-                                if (spriteState.Value().Name == Enumeration.State.strike.ToString().ToUpper())
-                                {
-                                    if (s.sprite.CurrentFrame.name != Enumeration.State.readyblock.ToString().ToUpper())
-                                    {
-                                        //RESET STRIKE
-                                        spriteState.Value().Name = string.Empty;
-                                        GameTime g = null;
-                                        s.Splash(false, g);
-
-                                        // The skeleton can be pushed back but not killed
-                                        if (s is Skeleton == false)
-                                        {
-                                            s.Energy = s.Energy - 1;
-                                        }
-
-                                        s.StrikeRetreat();
-                                    }
-                                    else
-                                    {
-                                        System.Console.WriteLine("G->" + Enumeration.State.readyblock.ToString().ToUpper());
-                                    }
-                                }
-
-                                if (s.Energy == 0)
-                                {
-                                    Fastheathe();
-                                }
-                            }
-                        }
-                        else
-                        {
-                            Alert = false;
-                        }
-                        break;
-                    }
-
-                default:
-                    break;
-            }
-        }
-        if (thereAreEnemy == false & Alert == true)
-        {
-            Alert = false;
-            Stand();
-        }
 
         Rectangle playerBounds = _position.Bounding;
         //Find how many tiles are near on the left
@@ -866,62 +1119,26 @@ public class Player : Sprite
                             ((Spikes)SpriteRoom.GetTile(x, y)).Open();
                         }
 
-                        if (depth.Y >= 0)
+                        // Who walks slowly between the spikes is safe
+                        bool isTrampling = IsRunning || (IsRunJumping && isInAir == false) || (spriteState.Value().state == Enumeration.State.standjump && FrameName == LAND_FRAME);
+                        if (isTrampling && y == GetRow() && x == GetWeightColumn())
                         {
-                            if (SpriteRoom.GetTile(x, y).tileState.Value().state == Enumeration.StateTile.open)
-                            {
-                                if (this.spriteState.Value().state == Enumeration.State.stand & this.spriteState.Previous().state == Enumeration.State.bump)
-                                {
-                                    Impale(Enumeration.PriorityState.Normal);
-                                }
-                                if (this.spriteState.Value().state == Enumeration.State.deadfall & this.spriteState.Previous().state == Enumeration.State.stand)
-                                {
-                                    Impale(Enumeration.PriorityState.Normal);
-                                }
-                            }
-                            if (SpriteRoom.GetTile(x, y).tileState.Value().state == Enumeration.StateTile.opened)
-                            {
-                                if (this.spriteState.Value().state == Enumeration.State.startrun)
-                                {
-                                    Impale(Enumeration.PriorityState.Normal);
-                                }
-                            }
+                            Impale(Enumeration.PriorityState.Force);
+                            return;
                         }
 
                         break;
 
                     case Enumeration.TileType.chomper:
-                        if (IsAlive == false)
+                        float blades = x * Tile.WIDTH + BLADES_MIDDLE;
+                        bool isBetween = _position.X + BODY_LEFT < blades + BLADES_HALF && _position.X + BODY_RIGHT > blades - BLADES_HALF;
+                        if (IsAlive && isBetween && y == GetRow() && ((Chomper)SpriteRoom.GetTile(x, y)).IsBiting)
                         {
-                            ((Chomper)SpriteRoom.GetTile(x, y)).Open();
+                            Halve();
                             return;
                         }
 
-                        if (depth.Y >= 0)
-                        {
-                          if (depth.X < -(SPRITE_SIZE_X / 2 - Tile.CHOMPER_DISTANCE_PENETRATION_L))
-                                {
-                                    if (SpriteRoom.GetTile(x, y).tileState.Value().state == Enumeration.StateTile.open)
-                                    {
-                                    if (SpriteRoom.GetTile(x, y).tileState.Value().Name == Enumeration.StateTile.kill.ToString().ToUpper())
-                                    {
-                                        Impale(Enumeration.PriorityState.Normal);
-                                    }
-                                    }
-                                }
-
-                          else if (depth.X > -(SPRITE_SIZE_X / 2 + Tile.CHOMPER_DISTANCE_PENETRATION_R))
-                                {
-                                    if (SpriteRoom.GetTile(x, y).tileState.Value().state == Enumeration.StateTile.open)
-                                    {
-                                    if (SpriteRoom.GetTile(x, y).tileState.Value().Name == Enumeration.StateTile.kill.ToString().ToUpper())
-                                    {
-                                        Impale(Enumeration.PriorityState.Normal);
-                                    }
-                                    }
-                                }
-                        }
-                        break; 
+                        break;
 
                     case Enumeration.TileType.lava:
 
@@ -1001,23 +1218,12 @@ public class Player : Sprite
                         }
                         break; 
 
-                    case Enumeration.TileType.exit:
-
-                        bool insideDoor = depth.X < (-Tile.PERSPECTIVE - PLAYER_R_PENETRATION) || depth.X > (Tile.PERSPECTIVE + PLAYER_L_PENETRATION);
-                        if (IsAlive && insideDoor && ((Exit)SpriteRoom.GetTile(x, y)).IsOpen)
-                        {
-                            Maze.NextLevel();
-                            return;
-                        }
-
-                        break;
-
                     case Enumeration.TileType.gate:  
                     case Enumeration.TileType.block:
                     
                         if (tileType == Enumeration.TileType.gate)
                         {
-                            if (((Gate)SpriteRoom.GetTile(x, y)).State == Enumeration.StateTile.opened)
+                            if (((Gate)SpriteRoom.GetTile(x, y)).CanPass(GetHeight()))
                             {
                                 break;
                             }
@@ -1032,18 +1238,24 @@ public class Player : Sprite
 
                     case Enumeration.TileType.mirror:
 
-                            if (((Mirror)SpriteRoom.GetTile(x, y)).State == Enumeration.StateTile.opened)
+                        // Only a running jump to the left goes through the mirror
+                        Rectangle mirror = new Rectangle(tileBounds.X, tileBounds.Y, MIRROR_WIDTH, tileBounds.Height);
+                        if (y == GetRow() && IsRunJumping && isInAir && flip == SpriteEffects.None)
+                        {
+                            if (GetWallPush(mirror, true, false) != 0)
                             {
-                                break;
+                                Maze.Events.Shadow.LeaveMirror();
                             }
 
-                        if (y == GetRow() && HitWall(tileBounds))
+                            break;
+                        }
+
+                        if (y == GetRow() && HitWall(mirror))
                         {
                             return;
                         }
 
                         playerBounds = BoundingRectangle;
-                        ((Mirror)SpriteRoom.GetTile(x, y)).Open();
                         break;
                 }
             }
@@ -1078,15 +1290,11 @@ public class Player : Sprite
         }
         else if (_position.X >= RoomNew.RIGHT_LIMIT && Maze.rooms.Contains(Maze.RightRoom(SpriteRoom)))
         {
-            RoomNew room = Maze.RightRoom(SpriteRoom);
-            SpriteRoom = room;
-            _position.X -= ROOM_WIDTH;
+            ChangeRoom(Maze.RightRoom(SpriteRoom), -ROOM_WIDTH);
         }
         else if (_position.X <= RoomNew.LEFT_LIMIT)
         {
-            RoomNew room = Maze.LeftRoom(SpriteRoom);
-            SpriteRoom = room;
-            _position.X += ROOM_WIDTH;
+            ChangeRoom(Maze.LeftRoom(SpriteRoom), ROOM_WIDTH);
         }
         else if (_position.Y < RoomNew.TOP_LIMIT - 10)
         {
@@ -1106,6 +1314,16 @@ public class Player : Sprite
         spriteState.Add(Enumeration.State.impale, priority);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
         Energy = 0;
+        SequenceContent.PlaySound("SOMETHING SPIKED");
+    }
+
+    /// <summary>Cuts the prince in two.</summary>
+    private void Halve()
+    {
+        Energy = 0;
+        spriteState.Add(Enumeration.State.halve, Enumeration.PriorityState.Force);
+        sprite.PlayAnimation(spriteSequence, spriteState.Value());
+        SequenceContent.PlaySound("SOMETHING CHOPPED");
     }
 
     public void Burned(Enumeration.PriorityState priority)
@@ -1159,6 +1377,12 @@ public class Player : Sprite
     /// <returns>True if the prince bumps.</returns>
     private bool HitWall(Rectangle wall)
     {
+        // The steps of a fight are stopped by the fight itself
+        if (IsArmed)
+        {
+            return false;
+        }
+
         Enumeration.State state = spriteState.Value().state;
         bool isFalling = false;
         switch (state)
@@ -1312,27 +1536,6 @@ public class Player : Sprite
         }
     }
 
-    public void Engarde(Enumeration.PriorityState priority, System.Nullable<bool> stoppable)
-    {
-        Engarde(priority, stoppable, Vector2.Zero);
-    }
-
-    public void Engarde(Enumeration.PriorityState priority, System.Nullable<bool> stoppable, Vector2 offset)
-    {
-        if (priority == Enumeration.PriorityState.Normal & sprite.IsStoppable == false)
-        {
-            return;
-        }
-        //TODO: ??? to be moved on calling routine??
-        if (spriteState.Value().state == Enumeration.State.ready)
-        {
-            return;
-        }
-
-        spriteState.Add(Enumeration.State.engarde, priority, stoppable, offSet: offset);
-        sprite.PlayAnimation(spriteSequence, spriteState.Value());
-    }
-
     public void Crouch(Enumeration.PriorityState priority)
     {
         Crouch(priority, null);
@@ -1368,13 +1571,6 @@ public class Player : Sprite
     /// false = no climb
     /// 
     /// </returns>
-    /// <summary>Tells how the prince faces: 1 to the right, -1 to the left.</summary>
-    /// <returns>The direction.</returns>
-    private int GetDirection()
-    {
-        return flip == SpriteEffects.FlipHorizontally ? 1 : -1;
-    }
-
     /// <summary>Gets the point that holds the weight of the prince, from the left of the first tile.</summary>
     /// <returns>The horizontal position, in pixels.</returns>
     private int GetWeight()
@@ -1396,13 +1592,6 @@ public class Player : Sprite
     {
         int inside = GetWeight() - GetWeightColumn() * Tile.WIDTH;
         return flip == SpriteEffects.FlipHorizontally ? Math.Max(0, LAST_TILE_PIXEL - inside) : inside;
-    }
-
-    /// <summary>Gets the row of the tile where the prince is.</summary>
-    /// <returns>The row, from 0 at the top.</returns>
-    private int GetRow()
-    {
-        return (int)SpriteRoom.getCenterTile(_position.Bounding).Y;
     }
 
     /// <summary>Tells if the prince is in the part of a jump without the feet on the floor.</summary>
@@ -1496,7 +1685,7 @@ public class Player : Sprite
             Tile t = SpriteRoom.GetTile(new Vector2(x, y));
             if (t.Type == Enumeration.TileType.gate)
             {
-                if (t.tileState.Value().state != Enumeration.StateTile.opened)
+                if (((Gate)t).CanPass(CLIMB_HEIGHT) == false)
                 {
                     return Enumeration.State.none;
                 }
@@ -1521,7 +1710,7 @@ public class Player : Sprite
             Tile t = SpriteRoom.GetTile(new Vector2(x, y - 1));
             if (t.Type == Enumeration.TileType.gate)
             {
-                if (t.tileState.Value().state != Enumeration.StateTile.opened)
+                if (((Gate)t).CanPass(CLIMB_HEIGHT) == false)
                 {
                     return Enumeration.State.none;
                 }
@@ -1835,34 +2024,18 @@ public class Player : Sprite
         spriteState.Add(Enumeration.State.pickupsword);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
         Sword = true;
-        (Maze.Resources.Load<SoundEffect>(PrinceScreen.CONFIG_SOUNDS + "sword moving".ToUpper())).Play();
+        SequenceContent.PlaySound("SWORD MOVING");
     }
 
     public void DrinkPotion()
     {
         spriteState.Add(Enumeration.State.drinkpotion);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
-        this.Energy = this.LivePoints;
     }
 
     public void DrinkPotionBig()
     {
         spriteState.Add(Enumeration.State.drinkpotionbig);
-        sprite.PlayAnimation(spriteSequence, spriteState.Value());
-        this.LivePoints += 1;
-        this.Energy = this.LivePoints;
-        (Maze.Resources.Load<SoundEffect>(PrinceScreen.CONFIG_SOUNDS + "potion 2".ToUpper())).Play();
-    }
-
-    public void Advance()
-    {
-        spriteState.Add(Enumeration.State.advance, Enumeration.PriorityState.Normal);
-        sprite.PlayAnimation(spriteSequence, spriteState.Value());
-    }
-
-    public void Strike(Enumeration.PriorityState priority)
-    {
-        spriteState.Add(Enumeration.State.strike, priority);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
     }
 }

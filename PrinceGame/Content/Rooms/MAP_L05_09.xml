@@ -3,5 +3,5 @@
   <Row>floor posts space space space space posts floor floor block</Row>
   <Row>space posts torch floor torch floor posts space space block</Row>
   <Row>floor posts floor space space block block space space block</Row>
-  <Cell row="1" column="5" spriteType="guard" />
+  <Cell row="1" column="5" spriteType="guard" skill="3" color="6" />
 </Map>

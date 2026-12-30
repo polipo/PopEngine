@@ -3,6 +3,6 @@
   <Row>archtop2 archtop1 archtop3 archtop4   archtop1 archtop3 archtop4 archtop1 archtop2 archtop1</Row>
   <Row>floor    archbot  torch    pressplate archbot  torch    loose    archbot  floor    archbot</Row>
   <Row>block    block    block    block      block    block    space    block    block    block</Row>
-  <Cell row="1" column="2" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="1" column="2" spriteType="guard" spriteEffect="FlipHorizontally" skill="4" color="4" />
   <Cell row="1" column="3" switchButton="1613" />
 </Map>

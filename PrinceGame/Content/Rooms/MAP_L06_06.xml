@@ -3,6 +3,6 @@
   <Row>space space space space space space space space space panelwof</Row>
   <Row>floor floor floor torch floor torch floor loose floor gate:closed</Row>
   <Row>block block block block block block block space block block</Row>
-  <Cell row="1" column="2" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="1" column="2" spriteType="guard" spriteEffect="FlipHorizontally" skill="5" />
   <Cell row="1" column="9" switchButton="619" timeOpen="8" />
 </Map>

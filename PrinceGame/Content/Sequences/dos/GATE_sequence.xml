@@ -1,22 +1,15 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ArrayOfSequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
-  <!-- OPENED DOOR -->
+  <!-- Open: the gate shows its first image -->
   <Sequence>
     <config_type>CONFIG_tiles</config_type>
     <frames>
       <Frame>
-        <name>LOOP</name>
+        <name>1</name>
         <value>DoorA_OPEN_1</value>
         <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <commands>
-          <Goto frame="LOOP" />
-        </commands>
-        <stoppable>false</stoppable>
+        <delay>1000000</delay>
       </Frame>
     </frames>
     <name>OPENED</name>
@@ -24,23 +17,15 @@
     <collision>Platform</collision>
   </Sequence>
 
-
-    <!-- CLOSED DOOR -->
+  <!-- Closed: the gate shows its last image -->
   <Sequence>
     <config_type>CONFIG_tiles</config_type>
     <frames>
       <Frame>
-        <name>LOOP</name>
+        <name>13</name>
         <value>DoorA_OPEN_13</value>
         <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <commands>
-          <Goto frame="LOOP" />
-        </commands>
-        <stoppable>false</stoppable>
+        <delay>1000000</delay>
       </Frame>
     </frames>
     <name>CLOSED</name>
@@ -48,117 +33,100 @@
     <collision>Platform</collision>
   </Sequence>
 
-  <!-- OPEN DOOR -->
+  <!-- Going up: Gate.cs chooses the image from its height, 1 open and 13 closed -->
   <Sequence>
     <config_type>CONFIG_tiles</config_type>
     <frames>
-      <!--<Frame>
-        <name>OPEN</name>
-        <value>DoorA_OPEN_13</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>-->
       <Frame>
-        <name></name>
-        <value>DoorA_OPEN_12</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_11</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_10</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_9</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_8</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_7</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_6</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_5</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_4</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_3</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>DoorA_OPEN_2</value>
-        <stoppable>false</stoppable>
-        <sound>door gate opening 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <!--<Frame>
-        <name>LOOP</name>
+        <name>1</name>
         <value>DoorA_OPEN_1</value>
+        <sound>door gate opening 1</sound>
         <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>-->
+        <delay>1000000</delay>
+      </Frame>
       <Frame>
-        <commands>
-          <Goto sequence="OPENED" />
-        </commands>
-        <stoppable>false</stoppable>
+        <name>2</name>
+        <value>DoorA_OPEN_2</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>3</name>
+        <value>DoorA_OPEN_3</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>4</name>
+        <value>DoorA_OPEN_4</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>5</name>
+        <value>DoorA_OPEN_5</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>6</name>
+        <value>DoorA_OPEN_6</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>7</name>
+        <value>DoorA_OPEN_7</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>8</name>
+        <value>DoorA_OPEN_8</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>9</name>
+        <value>DoorA_OPEN_9</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>10</name>
+        <value>DoorA_OPEN_10</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>11</name>
+        <value>DoorA_OPEN_11</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>12</name>
+        <value>DoorA_OPEN_12</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>13</name>
+        <value>DoorA_OPEN_13</value>
+        <sound>door gate opening 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
     </frames>
     <name>OPEN</name>
@@ -166,130 +134,100 @@
     <collision>Platform</collision>
   </Sequence>
 
-
-  <!-- CLOSE DOOR -->
+  <!-- Going down: Gate.cs chooses the image from its height -->
   <Sequence>
     <config_type>CONFIG_tiles</config_type>
     <frames>
-      <!--<Frame>
-        <name>CLOSE</name>
+      <Frame>
+        <name>1</name>
         <value>DoorA_OPEN_1</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
-      </Frame>-->
+        <sound>door gate closing slow 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
       <Frame>
-        <name></name>
+        <name>2</name>
         <value>DoorA_OPEN_2</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>3</name>
         <value>DoorA_OPEN_3</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>4</name>
         <value>DoorA_OPEN_4</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>5</name>
         <value>DoorA_OPEN_5</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>6</name>
         <value>DoorA_OPEN_6</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>7</name>
         <value>DoorA_OPEN_7</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>8</name>
         <value>DoorA_OPEN_8</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>9</name>
         <value>DoorA_OPEN_9</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>10</name>
         <value>DoorA_OPEN_10</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>11</name>
         <value>DoorA_OPEN_11</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>12</name>
         <value>DoorA_OPEN_12</value>
-        <stoppable>true</stoppable>
         <sound>door gate closing slow 1</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <delay>1</delay>
-      </Frame>
-      <!--<Frame>
-        <name>LOOP</name>
-        <value>DoorA_OPEN_13</value>
         <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>-->
+        <delay>1000000</delay>
+      </Frame>
       <Frame>
-      <commands>
-        <Goto sequence="CLOSED" />
-      </commands>
-      <stoppable>true</stoppable>
+        <name>13</name>
+        <value>DoorA_OPEN_13</value>
+        <sound>door gate closing slow 1</sound>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
     </frames>
     <name>CLOSE</name>
@@ -297,44 +235,87 @@
     <collision>Platform</collision>
   </Sequence>
 
-  <!-- CLOSE DOOR FAST-->
+  <!-- Falling: Gate.cs chooses the image from its height -->
   <Sequence>
     <config_type>CONFIG_tiles</config_type>
     <frames>
       <Frame>
-        <name></name>
+        <name>1</name>
+        <value>DoorA_OPEN_1</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>2</name>
         <value>DoorA_OPEN_2</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>3</name>
+        <value>DoorA_OPEN_3</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>4</name>
+        <value>DoorA_OPEN_4</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>5</name>
         <value>DoorA_OPEN_5</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>6</name>
+        <value>DoorA_OPEN_6</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>7</name>
+        <value>DoorA_OPEN_7</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>8</name>
+        <value>DoorA_OPEN_8</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>9</name>
         <value>DoorA_OPEN_9</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <name></name>
+        <name>10</name>
+        <value>DoorA_OPEN_10</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>11</name>
+        <value>DoorA_OPEN_11</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
+      </Frame>
+      <Frame>
+        <name>12</name>
         <value>DoorA_OPEN_12</value>
-        <stoppable>false</stoppable>
-        <sound>door gate closing fast</sound>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
       <Frame>
-        <commands>
-          <Goto sequence="CLOSED" />
-        </commands>
-        <stoppable>false</stoppable>
+        <name>13</name>
+        <value>DoorA_OPEN_13</value>
+        <stoppable>true</stoppable>
+        <delay>1000000</delay>
       </Frame>
     </frames>
     <name>CLOSEFAST</name>
@@ -342,6 +323,4 @@
     <collision>Platform</collision>
   </Sequence>
 
-
 </ArrayOfSequence>
-

@@ -3,7 +3,7 @@ namespace PrinceGame
     /// <summary>Plate of the floor that goes down under a weight and moves the gates linked to its button.</summary>
     public abstract class Plate : Tile
     {
-        private const float DOWN_SECONDS = 0.3f;
+        private const float DOWN_SECONDS = 5 / 12f;
 
         private readonly Enumeration.StateTile upState;
         private readonly Enumeration.StateTile downState;

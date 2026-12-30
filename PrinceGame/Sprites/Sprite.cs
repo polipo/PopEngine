@@ -2,7 +2,6 @@
 using System.Collections.Generic;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework;
-using Microsoft.Xna.Framework.Audio;
 
 namespace PrinceGame
 {
@@ -15,6 +14,15 @@ namespace PrinceGame
         // Rows of a fall: up to the first it does no harm, from the third it kills
         private const int SAFE_FALL_ROWS = 1;
         private const int DEADLY_FALL_ROWS = 3;
+
+        // Units of the DOS version, where a tile is 14 units wide, in pixels
+        protected const float DOS_UNIT = 64 / 14f;
+        protected const int BASE_LEFT = 46;
+        protected const int BASE_RIGHT = 68;
+
+        // Height of a character, in lines of the DOS version
+        protected const int STANDING_HEIGHT = 41;
+        protected const int CROUCHED_HEIGHT = 20;
 
         private bool m_sword = false;
         public const int SPRITE_SIZE_X = 114;
@@ -32,8 +40,6 @@ namespace PrinceGame
         protected bool m_isOnGround;
         public Point RealPosition;
         protected RoomNew m_spriteRoom = null;
-        private bool m_alert = false;
-        //set true when there is a enemy in the room or near
         public PlayerState spriteState = new PlayerState();
         public SpriteEffects face = SpriteEffects.None;
         public bool Sword
@@ -45,13 +51,6 @@ namespace PrinceGame
         public Maze Maze
         {
             get { return m_spriteRoom.maze; }
-        }
-
-        // Alert state
-        public bool Alert
-        {
-            get { return m_alert; }
-            set { m_alert = value; }
         }
 
         // Physics state
@@ -94,6 +93,33 @@ namespace PrinceGame
             }
         }
 
+        /// <summary>Point of the character used to measure the distances, in pixels of the room.</summary>
+        public float BasePoint
+        {
+            get { return _position.X + (flip == SpriteEffects.FlipHorizontally ? BASE_RIGHT : BASE_LEFT); }
+        }
+
+        /// <summary>Tells how the character faces: 1 to the right, -1 to the left.</summary>
+        /// <returns>The direction.</returns>
+        public int GetDirection()
+        {
+            return flip == SpriteEffects.FlipHorizontally ? 1 : -1;
+        }
+
+        /// <summary>Gets the column of the tile where the character is.</summary>
+        /// <returns>The column, from 0 on the left.</returns>
+        public int GetColumn()
+        {
+            return (int)SpriteRoom.getCenterTile(_position.Bounding).X;
+        }
+
+        /// <summary>Gets the row of the tile where the character is.</summary>
+        /// <returns>The row, from 0 at the top.</returns>
+        public int GetRow()
+        {
+            return (int)SpriteRoom.getCenterTile(_position.Bounding).Y;
+        }
+
         public void isGround()
         {
             if (IsAlive == false)
@@ -132,6 +158,7 @@ namespace PrinceGame
                 {
                     if (spriteState.Value().state == Enumeration.State.runjump)
                     {
+                        PositionFall = Position.Value;
                         spriteState.Add(Enumeration.State.rjumpfall, Enumeration.PriorityState.Force);
                         sprite.PlayAnimation(spriteSequence, spriteState.Value());
                     }
@@ -157,31 +184,37 @@ namespace PrinceGame
             {
                 //Align to tile x
                 _position.Y = tileBounds.Bottom - _position._spriteRealSize.Y;
-                
+
                 //CHECK IF LOOSE ENERGY...
-                int rows = (int)Math.Round(Math.Abs(Position.Y - PositionFall.Y) / Tile.HEIGHT);
-
-                if (rows <= SAFE_FALL_ROWS)
-                {
-                    (Maze.Resources.Load<SoundEffect>("Sounds/dos/falling echo".ToUpper())).Play();
-                }
-                else if (rows < DEADLY_FALL_ROWS)
-                {
-                    (Maze.Resources.Load<SoundEffect>("Sounds/dos/loosing a life falling".ToUpper())).Play();
-                    Energy = Energy - 1;
-                }
-                else
-                {
-                    (Maze.Resources.Load<SoundEffect>("Sounds/dos/falling".ToUpper())).Play();
-                    //you should dead!!!
-                    DeadFall();
-                    Energy = 0;
-                }
-
-                spriteState.Add(Enumeration.State.crouch, Enumeration.PriorityState.Force, true);
-            sprite.PlayAnimation(spriteSequence, spriteState.Value());
+                Land((int)Math.Round(Math.Abs(Position.Y - PositionFall.Y) / Tile.HEIGHT), SpriteRoom.GetTile((int)v2.X, (int)v2.Y));
                 SpriteRoom.LooseShake();
             }
+        }
+
+        /// <summary>Ends a fall: the higher it was, the worse.</summary>
+        /// <param name="rows">Rows of the fall.</param>
+        /// <param name="tile">Tile where the character lands.</param>
+        protected virtual void Land(int rows, Tile tile)
+        {
+            if (rows <= SAFE_FALL_ROWS)
+            {
+                SequenceContent.PlaySound("FALLING ECHO");
+                spriteState.Add(Enumeration.State.softland, Enumeration.PriorityState.Force);
+                sprite.PlayAnimation(spriteSequence, spriteState.Value());
+                return;
+            }
+
+            Energy = rows < DEADLY_FALL_ROWS ? Energy - 1 : 0;
+            if (IsAlive == false)
+            {
+                SequenceContent.PlaySound("FALLING");
+                DeadFall();
+                return;
+            }
+
+            SequenceContent.PlaySound("LOOSING A LIFE FALLING");
+            spriteState.Add(Enumeration.State.medland, Enumeration.PriorityState.Force);
+            sprite.PlayAnimation(spriteSequence, spriteState.Value());
         }
 
         public void DeadFall()
@@ -197,30 +230,6 @@ namespace PrinceGame
                 spriteState.Add(Enumeration.State.dropdead, Enumeration.PriorityState.Force);
                 sprite.PlayAnimation(spriteSequence, spriteState.Value());
             }
-        }
-
-        public void Fastheathe()
-        {
-            spriteState.Add(Enumeration.State.fastsheathe, Enumeration.PriorityState.Normal);
-            sprite.PlayAnimation(spriteSequence, spriteState.Value());
-        }
-
-        public virtual void Strike()
-        {
-            spriteState.Add(Enumeration.State.strike, Enumeration.PriorityState.Normal);
-            sprite.PlayAnimation(spriteSequence, spriteState.Value());
-        }
-
-        public virtual void Retreat()
-        {
-            spriteState.Add(Enumeration.State.retreat, Enumeration.PriorityState.Normal);
-            sprite.PlayAnimation(spriteSequence, spriteState.Value());
-        }
-
-        public void StrikeRetreat()
-        {
-            spriteState.Add(Enumeration.State.strikeret, Enumeration.PriorityState.Force);
-            sprite.PlayAnimation(spriteSequence, spriteState.Value());
         }
 
         //show splash hit

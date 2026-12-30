@@ -1,7 +1,6 @@
 using System;
 using System.Linq;
 using Microsoft.Xna.Framework;
-using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Graphics;
 
 namespace PrinceGame
@@ -57,10 +56,13 @@ namespace PrinceGame
         private float mouseTicks;
         private float flashSeconds;
 
+        /// <summary>Appearances of the shadow.</summary>
+        public ShadowEvents Shadow { get; private set; }
+
         /// <summary>True once Jaffar is dead.</summary>
         public bool IsJaffarDead { get; private set; }
 
-        /// <summary>True while the background is lit by the death of Jaffar.</summary>
+        /// <summary>True while the background is lit by a great event.</summary>
         public bool IsFlashing
         {
             get { return flashSeconds > 0 && (int)(flashSeconds * FLASHES_PER_SECOND * 2) % 2 == 0; }
@@ -71,6 +73,7 @@ namespace PrinceGame
         public LevelEvents(Maze maze)
         {
             this.maze = maze;
+            Shadow = new ShadowEvents(maze, this);
 
             if (maze.levelindex == JAFFAR_LEVEL)
             {
@@ -86,6 +89,13 @@ namespace PrinceGame
             }
         }
 
+        /// <summary>Lights the background for a while.</summary>
+        /// <param name="seconds">Seconds of light.</param>
+        public void Flash(float seconds)
+        {
+            flashSeconds = seconds;
+        }
+
         /// <summary>Runs the events of the current level.</summary>
         /// <param name="gameTime">Timing values of the game.</param>
         public void Update(GameTime gameTime)
@@ -94,6 +104,8 @@ namespace PrinceGame
             RoomNew room = maze.player.SpriteRoom;
             RoomNew previousRoom = lastRoom;
             lastRoom = room;
+            flashSeconds -= elapsed;
+            Shadow.Update(room, room != previousRoom, elapsed);
 
             switch (maze.levelindex)
             {
@@ -112,7 +124,10 @@ namespace PrinceGame
                     break;
 
                 case TOWER_LEVEL:
-                    ShowHiddenFloor(room);
+                    if (Shadow.IsUnited)
+                    {
+                        ShowHiddenFloor(room);
+                    }
 
                     if (room.roomIndex == TOWER_EXIT_ROOM)
                     {
@@ -127,7 +142,7 @@ namespace PrinceGame
                         EnterJaffarRoom(room);
                     }
 
-                    UpdateJaffar(elapsed);
+                    UpdateJaffar();
                     break;
             }
         }
@@ -149,7 +164,7 @@ namespace PrinceGame
         {
             if (skeleton == null)
             {
-                int column = GetColumn(maze.player);
+                int column = maze.player.GetColumn();
 
                 if (room.roomIndex == SKELETON_ROOM && maze.IsExitOpen() && (column == 2 || column == 3))
                 {
@@ -157,7 +172,7 @@ namespace PrinceGame
                     skeleton = new Skeleton(room, RoomNew.GetSpritePosition(SKELETON_COLUMN, SKELETON_ROW), maze.graphicsDevice, SpriteEffects.None);
                     skeleton.Arise();
                     maze.sprites.Add(skeleton);
-                    PlaySound("SKEL ALIVE");
+                    SequenceContent.PlaySound("SKEL ALIVE");
                 }
 
                 return;
@@ -170,7 +185,7 @@ namespace PrinceGame
 
             bool isFalling = skeleton.Position.Y > RoomNew.GetSpritePosition(SKELETON_COLUMN, SKELETON_ROW).Y;
 
-            if (isFalling || skeleton.SpriteRoom.GetCollision(GetColumn(skeleton), SKELETON_ROW) == Enumeration.TileCollision.Passable)
+            if (isFalling || skeleton.SpriteRoom.GetCollision(skeleton.GetColumn(), SKELETON_ROW) == Enumeration.TileCollision.Passable)
             {
                 skeleton.Position.Y += SKELETON_FALL_SPEED * elapsed;
             }
@@ -233,7 +248,6 @@ namespace PrinceGame
 
         /// <summary>Makes the invisible floor of the tower appear under the feet of the prince.</summary>
         /// <param name="room">Room of the prince.</param>
-        /// <remarks>In the DOS version this happens only after the prince has joined his shadow, not in the game yet.</remarks>
         private void ShowHiddenFloor(RoomNew room)
         {
             Vector2 tile = room.getCenterTile(maze.player.Position.Bounding);
@@ -261,7 +275,7 @@ namespace PrinceGame
             if (jaffar != null && isJaffarMet == false && room.roomIndex == JAFFAR_ROOM)
             {
                 isJaffarMet = true;
-                PlaySound("LARGE PRESENTATION");
+                SequenceContent.PlaySound("LARGE PRESENTATION");
             }
 
             if (IsJaffarDead && isJaffarExitOpen == false)
@@ -272,32 +286,14 @@ namespace PrinceGame
         }
 
         /// <summary>Celebrates the death of Jaffar.</summary>
-        /// <param name="elapsed">Seconds since the last update.</param>
-        private void UpdateJaffar(float elapsed)
+        private void UpdateJaffar()
         {
-            flashSeconds -= elapsed;
-
             if (IsJaffarDead == false && jaffar != null && jaffar.IsAlive == false)
             {
                 IsJaffarDead = true;
-                flashSeconds = VICTORY_FLASH;
-                PlaySound("GUARD DEATH 2");
+                Flash(VICTORY_FLASH);
+                SequenceContent.PlaySound("GUARD DEATH 2");
             }
-        }
-
-        /// <summary>Gets the column of the tile under a character.</summary>
-        /// <param name="sprite">Character to look for.</param>
-        /// <returns>The column, from 0 on the left.</returns>
-        private static int GetColumn(Sprite sprite)
-        {
-            return (int)sprite.SpriteRoom.getCenterTile(sprite.Position.Bounding).X;
-        }
-
-        /// <summary>Plays a sound of the game.</summary>
-        /// <param name="name">Name of the sound, in upper case.</param>
-        private static void PlaySound(string name)
-        {
-            (Maze.Resources.Load<SoundEffect>(PrinceScreen.CONFIG_SOUNDS + name)).Play();
         }
     }
 }

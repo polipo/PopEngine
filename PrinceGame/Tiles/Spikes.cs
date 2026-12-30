@@ -7,7 +7,7 @@ namespace PrinceGame
     /// <summary>Spikes that come out of the floor.</summary>
     public class Spikes : Trap
     {
-        private const float OPEN_SECONDS = 6f;
+        private const float OPEN_SECONDS = 20 / 12f;
 
         /// <summary>Creates the trap.</summary>
         /// <param name="room">Room of the tile.</param>

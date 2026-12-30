@@ -4,5 +4,5 @@
   <Row>space  space  space  space block block block       block block block</Row>
   <Row>rubble rubble rubble floor posts torch floor:brick torch floor posts</Row>
   <Cell row="0" column="9" switchButton="2209" timeOpen="8" />
-  <Cell row="2" column="7" spriteType="guard" />
+  <Cell row="2" column="7" spriteType="guard" skill="3" color="4" />
 </Map>

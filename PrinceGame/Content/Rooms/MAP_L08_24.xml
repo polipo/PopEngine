@@ -4,5 +4,5 @@
   <Row>block space       space  space  block      block block       block block       block</Row>
   <Row>posts rubble      rubble rubble posts      floor floor:brick floor floor:brick floor:brick</Row>
   <Cell row="0" column="4" switchButton="2404" />
-  <Cell row="0" column="6" spriteType="guard" />
+  <Cell row="0" column="6" spriteType="guard" skill="3" color="4" />
 </Map>

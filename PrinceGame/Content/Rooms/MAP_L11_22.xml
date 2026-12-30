@@ -3,5 +3,5 @@
   <Row>space floor loose  loose  floor torch torch floor floor space</Row>
   <Row>floor posts space  space  block block block block block space</Row>
   <Row>block block spikes spikes block block block block block spikes</Row>
-  <Cell row="0" column="8" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="0" column="8" spriteType="guard" spriteEffect="FlipHorizontally" skill="4" color="5" />
 </Map>

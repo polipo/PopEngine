@@ -7,14 +7,15 @@ namespace PrinceGame
     public class Column
     {
         /// <summary>Values of a tile written in a Cell element of the room files.</summary>
-        public static readonly string[] VALUES = { "item", "spriteType", "spriteEffect", "switchButton", "timeOpen" };
+        public static readonly string[] VALUES = { "item", "spriteType", "spriteEffect", "switchButton", "timeOpen", "skill", "color" };
 
         public Enumeration.TileType tileType;
         public Enumeration.SpriteType spriteType;
         public SpriteEffects spriteEffect;
         public Enumeration.StateTile state;
         public int switchButton;
-        public float timeOpen;
+        public int skill;
+        public int color;
         public Enumeration.Items item;
 
         /// <summary>Reads the values of a cell.</summary>
@@ -27,7 +28,8 @@ namespace PrinceGame
             spriteType = cell.Parse(cell.Get("spriteType"), default(Enumeration.SpriteType));
             spriteEffect = cell.Parse(cell.Get("spriteEffect"), SpriteEffects.None);
             switchButton = (int)cell.GetNumber("switchButton", 0);
-            timeOpen = cell.GetNumber("timeOpen", 0);
+            skill = (int)cell.GetNumber("skill", 0);
+            color = (int)cell.GetNumber("color", 0);
         }
     }
 }

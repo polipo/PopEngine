@@ -5,7 +5,7 @@
   <Row>block space posts                block                 block block block block      block block</Row>
   <Cell row="1" column="2" switchButton="2412" />
   <Cell row="1" column="3" switchButton="2413" />
-  <Cell row="1" column="5" spriteType="guard" />
+  <Cell row="1" column="5" spriteType="guard" skill="4" color="7" />
   <Cell row="1" column="7" switchButton="2417" />
   <Cell row="1" column="9" switchButton="2419" timeOpen="100000" />
 </Map>

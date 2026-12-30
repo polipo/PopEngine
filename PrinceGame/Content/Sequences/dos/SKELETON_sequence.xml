@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ArrayOfSequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
-  <!-- STAND-->
+  <!-- STAND -->
   <Sequence>
     <config_type>CONFIG_sprite_skeleton</config_type>
     <frames>
@@ -11,41 +11,26 @@
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
+        <xDraw>-21</xDraw>
+        <yDraw>2</yDraw>
       </Frame>
     </frames>
     <name>STAND</name>
   </Sequence>
 
-  <!-- ENGARDE
+  <!-- GUARDENGARDE -->
   <Sequence>
-  <config_type>CONFIG_sprite_guard</config_type>
+    <config_type>CONFIG_sprite_skeleton</config_type>
     <frames>
       <Frame>
-        <name>ENGARDE</name>
-        <value>Guard_207</value>
+        <name>READY</name>
+        <value>Skeleton_READY_01</value>
         <stoppable>true</stoppable>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
+        <xDraw>-4</xDraw>
+        <yDraw>2</yDraw>
       </Frame>
-      <Frame>
-        <value>Guard_208</value>
-        <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Guard_209</value>
-        <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Guard_210</value>
-        <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-
       <Frame>
         <commands>
           <Goto sequence="READY" />
@@ -53,56 +38,43 @@
         <stoppable>false</stoppable>
       </Frame>
     </frames>
-    <name>ENGARDE</name>
-  </Sequence>
--->
-
-  <!-- GUARDENGARDE only for compatibility with the original macII source code-->
-  <Sequence>
-    <config_type>CONFIG_sprite_skeleton</config_type>
-    <frames>
-       <Frame>
-        <commands>
-          <Goto sequence="READY" />
-        </commands>
-        <stoppable>true</stoppable>
-      </Frame>
-    </frames>
     <name>GUARDENGARDE</name>
   </Sequence>
 
-
-
-  <!-- READY-->
+  <!-- READY -->
   <Sequence>
     <config_type>CONFIG_sprite_skeleton</config_type>
     <frames>
       <Frame>
         <name>READY</name>
+        <value>Skeleton_READY_01</value>
+        <stoppable>true</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-4</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>READY</name>
         <value>Skeleton_READY_02</value>
         <stoppable>true</stoppable>
-        <delay>0.5</delay>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
+        <xDraw>-4</xDraw>
+        <yDraw>2</yDraw>
       </Frame>
       <Frame>
+        <name>READY</name>
         <value>Skeleton_READY_03</value>
         <stoppable>true</stoppable>
-        <delay>0.9</delay>
         <xOffSet>0</xOffSet>
         <yOffSet>0</yOffSet>
+        <xDraw>-4</xDraw>
+        <yDraw>2</yDraw>
       </Frame>
-        <Frame>
-          <name>LOOP</name>
-          <value>Skeleton_READY_04</value>
-          <stoppable>true</stoppable>
-          <delay>0.9</delay>
-          <xOffSet>0</xOffSet>
-          <yOffSet>0</yOffSet>
-        </Frame>
       <Frame>
         <commands>
-          <Goto frame="LOOP" />
+          <Goto frame="READY" />
         </commands>
         <stoppable>false</stoppable>
       </Frame>
@@ -110,31 +82,152 @@
     <name>READY</name>
   </Sequence>
 
+  <!-- RETREAT -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <value>Skeleton_DEFLECT_02</value>
+        <stoppable>false</stoppable>
+        <xOffSet>-14</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>8</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>RECOVER</name>
+        <value>Skeleton_FOLLOW_03</value>
+        <stoppable>false</stoppable>
+        <xOffSet>-9</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-6</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="READY" />
+        </commands>
+        <stoppable>false</stoppable>
+      </Frame>
+    </frames>
+    <name>RETREAT</name>
+  </Sequence>
+
+  <!-- STRIKE -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <name>WINDUP</name>
+        <value>Skeleton_RETREAT</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>18</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>STRIKE_1</name>
+        <value>Skeleton_STRIKE_01</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>8</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>STRIKE_2</name>
+        <value>Skeleton_STRIKE_02</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>8</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>THRUST</name>
+        <value>Skeleton_STRIKE_03</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>16</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>STRIKE</name>
+        <value>Skeleton_THRUST</value>
+        <sound>sword moving</sound>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>16</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>FOLLOW</name>
+        <value>Skeleton_FOLLOW_01</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>16</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>FOLLOW_2</name>
+        <value>Skeleton_FOLLOW_02</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>12</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>RECOVER</name>
+        <value>Skeleton_FOLLOW_03</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-6</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="READY" />
+        </commands>
+        <stoppable>false</stoppable>
+      </Frame>
+    </frames>
+    <name>STRIKE</name>
+  </Sequence>
 
   <!-- ADVANCE -->
   <Sequence>
     <config_type>CONFIG_sprite_skeleton</config_type>
     <frames>
       <Frame>
-        <name>ADVANCE</name>
-        <value>Skeleton_READY_01</value>
+        <value>Skeleton_ADVANCE_01</value>
         <stoppable>false</stoppable>
-        <xOffSet>2</xOffSet>
+        <xOffSet>9</xOffSet>
         <yOffSet>0</yOffSet>
+        <xDraw>-18</xDraw>
+        <yDraw>2</yDraw>
       </Frame>
       <Frame>
-        <name>ADVANCE</name>
-        <value>Skeleton_ADVANCE_01</value> 
-        <stoppable>false</stoppable>
-        <xOffSet>4</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <name></name>
         <value>Skeleton_ADVANCE_02</value>
         <stoppable>false</stoppable>
-        <xOffSet>5</xOffSet>
+        <xOffSet>18</xOffSet>
         <yOffSet>0</yOffSet>
+        <xDraw>-34</xDraw>
+        <yDraw>4</yDraw>
+      </Frame>
+      <Frame>
+        <name>WALK</name>
+        <value>Skeleton_ADVANCE_03</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-7</xDraw>
+        <yDraw>2</yDraw>
       </Frame>
       <Frame>
         <commands>
@@ -144,6 +237,200 @@
       </Frame>
     </frames>
     <name>ADVANCE</name>
+  </Sequence>
+
+  <!-- READYBLOCK -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <name>GUARDUP</name>
+        <value>Skeleton_GUARDUP</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-6</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <name>PARRY</name>
+        <value>Skeleton_PARRY</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>3</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="READY" />
+        </commands>
+        <stoppable>false</stoppable>
+      </Frame>
+    </frames>
+    <name>READYBLOCK</name>
+  </Sequence>
+
+  <!-- STRIKEBLOCK -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <value>Skeleton_DEFLECT_01</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>18</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <value>Skeleton_DEFLECT_02</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>8</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="READYBLOCK" frame="PARRY" />
+        </commands>
+        <stoppable>false</stoppable>
+      </Frame>
+    </frames>
+    <name>STRIKEBLOCK</name>
+  </Sequence>
+
+  <!-- BLOCKTOSTRIKE -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <name>RIPOSTE</name>
+        <value>Skeleton_RIPOSTE</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>3</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="STRIKE" frame="STRIKE_2" />
+        </commands>
+        <stoppable>false</stoppable>
+      </Frame>
+    </frames>
+    <name>BLOCKTOSTRIKE</name>
+  </Sequence>
+
+  <!-- BLOCKEDSTRIKE -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <name>BLOCKED</name>
+        <value>Skeleton_BLOCKED</value>
+        <sound>sword vs sword</sound>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>16</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="STRIKE" frame="FOLLOW" />
+        </commands>
+        <stoppable>false</stoppable>
+      </Frame>
+    </frames>
+    <name>BLOCKEDSTRIKE</name>
+  </Sequence>
+
+  <!-- STABBED -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <value>Skeleton_HURT_01</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-6</xDraw>
+      </Frame>
+      <Frame>
+        <value>Skeleton_HURT_02</value>
+        <stoppable>false</stoppable>
+        <xOffSet>-5</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-6</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <value>Skeleton_HURT_03</value>
+        <stoppable>false</stoppable>
+        <xOffSet>-5</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-6</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="STRIKE" frame="FOLLOW_2" />
+        </commands>
+        <stoppable>false</stoppable>
+        <xOffSet>-37</xOffSet>
+      </Frame>
+    </frames>
+    <name>STABBED</name>
+  </Sequence>
+
+  <!-- ARISE -->
+  <Sequence>
+    <config_type>CONFIG_sprite_skeleton</config_type>
+    <frames>
+      <Frame>
+        <value>Skeleton_ARISE_01</value>
+        <stoppable>false</stoppable>
+        <xOffSet>46</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-20</xDraw>
+        <yDraw>6</yDraw>
+      </Frame>
+      <Frame>
+        <value>Skeleton_ARISE_01</value>
+        <stoppable>false</stoppable>
+        <xOffSet>0</xOffSet>
+        <yOffSet>0</yOffSet>
+        <xDraw>-20</xDraw>
+        <yDraw>6</yDraw>
+      </Frame>
+      <Frame>
+        <value>Skeleton_ARISE_02</value>
+        <stoppable>false</stoppable>
+        <xOffSet>-32</xOffSet>
+        <yOffSet>-4</yOffSet>
+        <xDraw>-22</xDraw>
+        <yDraw>8</yDraw>
+      </Frame>
+      <Frame>
+        <value>Skeleton_STAND</value>
+        <stoppable>false</stoppable>
+        <xOffSet>23</xOffSet>
+        <yOffSet>4</yOffSet>
+        <xDraw>-21</xDraw>
+        <yDraw>2</yDraw>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto sequence="READY" />
+        </commands>
+        <stoppable>false</stoppable>
+        <xOffSet>-5</xOffSet>
+      </Frame>
+    </frames>
+    <name>ARISE</name>
   </Sequence>
 
   <!-- DROPDEAD -->
@@ -199,182 +486,4 @@
     <name>DROPDEAD</name>
   </Sequence>
 
-  <!-- STRIKE -->
-  <Sequence>
-    <config_type>CONFIG_sprite_skeleton</config_type>
-    <frames>
-      <Frame>
-        <value>Skeleton_RETREAT</value>
-        <stoppable>false</stoppable>
-        <name></name>
-        <delay>0.4</delay>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_STRIKE_02</value>
-        <stoppable>false</stoppable>
-        <name></name>
-        <delay>0.3</delay>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_STRIKE_01</value>
-        <stoppable>false</stoppable>
-        <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
-        <delay>0.2</delay>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_STRIKE_03</value>
-        <stoppable>false</stoppable>
-        <name>READYBLOCK</name><!-- THIS NAME IS USEFULL FOR BLOCK ATTACK-->
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_READY_01</value>
-        <name>STRIKE</name><!-- THIS NAME IS USEFULL FOR TAKE THE HIT FRAME IF TOUCH ..LOOSES ENERGY -->
-        <stoppable>false</stoppable>
-        <xOffSet>10</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_STRIKE_04</value>
-        <stoppable>false</stoppable>
-        <name></name>
-        <xOffSet>5</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_STRIKE_05</value>
-        <name></name>
-        <stoppable>false</stoppable>
-        <xOffSet>-10</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <commands>
-          <Goto sequence="READY" />
-        </commands>
-        <stoppable>false</stoppable>
-      </Frame>
-    </frames>
-    <name>STRIKE</name>
-  </Sequence>
-
-
-
-  <!-- STRIKE-RETREAT-->
-  <Sequence>
-    <config_type>CONFIG_sprite_skeleton</config_type>
-    <frames>
-      <Frame>
-        <value>Skeleton_READY_03</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_READY_04</value>
-        <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_STRIKERET</value>
-        <stoppable>true</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <commands>
-          <Goto sequence="RETREAT" />
-        </commands>
-        <stoppable>false</stoppable>
-      </Frame>
-    </frames>
-    <name>STRIKERET</name>
-  </Sequence>
-
-  <!-- RETREAT-->
-  <Sequence>
-    <config_type>CONFIG_sprite_skeleton</config_type>
-    <frames>
-      <Frame>
-        <name>ADVANCE</name>
-        <value>Skeleton_RETREAT</value>
-        <stoppable>false</stoppable>
-        <xOffSet>-4</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <value>Skeleton_READY_02</value>
-        <stoppable>true</stoppable>
-        <xOffSet>-10</xOffSet>
-        <yOffSet>0</yOffSet>
-      </Frame>
-      <Frame>
-        <commands>
-          <Goto sequence="READY" />
-        </commands>
-        <stoppable>false</stoppable>
-      </Frame>
-    </frames>
-    <name>RETREAT</name>
-  </Sequence>
-
-
-  <!-- ARISE: the skeleton rises from its bones -->
-  <Sequence>
-    <config_type>CONFIG_sprite_skeleton</config_type>
-    <frames>
-      <Frame>
-        <name></name>
-        <value>Skeleton_ARISE_01</value>
-        <stoppable>false</stoppable>
-        <xOffSet>46</xOffSet>
-        <yOffSet>0</yOffSet>
-        <xDraw>0</xDraw>
-        <yDraw>4</yDraw>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>Skeleton_ARISE_01</value>
-        <stoppable>false</stoppable>
-        <xOffSet>0</xOffSet>
-        <yOffSet>0</yOffSet>
-        <xDraw>0</xDraw>
-        <yDraw>4</yDraw>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>Skeleton_ARISE_02</value>
-        <stoppable>false</stoppable>
-        <xOffSet>-32</xOffSet>
-        <yOffSet>-4</yOffSet>
-        <xDraw>0</xDraw>
-        <yDraw>4</yDraw>
-      </Frame>
-      <Frame>
-        <name></name>
-        <value>Skeleton_STAND</value>
-        <stoppable>false</stoppable>
-        <xOffSet>23</xOffSet>
-        <yOffSet>4</yOffSet>
-        <xDraw>0</xDraw>
-        <yDraw>0</yDraw>
-      </Frame>
-      <Frame>
-        <commands>
-          <Goto sequence="READY" />
-        </commands>
-        <stoppable>false</stoppable>
-      </Frame>
-    </frames>
-    <name>ARISE</name>
-  </Sequence>
 </ArrayOfSequence>
-

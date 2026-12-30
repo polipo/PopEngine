@@ -3,6 +3,6 @@
   <Row>floor posts space  floor chomper torch torch floor floor floor</Row>
   <Row>floor posts rubble block block   block block block block block</Row>
   <Row>block block block  block block   block block block block block</Row>
-  <Cell row="0" column="8" spriteType="guard" />
+  <Cell row="0" column="8" spriteType="guard" skill="3" color="6" />
   <Cell row="1" column="0" item="flask" />
 </Map>

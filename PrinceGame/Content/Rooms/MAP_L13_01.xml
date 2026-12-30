@@ -3,5 +3,5 @@
   <Row>torch floor loose floor floor floor:brick floor floor torch floor:brick</Row>
   <Row>block block space space space space:brick space space block block</Row>
   <Row>block block loose loose space loose       loose loose block block</Row>
-  <Cell row="0" column="7" spriteType="guard" />
+  <Cell row="0" column="7" spriteType="guard" skill="9" />
 </Map>

@@ -20,16 +20,5 @@ namespace PrinceGame
         public Mirror(RoomNew room, Enumeration.TileType tileType, Enumeration.StateTile state, Enumeration.TileType nextTileType) : base(room, tileType, GetDoorState(state), nextTileType)
         {
         }
-
-        /// <summary>Opens the mirror; the image does not change.</summary>
-        public void Open()
-        {
-            if (State == Enumeration.StateTile.open || State == Enumeration.StateTile.opened)
-            {
-                return;
-            }
-
-            tileState.Add(Enumeration.StateTile.open, Enumeration.PriorityState.Normal, State == Enumeration.StateTile.close ? Enumeration.SequenceReverse.FixFrame : Enumeration.SequenceReverse.Normal);
-        }
     }
 }

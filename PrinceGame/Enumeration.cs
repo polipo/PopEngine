@@ -105,7 +105,10 @@ namespace PrinceGame
             sword,
             flask,
             flaskbig,
-            potion
+            potion,
+            poison,
+            feather,
+            inverter
         }
 
         public enum StateTile

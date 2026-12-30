@@ -6,5 +6,5 @@
   <Cell row="0" column="0" switchButton="1800" />
   <Cell row="0" column="1" switchButton="1801" timeOpen="8" />
   <Cell row="0" column="4" switchButton="1804" />
-  <Cell row="0" column="5" spriteType="guard" />
+  <Cell row="0" column="5" spriteType="guard" skill="3" color="3" />
 </Map>

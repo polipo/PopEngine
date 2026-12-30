@@ -13,7 +13,7 @@ namespace PrinceGame
         /// <param name="position">Left upper corner.</param>
         /// <param name="graphicsDevice">Graphics device of the game.</param>
         /// <param name="spriteEffect">Side the enemy looks at.</param>
-        public Serpent(RoomNew room, Vector2 position, GraphicsDevice graphicsDevice, SpriteEffects spriteEffect) : base(room, position, graphicsDevice, spriteEffect, SEQUENCES)
+        public Serpent(RoomNew room, Vector2 position, GraphicsDevice graphicsDevice, SpriteEffects spriteEffect) : base(room, position, graphicsDevice, spriteEffect, SEQUENCES, 0)
         {
         }
     }

@@ -3,7 +3,7 @@
   <Row>posts    floor      floor    floor    floor    floor    floor       floor space space</Row>
   <Row>archtop1 archtop2   archtop1 archtop3 archtop4 archtop1 panelwof    posts space space</Row>
   <Row>archbot  pressplate archbot  torch    floor    archbot  gate:closed posts floor floor</Row>
-  <Cell row="0" column="6" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="0" column="6" spriteType="guard" spriteEffect="FlipHorizontally" skill="3" color="6" />
   <Cell row="2" column="1" switchButton="721" />
   <Cell row="2" column="6" switchButton="726" timeOpen="8" />
 </Map>

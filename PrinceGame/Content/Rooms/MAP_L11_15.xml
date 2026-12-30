@@ -3,5 +3,5 @@
   <Row>floor floor torch chomper floor floor torch floor floor floor</Row>
   <Row>block block block block   block block block block block block</Row>
   <Row>block block block block   block block block block block block</Row>
-  <Cell row="0" column="7" spriteType="guard" />
+  <Cell row="0" column="7" spriteType="guard" skill="4" color="5" />
 </Map>

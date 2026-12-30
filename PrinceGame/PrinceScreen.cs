@@ -35,6 +35,9 @@ namespace PrinceGame
         private const int BACKGROUND_HEIGHT = 480;
         private const int JAFFAR_LEVEL = 13;
         private const int STATUS_MARGIN = 1;
+
+        // As in the DOS version, a fight is slower: 10 frames each second in place of 12
+        private const float FIGHT_SLOWNESS = 6 / 5f;
         private const int LAST_LEVEL = 14;
         private const int PRINCESS_ROOM = 5;
 
@@ -49,9 +52,10 @@ namespace PrinceGame
         public static int CONFIG_SCREEN_WIDTH = 640;
         public static int CONFIG_SCREEN_HEIGHT = 400;
         public static bool CONFIG_DEBUG = false;
-        public static float CONFIG_FRAMERATE = 0.09f;
+        public static float CONFIG_FRAMERATE = 1 / 12f;
         public static string CONFIG_SPRITE_KID;
         public static string CONFIG_SPRITE_GUARD;
+        public static string CONFIG_SPRITE_FAT;
         public static string CONFIG_SPRITE_SKELETON;
         public static string CONFIG_SPRITE_SERPENT;
         public static string CONFIG_SPRITE_EFFECTS;
@@ -91,6 +95,7 @@ namespace PrinceGame
             //READ CONTENT RESOURCES PATH
             CONFIG_SPRITE_KID = System.Configuration.ConfigurationManager.AppSettings["CONFIG_sprite_kid"].ToString();
             CONFIG_SPRITE_GUARD = System.Configuration.ConfigurationManager.AppSettings["CONFIG_sprite_guard"].ToString();
+            CONFIG_SPRITE_FAT = System.Configuration.ConfigurationManager.AppSettings["CONFIG_sprite_fat"].ToString();
             CONFIG_SPRITE_SKELETON = System.Configuration.ConfigurationManager.AppSettings["CONFIG_sprite_skeleton"].ToString();
             CONFIG_SPRITE_SERPENT = System.Configuration.ConfigurationManager.AppSettings["CONFIG_sprite_serpent"].ToString();
             CONFIG_SOUNDS = System.Configuration.ConfigurationManager.AppSettings["CONFIG_sound"].ToString().ToUpper();
@@ -190,6 +195,8 @@ namespace PrinceGame
                 base.Update(gameTime, otherScreenHasFocus, false);
                 return;
             }
+
+            AnimationSequence.frameRate = maze.player.IsArmed ? CONFIG_FRAMERATE * FIGHT_SLOWNESS : CONFIG_FRAMERATE;
 
             bool wasJaffarDead = maze.Events.IsJaffarDead;
             maze.Events.Update(gameTime);
@@ -336,7 +343,7 @@ namespace PrinceGame
 			return;
 		}
 
-		base.ScreenManager.SpriteBatch.Begin();
+		BeginRoom();
 
 		DrawBackground();
 
@@ -350,12 +357,30 @@ namespace PrinceGame
 		//now drow the mask
 		maze.player.SpriteRoom.DrawMask(gameTime, spriteBatch);
 
+		// The status line is never upside down
+		spriteBatch.End();
+		spriteBatch.Begin();
 		DrawBottom();
 
 		base.Draw(gameTime);
 
 		base.ScreenManager.SpriteBatch.End();
 	}
+
+        /// <summary>Starts to draw the room, upside down if the prince has drunk the potion that does it.</summary>
+        private void BeginRoom()
+        {
+            if (maze.player.IsUpsideDown)
+            {
+                // The images turned over show their back, that is not drawn by default
+                Matrix turn = Matrix.CreateScale(1, -1, 1) * Matrix.CreateTranslation(0, CONFIG_SCREEN_HEIGHT - RoomNew.BOTTOM_BORDER, 0);
+                spriteBatch.Begin(rasterizerState: RasterizerState.CullNone, transformMatrix: turn);
+            }
+            else
+            {
+                spriteBatch.Begin();
+            }
+        }
 
         /// <summary>Draws the status line: lives of the prince, message, lives of the guard.</summary>
         private void DrawBottom()
@@ -370,7 +395,7 @@ namespace PrinceGame
             }
 
             // As in the DOS version, the lives of the skeleton are not shown
-            Sprite guard = maze.player.SpriteRoom.SpritesInRoom().Find(sprite => sprite is Guard && sprite.IsAlive);
+            Sprite guard = maze.player.SpriteRoom.SpritesInRoom().Find(sprite => sprite is Enemy enemy && enemy.IsEnergyShown && enemy.IsAlive);
 
             if (guard != null)
             {

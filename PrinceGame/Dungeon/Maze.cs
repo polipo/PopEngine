@@ -5,7 +5,6 @@ using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Content;
 using Microsoft.Xna.Framework;
 using System.IO;
-using Microsoft.Xna.Framework.Audio;
 
 namespace PrinceGame
 {
@@ -20,6 +19,8 @@ namespace PrinceGame
         private const int CHECKPOINT_COLUMN = 6;
         private const int CHECKPOINT_LOOSE_ROOM = 7;
         private const int CHECKPOINT_LOOSE_COLUMN = 4;
+        private const int FALLING_START_LEVEL = 1;
+        private const int RUNNING_START_LEVEL = 13;
         private const int ROOM_ROWS = 3;
         private const int ROOM_COLUMNS = 10;
 
@@ -38,6 +39,9 @@ namespace PrinceGame
 
         /// <summary>Special events of the current level.</summary>
         public LevelEvents Events { get; private set; }
+
+        /// <summary>Paints the guards and the shadow.</summary>
+        public SpritePainter Painter { get; private set; }
 
         private RoomNew blockRoom;
         private RoomGrid<RoomNew> grid;
@@ -128,6 +132,7 @@ namespace PrinceGame
             graphicsDevice = GraphicsDevice__1;
             levelindex = 1;
             Resources = contentmanager;
+            Painter = new SpritePainter(contentmanager);
             SetSequenceContent();
 
             PopNet();
@@ -142,6 +147,7 @@ namespace PrinceGame
             SequenceContent.Sounds = PrinceScreen.CONFIG_SOUNDS;
             SequenceContent.SetFolder("CONFIG_sprite_kid", PrinceScreen.CONFIG_SPRITE_KID);
             SequenceContent.SetFolder("CONFIG_sprite_guard", PrinceScreen.CONFIG_SPRITE_GUARD);
+            SequenceContent.SetFolder("CONFIG_sprite_fat", PrinceScreen.CONFIG_SPRITE_FAT);
             SequenceContent.SetFolder("CONFIG_sprite_jaffar", "Sprites/Vizier/dos/");
             SequenceContent.SetFolder("CONFIG_sprite_skeleton", PrinceScreen.CONFIG_SPRITE_SKELETON);
             SequenceContent.SetFolder("CONFIG_sprite_serpent", PrinceScreen.CONFIG_SPRITE_SERPENT);
@@ -190,19 +196,52 @@ namespace PrinceGame
             levelindex = newLevelIndex;
             hasCheckpoint = false;
             StartLevel();
+            StartMoving();
+        }
+
+        /// <summary>Makes the prince enter the level: he falls, runs or turns.</summary>
+        private void StartMoving()
+        {
+            if (levelindex == RUNNING_START_LEVEL)
+            {
+                player.StartRunning();
+            }
+            else if (levelindex != FALLING_START_LEVEL)
+            {
+                // He looks back, then turns to the side written in the room
+                player.flip = player.flip == SpriteEffects.None ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
+                player.Turn();
+            }
+        }
+
+        /// <summary>Makes the guard who fights near the side of a room follow the prince.</summary>
+        /// <param name="from">Room the prince leaves.</param>
+        /// <param name="to">Room the prince enters, on the left or on the right.</param>
+        /// <param name="shift">Pixels between the two rooms.</param>
+        public void FollowPrince(RoomNew from, RoomNew to, int shift)
+        {
+            Guard guard = sprites.OfType<Guard>().FirstOrDefault(item => item.SpriteRoom == from && item.CanFollow(shift > 0));
+            if (guard == null || rooms.Contains(to) == false || sprites.OfType<Enemy>().Any(item => item.SpriteRoom == to && item.IsAlive))
+            {
+                return;
+            }
+
+            guard.SpriteRoom = to;
+            guard.Position.X += shift;
         }
 
         /// <summary>Reloads the current level and plays its opening music.</summary>
         public void RestartLevel()
         {
             StartLevel();
+            StartMoving();
             PlayStartMusic();
         }
 
         /// <summary>Plays the music that opens a level.</summary>
         public void PlayStartMusic()
         {
-            (Resources.Load<SoundEffect>(PrinceScreen.CONFIG_SOUNDS + "PRESENTATION")).Play();
+            SequenceContent.PlaySound("PRESENTATION");
         }
 
         /// <summary>Loads the current level and puts the player at its start position.</summary>
