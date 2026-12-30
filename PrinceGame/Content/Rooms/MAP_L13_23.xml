@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space pillartop    space space space:brick space space space:brick pillartop    space</Row>
+  <Row>floor pillarbottom floor floor floor       floor floor floor       pillarbottom floor</Row>
+  <Row>block block        block block block       block block block       block        block</Row>
+  <Cell row="1" column="9" spriteType="kid" />
+</Map>

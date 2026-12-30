@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>closeplate torch       floor:brick torch floor       floor posts chomper pressplate  posts</Row>
+  <Row>block      block       block       block block       block block block   block       block</Row>
+  <Row>posts      floor:brick floor       floor floor:brick floor posts floor   floor:brick posts</Row>
+  <Cell row="0" column="0" switchButton="1200" />
+  <Cell row="0" column="1" spriteType="guard" />
+  <Cell row="0" column="8" switchButton="1208" />
+</Map>

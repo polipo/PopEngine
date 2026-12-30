@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Scene>
+  <Music name="time" />
+  <Hourglass state="auto" />
+  <Sand on="true" />
+  <Enter actor="Princess" x="131" y="169" facing="left" sequence="stroke mouse" />
+  <Enter actor="Mouse" x="144" y="167" facing="left" sequence="stop" />
+  <FadeIn />
+  <Wait frames="20" />
+  <Play actor="Mouse" sequence="leave" />
+  <Wait frames="20" />
+  <Play actor="Princess" sequence="rise" />
+  <Wait frames="20" />
+  <Leave actor="Mouse" />
+  <WaitMusic />
+  <FadeOut />
+</Scene>

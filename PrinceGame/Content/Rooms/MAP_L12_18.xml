@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>posts gate:closed posts space space       space space posts posts loose</Row>
+  <Row>block block       posts space space:brick space space block block space</Row>
+  <Row>block block       posts space space       space space posts posts space</Row>
+  <Cell row="0" column="1" switchButton="1801" timeOpen="8" />
+</Map>

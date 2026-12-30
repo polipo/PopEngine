@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space space space space space space space space panelwof</Row>
+  <Row>torch floor floor floor torch loose floor floor torch gate:opened</Row>
+  <Row>block block block block block floor posts floor block block</Row>
+  <Cell row="1" column="9" switchButton="719" timeOpen="100000" />
+  <Cell row="2" column="7" item="flask" />
+</Map>

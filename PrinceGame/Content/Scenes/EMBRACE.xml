@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Scene>
+  <LightsOn />
+  <Music name="arrived to princess" />
+  <Enter actor="Princess" x="136" y="164" facing="left" sequence="waiting" />
+  <Enter actor="Kid" x="198" y="164" facing="left" sequence="start run" />
+  <Wait frames="8" />
+  <Play actor="Princess" sequence="embrace" />
+  <Wait frames="5" />
+  <Play actor="Kid" sequence="stop run" />
+  <Wait frames="2" />
+  <Leave actor="Kid" />
+  <Wait frames="39" />
+  <Enter actor="Mouse" x="197" y="164" facing="left" sequence="scurry" />
+  <Wait frames="9" />
+  <Play actor="Mouse" sequence="climb" />
+  <Wait frames="41" />
+  <WaitMusic />
+  <FadeOut />
+</Scene>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Scene>
+  <Music name="princess waiting 1" />
+  <Hourglass state="auto" />
+  <Sand on="true" />
+  <Enter actor="Princess" x="120" y="166" facing="right" sequence="stand" />
+  <FadeIn />
+  <Wait frames="26" />
+  <WaitMusic />
+  <FadeOut />
+</Scene>

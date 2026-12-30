@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Images are Kid_N.png in this folder and look to the left.
+     Frames: small corrections of the position of an image; x forward in half units, y down in DOS pixels.
+     Sequences: Show = one image for each frame of time, Move = x forward (negative = back), Turn = turns around,
+     Goto = goes on with another sequence. Without a Goto the last image stays. -->
+<Actor>
+  <Frames>
+    <Frame number="1" x="1" y="0" />
+    <Frame number="2" x="2" y="0" />
+    <Frame number="3" x="6" y="0" />
+    <Frame number="4" x="8" y="0" />
+    <Frame number="5" x="-1" y="0" />
+    <Frame number="8" x="-1" y="0" />
+    <Frame number="13" x="-1" y="0" />
+    <Frame number="53" x="-1" y="0" />
+  </Frames>
+  <Sequences>
+    <Sequence name="start run">
+      <Show frames="1 2 3 4" />
+      <Move x="8" />
+      <Show frames="5" />
+      <Move x="3" />
+      <Show frames="6" />
+      <Move x="3" />
+      <Goto sequence="run" />
+    </Sequence>
+    <Sequence name="run">
+      <Show frames="7" />
+      <Move x="5" />
+      <Show frames="8" />
+      <Move x="1" />
+      <Show frames="9" />
+      <Move x="2" />
+      <Show frames="10" />
+      <Move x="4" />
+      <Show frames="11" />
+      <Move x="5" />
+      <Show frames="12" />
+      <Move x="2" />
+      <Show frames="13" />
+      <Move x="3" />
+      <Show frames="14" />
+      <Move x="4" />
+      <Goto sequence="run" />
+    </Sequence>
+    <Sequence name="stop run">
+      <Show frames="53" />
+      <Move x="2" />
+      <Show frames="54" />
+      <Move x="7" />
+      <Show frames="55 56" />
+    </Sequence>
+  </Sequences>
+</Actor>

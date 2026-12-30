@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>posts torch closeplate torch pressplate  gate:closed pressplate space:brick floor gate:opened</Row>
+  <Row>block block block      block block       block       posts      space       block block</Row>
+  <Row>block block torch      floor floor:brick loose       posts      rubble      block block</Row>
+  <Cell row="0" column="2" switchButton="502" />
+  <Cell row="0" column="4" switchButton="504" />
+  <Cell row="0" column="5" switchButton="505" timeOpen="8" />
+  <Cell row="0" column="6" switchButton="506" />
+  <Cell row="0" column="9" switchButton="509" timeOpen="100000" />
+  <Cell row="2" column="3" item="flask" />
+</Map>

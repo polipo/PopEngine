@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space      space  block block block block block block block space</Row>
+  <Row>space      space  block block block block block block block space</Row>
+  <Row>closeplate spikes block block block block block block block spikes</Row>
+  <Cell row="2" column="0" switchButton="420" />
+</Map>

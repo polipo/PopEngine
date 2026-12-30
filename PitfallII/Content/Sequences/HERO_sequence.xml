@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <!-- STAND -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>stand</value>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>STAND</name>
+  </Sequence>
+
+  <!-- RUN -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>run_1</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_2</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_3</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_4</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_5</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_4</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_3</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <value>run_2</value>
+        <stoppable>true</stoppable>
+        <delay>-0.02</delay>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto frame="LOOP" />
+        </commands>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>RUN</name>
+  </Sequence>
+
+  <!-- JUMP -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>jump</value>
+        <stoppable>true</stoppable>
+        <delay>-0.08</delay>
+        <sound>JUMP</sound>
+      </Frame>
+    </frames>
+    <name>JUMP</name>
+  </Sequence>
+
+  <!-- FALL -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>fall</value>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>FALL</name>
+  </Sequence>
+
+  <!-- CLIMB -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>climb_1</value>
+        <stoppable>true</stoppable>
+        <delay>0.03</delay>
+      </Frame>
+      <Frame>
+        <value>climb_2</value>
+        <stoppable>true</stoppable>
+        <delay>0.03</delay>
+      </Frame>
+      <Frame>
+        <value>climb_3</value>
+        <stoppable>true</stoppable>
+        <delay>0.03</delay>
+      </Frame>
+      <Frame>
+        <value>climb_4</value>
+        <stoppable>true</stoppable>
+        <delay>0.03</delay>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto frame="LOOP" />
+        </commands>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>CLIMB</name>
+  </Sequence>
+
+  <!-- SWING -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>swing</value>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>SWING</name>
+  </Sequence>
+
+  <!-- DEAD -->
+  <Sequence>
+    <config_type>CONFIG_sprite_hero</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>dead</value>
+        <stoppable>true</stoppable>
+        <delay>-0.08</delay>
+        <sound>DEAD</sound>
+      </Frame>
+    </frames>
+    <name>DEAD</name>
+  </Sequence>
+
+</ArrayOfSequence>

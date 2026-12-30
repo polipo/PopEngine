@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space space space floor floor floor floor floor floor</Row>
+  <Row>torch floor torch floor posts space space space space block</Row>
+  <Row>block block block block block space space space space block</Row>
+  <Cell row="0" column="7" spriteType="guard" />
+</Map>

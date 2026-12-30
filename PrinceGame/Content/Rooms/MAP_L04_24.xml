@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space space                space                 space space space space      space panelwof</Row>
+  <Row>floor torch exit:exit_close_left exit:exit_close_right torch floor floor closeplate torch gate:opened</Row>
+  <Row>block space posts                block                 block block block block      block block</Row>
+  <Cell row="1" column="2" switchButton="2412" />
+  <Cell row="1" column="3" switchButton="2413" />
+  <Cell row="1" column="5" spriteType="guard" />
+  <Cell row="1" column="7" switchButton="2417" />
+  <Cell row="1" column="9" switchButton="2419" timeOpen="100000" />
+</Map>

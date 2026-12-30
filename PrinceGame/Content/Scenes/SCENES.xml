@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Which scene is shown and when. For a level the first line that matches is used;
+     maxMinutes = only when no more than these minutes are left.
+
+     Steps of a scene file, run from top to bottom:
+       Enter      actor (folder in Content\Sprites), x, y, facing (left/right), sequence. The first to enter is drawn in front.
+       Play       actor, sequence          Leave      actor
+       Wait       frames                   WaitMusic  until the music ends
+       Music      name (Content\Sounds\dos)
+       FadeIn     FadeOut                  LightsOn   without fading
+       Hourglass  state: 1-7, 0 = none, auto = by the time left
+       Sand       on (true/false)          Flash      frames
+       Speed      ticks for each frame, in 1/60 of a second (6 at the start) -->
+<Scenes>
+  <Opening scene="JAFFAR_VISIT" />
+  <Level number="2" scene="PRINCESS_WAITS" />
+  <Level number="4" scene="PRINCESS_LIES" />
+  <Level number="6" scene="PRINCESS_WAITS" />
+  <Level number="8" scene="MOUSE_LEAVES" />
+  <Level number="9" scene="MOUSE_RETURNS" />
+  <Level number="12" maxMinutes="5" scene="TIME_IS_SHORT" />
+  <Level number="12" scene="PRINCESS_WAITS" />
+  <TimeExpired scene="TIME_EXPIRED" />
+  <Ending scene="EMBRACE" />
+</Scenes>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Row:    tiles of a row, separated by spaces; a state follows its tile after a colon.
+     Cell:   other values of a tile, with row and column counted from 0.
+     Layer:  picture that scrolls; speed 0 = still, 1 = with the room; front = covers the hero.
+     A sprite that moves goes from the middle of fromColumn to that of toColumn, counted from 0. -->
+<Map>
+  <Layer image="Pitfall/Backgrounds/mine" speed="1" />
+  <Row>space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space</Row>
+  <Row>mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor</Row>
+  <Row>mine_wall  space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      mine_wall</Row>
+  <Row>mine_wall  space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      mine_wall</Row>
+  <Row>mine_wall  space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      mine_wall</Row>
+  <Row>mine_floor mine_floor mine_floor mine_floor mine_hole  mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor</Row>
+  <Row>mine_wall  space      space      space      ladder     space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      mine_wall</Row>
+  <Row>mine_wall  space      space      space      ladder     space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      mine_wall</Row>
+  <Row>mine_wall  space      space      space      ladder     space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      mine_wall</Row>
+  <Row>mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_hole  mine_floor mine_floor mine_floor mine_floor</Row>
+  <Row>space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      ladder     space      space      space      mine_wall</Row>
+  <Row>space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      ladder     space      space      space      mine_wall</Row>
+  <Row>space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      ladder     space      space      space      mine_wall</Row>
+  <Row>mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor mine_floor</Row>
+  <Row>space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space      space</Row>
+  <Cell row="4" column="12" item="crystal" />
+  <Cell row="4" column="15" spriteType="bat" fromColumn="9" toColumn="23" />
+  <Cell row="4" column="27" item="chest" />
+  <Cell row="8" column="11" spriteType="scorpion" fromColumn="7" toColumn="12" />
+  <Cell row="8" column="14" item="gold" />
+  <Cell row="12" column="12" spriteType="scorpion" fromColumn="8" toColumn="19" />
+  <Cell row="12" column="27" item="gold" />
+</Map>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sizes are in pixels, times in seconds. A tile is 32 x 32 pixels.
+     Levels, rooms and sequences have the same structure as those of Prince.
+     Rules:   points = points at the start; the game is won when every "collect" object is taken.
+     Music:   files of Content/Sounds by phase of the game: playing (repeated), dying, lost, won; a missing one is silent.
+     Title:   opening pages, shown in turn until the jump key is pressed; without it the game starts at once.
+     Ready:   message shown before the hero can move, optional.
+     Keys, Buttons: keys and gamepad buttons of each action, more than one separated by spaces.
+              DPad also means the left stick. Those of the Engine can be changed too: exit (Escape), debug (F1), fullScreen (F11).
+     Folder:  folder of the images for each config_type of the sequences.
+     Physics: airControl = the hero can change direction while she jumps.
+     Tile:    tileType of the rooms; solid, deadly and ladder are false when missing. "space" is always empty.
+              Tiles/none is transparent: the pit is drawn in the picture of the room.
+     Item, Sprite: item and spriteType of the rooms; effect = collect, hurt (loses points) or kill.
+              sound = file of Content/Sounds played when the hero touches it, optional.
+              speed is negative to start towards the left; path = return (back and forth) or loop.
+              The images look to the right. The spriteType "hero" is the place where the hero starts. -->
+<Game>
+  <Window title="Pitfall II" width="640" height="480" font="Fonts/Hud" />
+  <Rules lives="3" seconds="180" points="0" />
+  <Music volume="0.5" playing="JUNGLE" lost="GAME_OVER" />
+  <Title blinkSeconds="1">
+    <Prompt image="Pitfall/Title/press_space" y="432" />
+    <Page image="Pitfall/Title/lost_caverns" seconds="2.2" />
+    <Page image="Pitfall/Title/credits" seconds="2.2" />
+    <Page image="Pitfall/Title/volcano" seconds="2.2" />
+    <Page image="Pitfall/Title/crystal_ball" seconds="2.2" />
+    <Page image="Pitfall/Title/cave_key" seconds="2.2" />
+    <Page image="Pitfall/Title/diamond" seconds="2.2" />
+    <Page image="Pitfall/Title/mine_key" seconds="2.2" />
+    <Page image="Pitfall/Title/temple" seconds="2.2" />
+    <Page image="Pitfall/Title/ranking" seconds="2.2" />
+  </Title>
+  <Ready image="Pitfall/Title/player_start" y="144" seconds="1.1" />
+  <Start level="LEVEL_01_lost_caverns.xml" />
+  <Keys left="Left" right="Right" up="Up" down="Down" jump="Space" />
+  <Buttons left="DPadLeft" right="DPadRight" up="DPadUp" down="DPadDown" jump="A" />
+  <Physics walkSpeed="150" jumpSpeed="345" gravity="900" maxFallSpeed="480" climbSpeed="90" airControl="false" />
+
+  <Folder type="CONFIG_sprite_hero" path="Pitfall/Hero/" />
+  <Folder type="CONFIG_objects" path="Pitfall/Objects/" />
+
+  <Tile type="ground" image="Pitfall/Tiles/ground" solid="true" />
+  <Tile type="ground_hole" image="Pitfall/Tiles/ground_hole" ladder="true" />
+  <Tile type="cave_floor" image="Pitfall/Tiles/cave_floor" solid="true" />
+  <Tile type="cave_wall" image="Pitfall/Tiles/cave_wall" solid="true" />
+  <Tile type="mine_floor" image="Pitfall/Tiles/mine_floor" solid="true" />
+  <Tile type="mine_hole" image="Pitfall/Tiles/mine_hole" ladder="true" />
+  <Tile type="mine_wall" image="Pitfall/Tiles/mine_wall" solid="true" />
+  <Tile type="stone" image="Pitfall/Tiles/stone" solid="true" />
+  <Tile type="ladder" image="Pitfall/Tiles/ladder" ladder="true" />
+  <Tile type="pit" image="Pitfall/Tiles/none" deadly="true" />
+
+  <Hero sequence="HERO" width="20" height="46" />
+
+  <Item type="bag" sequence="BAG" width="28" height="32" effect="collect" points="2000" sound="TREASURE" />
+  <Item type="gold" sequence="GOLD" width="28" height="38" effect="collect" points="5000" sound="TREASURE" />
+  <Item type="crystal" sequence="CRYSTAL" width="24" height="32" effect="collect" points="8000" sound="TREASURE" />
+  <Item type="chest" sequence="CHEST" width="36" height="48" effect="collect" points="10000" sound="TREASURE" />
+
+  <Sprite type="scorpion" sequence="SCORPION" width="24" height="32" effect="kill" points="0" speed="-60" path="return" />
+  <Sprite type="bat" sequence="BAT" width="24" height="24" effect="kill" points="0" speed="80" path="return" />
+</Game>

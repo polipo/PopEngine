@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <!-- NORMAL -->
+  <Sequence>
+    <config_type>CONFIG_objects</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>chest_1</value>
+        <stoppable>true</stoppable>
+        <delay>0.06</delay>
+      </Frame>
+      <Frame>
+        <value>chest_2</value>
+        <stoppable>true</stoppable>
+        <delay>0.06</delay>
+      </Frame>
+      <Frame>
+        <value>chest_3</value>
+        <stoppable>true</stoppable>
+        <delay>0.06</delay>
+      </Frame>
+      <Frame>
+        <value>chest_4</value>
+        <stoppable>true</stoppable>
+        <delay>0.06</delay>
+      </Frame>
+      <Frame>
+        <commands>
+          <Goto frame="LOOP" />
+        </commands>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>NORMAL</name>
+  </Sequence>
+
+</ArrayOfSequence>

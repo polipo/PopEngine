@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>posts gate:closed torch pressplate floor:brick closeplate  spikes gate:closed floor posts</Row>
+  <Row>block block       block block      block       block       block  block       block block</Row>
+  <Row>posts gate:closed torch pressplate closeplate  floor:brick torch  gate:closed floor posts</Row>
+  <Cell row="0" column="1" switchButton="1901" timeOpen="8" />
+  <Cell row="0" column="3" switchButton="1903" />
+  <Cell row="0" column="5" switchButton="1905" />
+  <Cell row="0" column="7" switchButton="1907" timeOpen="8" />
+  <Cell row="2" column="1" switchButton="1921" timeOpen="8" />
+  <Cell row="2" column="3" switchButton="1923" />
+  <Cell row="2" column="4" switchButton="1924" />
+  <Cell row="2" column="7" switchButton="1927" timeOpen="8" />
+</Map>

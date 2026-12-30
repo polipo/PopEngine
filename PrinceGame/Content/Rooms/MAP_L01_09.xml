@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>pressplate space       space space                space                 space space space       space       block</Row>
+  <Row>posts      floor:brick torch exit:exit_close_left exit:exit_close_right torch floor floor:brick floor:brick block</Row>
+  <Row>block      block       block block                block                 block block block       block       block</Row>
+  <Cell row="0" column="0" switchButton="900" />
+  <Cell row="1" column="3" switchButton="913" />
+  <Cell row="1" column="4" switchButton="914" />
+</Map>

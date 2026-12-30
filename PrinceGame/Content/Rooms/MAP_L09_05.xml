@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>torch pressplate   space space                space                 space space:brick torch        loose      posts</Row>
+  <Row>space pillartop    space space:brick          space                 space space:brick pillartop    space      block</Row>
+  <Row>floor pillarbottom torch exit:exit_close_left exit:exit_close_right torch floor       pillarbottom pressplate posts</Row>
+  <Cell row="0" column="1" switchButton="501" />
+  <Cell row="2" column="3" switchButton="523" />
+  <Cell row="2" column="4" switchButton="524" />
+  <Cell row="2" column="8" switchButton="528" />
+</Map>

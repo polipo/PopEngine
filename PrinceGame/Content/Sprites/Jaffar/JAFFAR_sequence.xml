@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Images are Jaffar_N.png in this folder and look to the left.
+     Frames: small corrections of the position of an image; x forward in half units, y down in DOS pixels.
+     Sequences: Show = one image for each frame of time, Move = x forward (negative = back), Turn = turns around,
+     Goto = goes on with another sequence. Without a Goto the last image stays. -->
+<Actor>
+  <Frames>
+    <Frame number="48" x="-1" y="0" />
+    <Frame number="49" x="-1" y="0" />
+    <Frame number="50" x="-1" y="0" />
+    <Frame number="53" x="-1" y="0" />
+    <Frame number="54" x="-1" y="0" />
+    <Frame number="55" x="-1" y="0" />
+    <Frame number="56" x="-1" y="0" />
+    <Frame number="57" x="-1" y="0" />
+    <Frame number="58" x="-1" y="0" />
+    <Frame number="59" x="-1" y="0" />
+    <Frame number="60" x="-1" y="0" />
+    <Frame number="62" x="-1" y="0" />
+    <Frame number="65" x="-1" y="0" />
+    <Frame number="67" x="6" y="0" />
+    <Frame number="68" x="6" y="0" />
+    <Frame number="69" x="6" y="0" />
+    <Frame number="70" x="4" y="0" />
+    <Frame number="71" x="5" y="0" />
+    <Frame number="72" x="10" y="0" />
+    <Frame number="73" x="10" y="0" />
+    <Frame number="74" x="1" y="0" />
+    <Frame number="75" x="3" y="0" />
+    <Frame number="76" x="3" y="0" />
+    <Frame number="77" x="1" y="0" />
+    <Frame number="78" x="2" y="0" />
+    <Frame number="79" x="4" y="0" />
+    <Frame number="80" x="6" y="0" />
+    <Frame number="81" x="6" y="0" />
+    <Frame number="82" x="-1" y="0" />
+    <Frame number="83" x="3" y="0" />
+    <Frame number="84" x="3" y="0" />
+    <Frame number="85" x="2" y="0" />
+  </Frames>
+  <Sequences>
+    <Sequence name="stand">
+      <Show frames="54" />
+    </Sequence>
+    <Sequence name="walk">
+      <Move x="1" />
+      <Goto sequence="walk 1" />
+    </Sequence>
+    <Sequence name="walk 1">
+      <Show frames="48" />
+      <Move x="2" />
+      <Goto sequence="walk 2" />
+    </Sequence>
+    <Sequence name="walk 2">
+      <Show frames="49" />
+      <Move x="6" />
+      <Show frames="50" />
+      <Move x="1" />
+      <Show frames="51" />
+      <Move x="-1" />
+      <Show frames="52" />
+      <Move x="1" />
+      <Show frames="53" />
+      <Move x="1" />
+      <Goto sequence="walk 1" />
+    </Sequence>
+    <Sequence name="stop">
+      <Move x="1" />
+      <Show frames="55 56 54" />
+    </Sequence>
+    <Sequence name="raise arms">
+      <Show frames="85 67 67 67 67 67 67 67 67 67 67 68 69 70 71 72 73 74 75 83 84 76" />
+    </Sequence>
+    <Sequence name="exit">
+      <Show frames="77 78 79 80 81 82" />
+      <Move x="1" />
+      <Show frames="54 54 54 54 54 54 57 58 59 60 61" />
+      <Move x="2" />
+      <Show frames="62" />
+      <Move x="-1" />
+      <Show frames="63" />
+      <Move x="-3" />
+      <Show frames="64 65" />
+      <Move x="-1" />
+      <Show frames="66" />
+      <Turn />
+      <Move x="16" />
+      <Move x="3" />
+      <Goto sequence="walk 2" />
+    </Sequence>
+  </Sequences>
+</Actor>

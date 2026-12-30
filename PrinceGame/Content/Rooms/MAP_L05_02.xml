@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>archtop2 archtop1 archtop3 archtop4 archtop1 archtop2 archtop1 archtop2 archtop1 archtop2</Row>
+  <Row>floor    archbot  space    space    archbot  floor    archbot  floor    archbot  floor</Row>
+  <Row>block    block    space    space    posts    floor    block    block    block    block</Row>
+  <Cell row="2" column="5" item="flask" />
+</Map>

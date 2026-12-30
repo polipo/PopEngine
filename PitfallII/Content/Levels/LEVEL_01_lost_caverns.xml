@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Level>
+  <levelName>lost_caverns</levelName>
+  <levelIndex>1</levelIndex>
+  <startroom>1</startroom>
+  <rows>
+    <RoomRow>
+      <columns>
+        <RoomColumn>
+          <RoomIndex>1</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L01_01.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>2</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L01_02.xml</FilePath>
+        </RoomColumn>
+      </columns>
+    </RoomRow>
+  </rows>
+</Level>

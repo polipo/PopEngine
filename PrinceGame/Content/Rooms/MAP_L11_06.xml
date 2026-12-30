@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>floor floor space space space space                space                 space space floor</Row>
+  <Row>block block space space space exit:exit_close_left exit:exit_close_right torch floor block</Row>
+  <Row>block block space space space block                block                 block block block</Row>
+  <Cell row="0" column="0" item="flaskbig" />
+  <Cell row="1" column="5" switchButton="615" />
+  <Cell row="1" column="6" spriteType="kid" spriteEffect="FlipHorizontally" switchButton="616" />
+</Map>

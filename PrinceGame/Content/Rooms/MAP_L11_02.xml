@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>floor      posts space space      space      space      space      panelwof    floor space</Row>
+  <Row>pressplate posts space closeplate closeplate closeplate closeplate gate:opened posts floor</Row>
+  <Row>block      block space block      block      block      block      block       block block</Row>
+  <Cell row="1" column="0" switchButton="210" />
+  <Cell row="1" column="3" switchButton="213" />
+  <Cell row="1" column="4" switchButton="214" />
+  <Cell row="1" column="5" switchButton="215" />
+  <Cell row="1" column="6" switchButton="216" />
+  <Cell row="1" column="7" switchButton="217" timeOpen="100000" />
+</Map>

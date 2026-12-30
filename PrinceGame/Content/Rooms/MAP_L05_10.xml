@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space pillartop    space space space pillartop    space panelwof    space</Row>
+  <Row>torch floor pillarbottom space space space pillarbottom torch gate:opened floor</Row>
+  <Row>space space pillartop    space space space pillartop    space panelwof    space</Row>
+  <Cell row="1" column="8" switchButton="1018" timeOpen="100000" />
+</Map>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space:brick space space space space space:brick space space space block</Row>
+  <Row>floor:brick floor floor floor floor floor:brick loose floor floor posts</Row>
+  <Row>space:brick space space space space space:brick space space space block</Row>
+  <Cell row="1" column="0" spriteType="guard" spriteEffect="FlipHorizontally" />
+</Map>

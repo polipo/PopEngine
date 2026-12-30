@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>floor gate:closed floor      floor torch   torch   floor      floor space      block</Row>
+  <Row>space panelwof    space      posts chomper chomper pressplate posts pressplate block</Row>
+  <Row>floor gate:closed closeplate posts block   block   block      block block      block</Row>
+  <Cell row="0" column="1" switchButton="2401" timeOpen="8" />
+  <Cell row="0" column="3" item="flaskbig" />
+  <Cell row="1" column="6" switchButton="2416" />
+  <Cell row="1" column="8" switchButton="2418" />
+  <Cell row="2" column="1" switchButton="2421" timeOpen="8" />
+  <Cell row="2" column="2" switchButton="2422" />
+</Map>

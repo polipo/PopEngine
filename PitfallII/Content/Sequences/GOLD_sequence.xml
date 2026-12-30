@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <!-- NORMAL -->
+  <Sequence>
+    <config_type>CONFIG_objects</config_type>
+    <frames>
+      <Frame>
+        <name>LOOP</name>
+        <value>gold</value>
+        <stoppable>true</stoppable>
+      </Frame>
+    </frames>
+    <name>NORMAL</name>
+  </Sequence>
+
+</ArrayOfSequence>

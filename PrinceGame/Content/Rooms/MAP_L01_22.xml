@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>block space space       space space posts floor torch floor:brick floor</Row>
+  <Row>posts space space:brick space space block block block block       block</Row>
+  <Row>posts space space:brick space space block block block block       block</Row>
+  <Cell row="0" column="6" item="flask" />
+</Map>

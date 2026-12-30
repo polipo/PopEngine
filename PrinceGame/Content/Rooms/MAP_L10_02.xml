@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>pressplate posts    floor    floor    floor    floor    floor    pressplate posts    floor</Row>
+  <Row>space      archtop1 archtop2 archtop1 archtop3 archtop4 archtop1 archtop2   archtop1 archtop2</Row>
+  <Row>loose      archbot  floor    archbot  torch    floor    archbot  floor      archbot  loose</Row>
+  <Cell row="0" column="0" switchButton="200" />
+  <Cell row="0" column="6" item="flask" />
+  <Cell row="0" column="7" switchButton="207" />
+  <Cell row="2" column="4" spriteType="guard" />
+</Map>

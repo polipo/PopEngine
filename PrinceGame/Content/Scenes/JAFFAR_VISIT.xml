@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Scene>
+  <Enter actor="Princess" x="120" y="166" facing="left" sequence="stand" />
+  <FadeIn />
+  <Enter actor="Jaffar" x="198" y="166" facing="left" sequence="stand" />
+  <Wait frames="2" />
+  <Music name="princess waiting 3" />
+  <WaitMusic />
+  <Speed ticks="8" />
+  <Wait frames="5" />
+  <Music name="door gate closing slow 1" />
+  <WaitMusic />
+  <Music name="open door" />
+  <Wait frames="3" />
+  <Play actor="Princess" sequence="alert" />
+  <Wait frames="5" />
+  <Play actor="Jaffar" sequence="walk" />
+  <Wait frames="6" />
+  <Music name="story2 jaffar and clock apprearing" />
+  <Play actor="Jaffar" sequence="stop" />
+  <Wait frames="22" />
+  <Play actor="Jaffar" sequence="walk" />
+  <Wait frames="30" />
+  <Play actor="Jaffar" sequence="stop" />
+  <Wait frames="35" />
+  <Play actor="Jaffar" sequence="raise arms" />
+  <Speed ticks="7" />
+  <Wait frames="1" />
+  <Play actor="Princess" sequence="step back" />
+  <Wait frames="17" />
+  <Hourglass state="1" />
+  <Flash frames="5" />
+  <WaitMusic />
+  <Play actor="Jaffar" sequence="exit" />
+  <Sand on="true" />
+  <Wait frames="6" />
+  <Music name="story3" />
+  <Wait frames="24" />
+  <Hourglass state="2" />
+  <Wait frames="9" />
+  <Play actor="Princess" sequence="look down" />
+  <Wait frames="28" />
+  <!-- No WaitMusic: the music goes on over the next page of the story -->
+  <FadeOut />
+</Scene>

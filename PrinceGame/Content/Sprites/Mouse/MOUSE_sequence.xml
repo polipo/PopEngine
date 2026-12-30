@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Images are Mouse_N.png in this folder and look to the left.
+     Frames: small corrections of the position of an image; x forward in half units, y down in DOS pixels.
+     Sequences: Show = one image for each frame of time, Move = x forward (negative = back), Turn = turns around,
+     Goto = goes on with another sequence. Without a Goto the last image stays. -->
+<Actor>
+  <Frames>
+    <Frame number="188" x="0" y="2" />
+  </Frames>
+  <Sequences>
+    <Sequence name="scurry">
+      <Show frames="186" />
+      <Move x="5" />
+      <Show frames="186" />
+      <Move x="3" />
+      <Show frames="187" />
+      <Move x="4" />
+      <Goto sequence="scurry" />
+    </Sequence>
+    <Sequence name="stop">
+      <Show frames="186" />
+    </Sequence>
+    <Sequence name="raise head">
+      <Show frames="188" />
+    </Sequence>
+    <Sequence name="leave">
+      <Show frames="186 186 186 188 188 188 188 188 188 188 188" />
+      <Turn />
+      <Move x="8" />
+      <Goto sequence="scurry" />
+    </Sequence>
+    <Sequence name="climb">
+      <Show frames="186 186 188" />
+    </Sequence>
+  </Sequences>
+</Actor>

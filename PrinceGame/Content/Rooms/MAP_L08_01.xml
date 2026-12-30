@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>floor       floor floor floor loose posts space       space:brick          space                 space</Row>
+  <Row>space       space space space space posts floor:brick exit:exit_close_left exit:exit_close_right floor:brick</Row>
+  <Row>space:brick space space space space block block       block                block                 block</Row>
+  <Cell row="1" column="7" switchButton="117" />
+  <Cell row="1" column="8" spriteType="kid" switchButton="118" />
+</Map>

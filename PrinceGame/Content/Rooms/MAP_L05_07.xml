@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>floor floor      pillarbottom space                space                 space pillarbottom floor gate:closed floor</Row>
+  <Row>space space      pillartop    space                space                 space pillartop    space panelwof    space</Row>
+  <Row>torch pressplate pillarbottom exit:exit_close_left exit:exit_close_right floor pillarbottom torch gate:closed pressplate</Row>
+  <Cell row="0" column="7" item="flask" />
+  <Cell row="0" column="8" switchButton="708" timeOpen="8" />
+  <Cell row="2" column="1" switchButton="721" />
+  <Cell row="2" column="3" switchButton="723" />
+  <Cell row="2" column="4" spriteType="kid" switchButton="724" />
+  <Cell row="2" column="8" switchButton="728" timeOpen="8" />
+  <Cell row="2" column="9" switchButton="729" />
+</Map>

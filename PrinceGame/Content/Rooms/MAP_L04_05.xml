@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>archtop1 archtop3 archtop4 archtop1 archtop3 archtop4 archtop1 archtop3 archtop4 archtop1</Row>
+  <Row>archbot  torch    floor    archbot  space    space    archbot  torch    floor    archbot</Row>
+  <Row>block    block    block    posts    space    space    block    block    block    block</Row>
+</Map>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>torch floor       floor posts chomper floor:brick posts chomper     rubble      gate:closed</Row>
+  <Row>block floor:brick floor posts space   space       block block       block       block</Row>
+  <Row>posts floor       floor posts spikes  floor       posts floor:brick floor:brick posts</Row>
+  <Cell row="0" column="9" switchButton="2309" timeOpen="8" />
+  <Cell row="1" column="2" item="flask" />
+</Map>

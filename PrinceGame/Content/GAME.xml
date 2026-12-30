@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys and gamepad buttons of each action, more than one separated by spaces. DPad also means the left stick.
+     Those of the Engine can be changed too: exit (Escape), debug (F1), fullScreen (F11).
+     The actions that start with "debug" work only with CONFIG_debug = true in App.config. -->
+<Controls>
+  <Keys left="Left A" right="Right D" up="Up W" down="Down S" shift="LeftShift RightShift" restart="Space"
+        debugRoomUp="NumPad8" debugRoomDown="NumPad2" debugRoomLeft="NumPad4" debugRoomRight="NumPad6"
+        debugRoomPrevious="NumPad1" debugRoomNext="NumPad3" debugRoomReload="NumPad9"
+        debugLevelPrevious="D1" debugLevelNext="D2" debugLevelRestart="NumPad0"
+        debugFaster="OemMinus" debugSlower="OemPlus" debugStrong="NumPad5" />
+  <Buttons left="DPadLeft" right="DPadRight" up="DPadUp" down="DPadDown" shift="X RightShoulder" restart="A" start="Start" />
+</Controls>

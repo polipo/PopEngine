@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>floor floor floor posts floor floor gate:closed torch torch floor</Row>
+  <Row>block block block block block block block       block block block</Row>
+  <Row>block block block block block block block       block block block</Row>
+  <Cell row="0" column="6" switchButton="1006" timeOpen="8" />
+</Map>

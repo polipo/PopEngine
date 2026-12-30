@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space space space      posts floor      floor       floor floor      gate:opened</Row>
+  <Row>floor torch torch pressplate posts space      panelwof    space space      panelwof</Row>
+  <Row>block block block block      block pressplate gate:closed torch pressplate gate:opened</Row>
+  <Cell row="0" column="5" spriteType="guard" spriteEffect="FlipHorizontally" />
+  <Cell row="0" column="9" switchButton="809" timeOpen="100000" />
+  <Cell row="1" column="3" switchButton="813" />
+  <Cell row="2" column="5" switchButton="825" />
+  <Cell row="2" column="6" switchButton="826" timeOpen="8" />
+  <Cell row="2" column="8" switchButton="828" />
+  <Cell row="2" column="9" switchButton="829" timeOpen="100000" />
+</Map>

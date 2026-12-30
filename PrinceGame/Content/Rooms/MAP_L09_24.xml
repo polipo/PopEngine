@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space:brick space  posts floor       floor block block block block       block</Row>
+  <Row>rubble      rubble posts space:brick space posts torch torch floor:brick posts</Row>
+  <Row>block       block  posts space:brick space block block block block       block</Row>
+</Map>

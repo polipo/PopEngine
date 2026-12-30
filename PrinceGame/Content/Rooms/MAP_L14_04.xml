@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space space space                space                 space space space space      space</Row>
+  <Row>torch floor torch exit:exit_close_left exit:exit_close_right torch floor torch pressplate floor</Row>
+  <Row>block block block block                block                 block block block block      block</Row>
+  <Cell row="1" column="3" switchButton="413" />
+  <Cell row="1" column="4" spriteType="kid" switchButton="414" />
+  <Cell row="1" column="8" switchButton="418" />
+</Map>

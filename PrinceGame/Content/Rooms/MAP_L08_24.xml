@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>torch space:brick space  space  pressplate floor floor       floor floor:brick floor</Row>
+  <Row>block space       space  space  block      block block       block block       block</Row>
+  <Row>posts rubble      rubble rubble posts      floor floor:brick floor floor:brick floor:brick</Row>
+  <Cell row="0" column="4" switchButton="2404" />
+  <Cell row="0" column="6" spriteType="guard" />
+</Map>

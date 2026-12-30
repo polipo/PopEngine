@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space archtop1 archtop2 archtop1 archtop3 archtop4 archtop1 archtop2   archtop1 archtop2</Row>
+  <Row>floor archbot  spikes   archbot  space    space    archbot  pressplate archbot  floor</Row>
+  <Row>block block    block    block    space    space    block    block      block    block</Row>
+  <Cell row="1" column="7" switchButton="1517" />
+</Map>

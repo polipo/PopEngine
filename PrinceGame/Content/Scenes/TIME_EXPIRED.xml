@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Scene>
+  <Music name="time over" />
+  <Hourglass state="7" />
+  <FadeIn />
+  <Wait frames="102" />
+  <WaitMusic />
+  <FadeOut />
+</Scene>

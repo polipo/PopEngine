@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map>
+  <Row>space space space space space space space space panelwof    space</Row>
+  <Row>torch torch loose loose loose loose loose loose gate:closed floor</Row>
+  <Row>block block space space space space space space block       block</Row>
+  <Cell row="1" column="8" switchButton="1918" timeOpen="8" />
+</Map>

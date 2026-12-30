@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Level>
+  <levelName>palace_plunge</levelName>
+  <levelIndex>6</levelIndex>
+  <startroom>24</startroom>
+  <tileset>palace</tileset>
+  <background>0</background>
+  <rows>
+    <RoomRow>
+      <columns>
+        <RoomColumn>
+          <RoomIndex>5</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_05.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>1</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_01.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>18</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_18.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>6</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_06.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>15</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_15.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>2</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_02.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomStart>true</RoomStart>
+          <RoomIndex>24</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_24.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>10</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_10.xml</FilePath>
+        </RoomColumn>
+      </columns>
+    </RoomRow>
+    <RoomRow>
+      <columns>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>3</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_03.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>9</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_09.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>7</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_07.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>23</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_23.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>12</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_12.xml</FilePath>
+        </RoomColumn>
+      </columns>
+    </RoomRow>
+    <RoomRow>
+      <columns>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>11</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_L06_11.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+        <RoomColumn>
+          <RoomIndex>0</RoomIndex>
+          <roomType>0</roomType>
+          <FilePath>MAP_blockroom.xml</FilePath>
+        </RoomColumn>
+      </columns>
+    </RoomRow>
+  </rows>
+  <!-- Each plate opens or closes one gate or exit. Rows 0-2 from the top, columns 0-9 from the left. -->
+  <links>
+    <Link action="close">
+      <Plate room="1" row="1" column="1" />
+      <Target room="1" row="1" column="2" type="gate" />
+    </Link>
+    <Link action="open">
+      <Plate room="1" row="1" column="7" />
+      <Target room="1" row="1" column="2" type="gate" />
+    </Link>
+    <Link action="open">
+      <Plate room="2" row="1" column="7" />
+      <Target room="2" row="1" column="9" type="gate" />
+    </Link>
+    <Link action="open">
+      <Plate room="11" row="2" column="7" />
+      <Target room="18" row="1" column="9" type="gate" />
+    </Link>
+    <Link action="open">
+      <Plate room="15" row="1" column="7" />
+      <Target room="6" row="1" column="9" type="gate" />
+    </Link>
+    <Link action="open">
+      <Plate room="24" row="1" column="4" />
+      <Target room="2" row="1" column="9" type="gate" />
+    </Link>
+  </links>
+</Level>
